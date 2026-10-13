@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -11,9 +11,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Ground
+  - Player
+  - Enemy
   - 
   - 
   - 
@@ -41,3 +41,21 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 2897146955
+    locked: 0
+  - name: Ground
+    uniqueID: 4226446101
+    locked: 0
+  - name: Characters
+    uniqueID: 2241267351
+    locked: 0
+  - name: Foreground
+    uniqueID: 1837997187
+    locked: 0
+  - name: Effects
+    uniqueID: 2710677573
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
