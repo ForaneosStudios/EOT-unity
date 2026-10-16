@@ -71,10 +71,7 @@ public class Health : MonoBehaviour
 
         if (CurrentHealth == 0)
         {
-            IsDead = true;
-            invulnerabilityTimer = 0f;
-            SetRenderersVisible(true);
-            OnDeath?.Invoke();
+            Die();
         }
         else
         {
@@ -94,6 +91,27 @@ public class Health : MonoBehaviour
         CurrentHealth = Mathf.Min(maxHealth, CurrentHealth + amount);
         OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
     }
+
+       // Instant death that ignores invulnerability (used by KillZone)
+   public void Kill()
+   {
+       if (IsDead)
+       {
+           return;
+       }
+
+       CurrentHealth = 0;
+       OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+       Die();
+   }
+
+   private void Die()
+   {
+       IsDead = true;
+       invulnerabilityTimer = 0f;
+       SetRenderersVisible(true);
+       OnDeath?.Invoke();
+   }
 
     // Used by the dash and by respawn to grant temporary invulnerability
     public void SetInvulnerable(float duration)
