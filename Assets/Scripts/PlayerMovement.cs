@@ -23,6 +23,7 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private Transform visual;
+    [SerializeField] private Knockable knockable;
 
     // Public state read by other scripts (attack, dash, animations)
     public int FacingDirection { get; private set; } = 1;
@@ -112,7 +113,11 @@ public class PlayerMovement : MonoBehaviour
 
     private void ApplyHorizontalMovement()
     {
-        // Stage 4: skip this while Knockable.IsStunned is true
+           // Let the knockback play out without overwriting the velocity
+        if (knockable != null && knockable.IsStunned)
+        {
+            return;
+        }
         float targetSpeed = moveInput.x * moveSpeed * SpeedMultiplier;
         float rate = Mathf.Abs(targetSpeed) > 0.01f ? acceleration : deceleration;
         float newSpeedX = Mathf.MoveTowards(rb.linearVelocity.x, targetSpeed, rate * Time.fixedDeltaTime);
