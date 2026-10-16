@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 2162291577720924083}
   - component: {fileID: 3707776739721374089}
   - component: {fileID: 1498039277135255858}
+  - component: {fileID: -1546677336290124469}
   m_Layer: 8
   m_Name: EnemyWalker
   m_TagString: Untagged
@@ -188,6 +189,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOnDeath
   delay: 0
+--- !u!114 &-1546677336290124469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1218032251051740871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ace44b758eaa52943a5e78b0ccfb7399, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoulDrop
+  soulPrefab: {fileID: 2885377673013679035, guid: ba730303edd7ec94a8f81af26034a9f6, type: 3}
+  dropOffset: {x: 0, y: 0.6}
 --- !u!1 &2622112766036953588
 GameObject:
   m_ObjectHideFlags: 0

@@ -108,6 +108,7 @@ GameObject:
   - component: {fileID: 2916071255008379439}
   - component: {fileID: 3265534562564610396}
   - component: {fileID: 8569682730013114674}
+  - component: {fileID: -39001485756089002}
   m_Layer: 7
   m_Name: Player
   m_TagString: Untagged
@@ -295,6 +296,18 @@ MonoBehaviour:
   disableWhileDead:
   - {fileID: 2123853446184797687}
   - {fileID: 3265534562564610396}
+--- !u!114 &-39001485756089002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3604995408765526892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b2bd3fc638a2334082d34201a5b0d1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSouls
 --- !u!1 &4264496797319337734
 GameObject:
   m_ObjectHideFlags: 0
