@@ -22,6 +22,7 @@ public class PlayerAttack : MonoBehaviour
     [Header("References")]
     [SerializeField] private PlayerMovement movement;
     [SerializeField] private Knockable knockable;
+    [SerializeField] private Animator animator;
 
     private PlayerControls controls;
     private float cooldownTimer;
@@ -110,7 +111,12 @@ public class PlayerAttack : MonoBehaviour
     {
         cooldownTimer = cooldown;
         ShowVisual();
+         if (animator != null) 
+        {
+            animator.SetTrigger("MVP_Attack_01");
+            }
 
+            
         int direction = movement.FacingDirection;
         Vector2 center = GetAttackCenter(direction);
         Collider2D[] hits = Physics2D.OverlapCircleAll(center, attackRadius, enemyLayers);
@@ -138,6 +144,8 @@ public class PlayerAttack : MonoBehaviour
                 targetKnockable.Knockback(direction, horizontalForce, verticalForce);
             }
         }
+
+       
     }
 
     private void ShowVisual()

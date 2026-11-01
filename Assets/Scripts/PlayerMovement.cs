@@ -8,6 +8,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float moveSpeed = 8f;
     [SerializeField] private float acceleration = 80f;
     [SerializeField] private float deceleration = 100f;
+    [SerializeField] private float runSpeed = 8f;
 
     [Header("Jump")]
     [SerializeField] private float jumpForce = 14f;
@@ -24,7 +25,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("References")]
     [SerializeField] private Transform visual;
     [SerializeField] private Knockable knockable;
-
+    [SerializeField] private Animator animator;
     // Public state read by other scripts (attack, dash, animations)
     public int FacingDirection { get; private set; } = 1;
     public bool IsGrounded { get; private set; }
@@ -35,6 +36,8 @@ public class PlayerMovement : MonoBehaviour
     private Rigidbody2D rb;
     private PlayerControls controls;
     private Vector2 moveInput;
+    private bool isRunning;
+
     private float coyoteTimer;
     private float jumpBufferTimer;
     private bool jumpCutRequested;
@@ -65,16 +68,29 @@ public class PlayerMovement : MonoBehaviour
     }
 
     private void Update()
+{
+    moveInput = controls.Player.Move.ReadValue<Vector2>();
+
+    if (jumpBufferTimer > 0f)
     {
-        moveInput = controls.Player.Move.ReadValue<Vector2>();
-
-        if (jumpBufferTimer > 0f)
-        {
-            jumpBufferTimer -= Time.deltaTime;
-        }
-
-        UpdateFacing();
+        jumpBufferTimer -= Time.deltaTime;
     }
+
+    UpdateFacing();
+
+    bool isMoving = Mathf.Abs(moveInput.x) > 0.1f;
+
+    isRunning = isMoving &&
+                Keyboard.current != null &&
+                (Keyboard.current.leftShiftKey.isPressed ||
+                 Keyboard.current.rightShiftKey.isPressed);
+
+    if (animator != null)
+    {
+        animator.SetBool("Walking", isMoving);
+        animator.SetBool("MVP_Running", isRunning);
+    }
+}
 
     private void FixedUpdate()
     {
@@ -112,18 +128,29 @@ public class PlayerMovement : MonoBehaviour
     }
 
     private void ApplyHorizontalMovement()
+{
+    // Let the knockback play out without overwriting the velocity
+    if (knockable != null && knockable.IsStunned)
     {
-           // Let the knockback play out without overwriting the velocity
-        if (knockable != null && knockable.IsStunned)
-        {
-            return;
-        }
-        float targetSpeed = moveInput.x * moveSpeed * SpeedMultiplier;
-        float rate = Mathf.Abs(targetSpeed) > 0.01f ? acceleration : deceleration;
-        float newSpeedX = Mathf.MoveTowards(rb.linearVelocity.x, targetSpeed, rate * Time.fixedDeltaTime);
-
-        rb.linearVelocity = new Vector2(newSpeedX, rb.linearVelocity.y);
+        return;
     }
+
+    float currentSpeed = isRunning ? runSpeed : moveSpeed;
+
+    float targetSpeed = moveInput.x * currentSpeed * SpeedMultiplier;
+
+    float rate = Mathf.Abs(targetSpeed) > 0.01f
+        ? acceleration
+        : deceleration;
+
+    float newSpeedX = Mathf.MoveTowards(
+        rb.linearVelocity.x,
+        targetSpeed,
+        rate * Time.fixedDeltaTime
+    );
+
+    rb.linearVelocity = new Vector2(newSpeedX, rb.linearVelocity.y);
+}
 
     private void ApplyJump()
     {

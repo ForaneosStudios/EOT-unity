@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: a7d22e165d6d1c6499b23433f0506ed3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1073069164858106689
+    second: MenuButton_Dark_0
+  - first:
+      213: -1771487645814223484
+    second: MenuButton_Dark_1
+  - first:
+      213: 3337944844398960191
+    second: MenuButton_Dark_2
+  - first:
+      213: -6854130100662341325
+    second: MenuButton_Dark_3
+  - first:
+      213: -3625793950201911052
+    second: MenuButton_Dark_4
+  - first:
+      213: -3257192221584982798
+    second: MenuButton_Dark_5
+  - first:
+      213: -2556181649271040663
+    second: MenuButton_Dark_6
+  - first:
+      213: -5907215573348703188
+    second: MenuButton_Dark_7
+  - first:
+      213: 1251769174549472635
+    second: MenuButton_Dark_8
+  - first:
+      213: -7530051730636407725
+    second: MenuButton_Dark_9
+  - first:
+      213: 8374243730174749159
+    second: MenuButton_Dark_10
+  - first:
+      213: -6901377760302377894
+    second: MenuButton_Dark_11
+  - first:
+      213: -6512844609813697804
+    second: MenuButton_Dark_12
+  - first:
+      213: 8957295332644150986
+    second: MenuButton_Dark_13
+  - first:
+      213: 9060154678377813010
+    second: MenuButton_Dark_14
+  - first:
+      213: -3200128222824009586
+    second: MenuButton_Dark_15
+  - first:
+      213: -575341523901443632
+    second: MenuButton_Dark_16
+  - first:
+      213: -4969288533654652107
+    second: MenuButton_Dark_17
+  - first:
+      213: -2028033649190254029
+    second: MenuButton_Dark_18
+  - first:
+      213: -7845164576006048935
+    second: MenuButton_Dark_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MenuButton_Dark_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 47
+        width: 2071
+        height: 659
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143eac658be44ee00800000000000000
+      internalID: 1073069164858106689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_1
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d00433f596a67e0800000000000000
+      internalID: -1771487645814223484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_2
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 95
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e1f3a9623c25e20800000000000000
+      internalID: 3337944844398960191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_3
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 87
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33175b9fcfc31e0a0800000000000000
+      internalID: -6854130100662341325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_4
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 49
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f86471dc979eadc0800000000000000
+      internalID: -3625793950201911052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_5
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 55
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcf24b8ee02cc2d0800000000000000
+      internalID: -3257192221584982798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_6
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 79
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965d3dd455e968cd0800000000000000
+      internalID: -2556181649271040663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_7
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 79
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2425eadbba550ea0800000000000000
+      internalID: -5907215573348703188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_8
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 63
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b752ecd9e6d2f5110800000000000000
+      internalID: 1251769174549472635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_9
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 88
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cf91fc8d1ef7790800000000000000
+      internalID: -7530051730636407725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_10
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 118
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9ab9fcd4a473470800000000000000
+      internalID: 8374243730174749159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_11
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 73
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a545568fd716930a0800000000000000
+      internalID: -6901377760302377894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_12
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 71
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faacba755abd95a0800000000000000
+      internalID: -6512844609813697804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_13
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 110
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aced482b5a4be4c70800000000000000
+      internalID: 8957295332644150986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_14
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 95
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2149dce5da22cbd70800000000000000
+      internalID: 9060154678377813010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_15
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e807fda165cd693d0800000000000000
+      internalID: -3200128222824009586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_16
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 65
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1925baee9f308f0800000000000000
+      internalID: -575341523901443632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_17
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bb715386a890bb0800000000000000
+      internalID: -4969288533654652107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_18
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 33
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ac97b142afad3e0800000000000000
+      internalID: -2028033649190254029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuButton_Dark_19
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 95
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9537ea23260602390800000000000000
+      internalID: -7845164576006048935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MenuButton_Dark_0: 1073069164858106689
+      MenuButton_Dark_1: -1771487645814223484
+      MenuButton_Dark_10: 8374243730174749159
+      MenuButton_Dark_11: -6901377760302377894
+      MenuButton_Dark_12: -6512844609813697804
+      MenuButton_Dark_13: 8957295332644150986
+      MenuButton_Dark_14: 9060154678377813010
+      MenuButton_Dark_15: -3200128222824009586
+      MenuButton_Dark_16: -575341523901443632
+      MenuButton_Dark_17: -4969288533654652107
+      MenuButton_Dark_18: -2028033649190254029
+      MenuButton_Dark_19: -7845164576006048935
+      MenuButton_Dark_2: 3337944844398960191
+      MenuButton_Dark_3: -6854130100662341325
+      MenuButton_Dark_4: -3625793950201911052
+      MenuButton_Dark_5: -3257192221584982798
+      MenuButton_Dark_6: -2556181649271040663
+      MenuButton_Dark_7: -5907215573348703188
+      MenuButton_Dark_8: 1251769174549472635
+      MenuButton_Dark_9: -7530051730636407725
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

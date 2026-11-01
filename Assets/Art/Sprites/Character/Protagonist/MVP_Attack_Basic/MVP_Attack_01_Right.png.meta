@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: a8dd0faffaf5d56458a1bc48b2385999
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6783380225756089628
+    second: MVP_Custom_Attack_right_0
+  - first:
+      213: -8776783926423927053
+    second: MVP_Custom_Attack_right_1
+  - first:
+      213: 4510235511641408140
+    second: MVP_Custom_Attack_right_2
+  - first:
+      213: 9076672530924779066
+    second: MVP_Custom_Attack_right_3
+  - first:
+      213: -7628900768455689
+    second: MVP_Custom_Attack_right_4
+  - first:
+      213: -2488537319947442413
+    second: MVP_Custom_Attack_right_5
+  - first:
+      213: -1363261812533492990
+    second: MVP_Custom_Attack_right_6
+  - first:
+      213: -6325464193858163904
+    second: MVP_Custom_Attack_right_7
+  - first:
+      213: 2921405327651543073
+    second: MVP_Custom_Attack_right_8
+  - first:
+      213: -6092766325228194915
+    second: MVP_Custom_Attack_right_9
+  - first:
+      213: 4853298276136853315
+    second: MVP_Custom_Attack_right_10
+  - first:
+      213: 417589660557459950
+    second: MVP_Custom_Attack_right_11
+  - first:
+      213: -5213652575319719256
+    second: MVP_Custom_Attack_right_12
+  - first:
+      213: -2737385051396698573
+    second: MVP_Custom_Attack_right_13
+  - first:
+      213: -4757951300034465495
+    second: MVP_Custom_Attack_right_14
+  - first:
+      213: -6576413467541936950
+    second: MVP_Custom_Attack_right_15
+  - first:
+      213: 3051677524915986606
+    second: MVP_Custom_Attack_right_16
+  - first:
+      213: -6931171054127879971
+    second: MVP_Custom_Attack_right_17
+  - first:
+      213: -6020662972442427778
+    second: MVP_Custom_Attack_right_18
+  - first:
+      213: 8188513257673091978
+    second: MVP_Custom_Attack_right_19
+  - first:
+      213: 6844260850570610634
+    second: MVP_Custom_Attack_right_20
+  - first:
+      213: 881523082166599509
+    second: MVP_Custom_Attack_right_21
+  - first:
+      213: -4381084379976151447
+    second: MVP_Custom_Attack_right_22
+  - first:
+      213: -2418350260509577652
+    second: MVP_Custom_Attack_right_23
+  - first:
+      213: -7985009203143918801
+    second: MVP_Custom_Attack_right_24
+  - first:
+      213: 5846093824371999295
+    second: MVP_Custom_Attack_right_25
+  - first:
+      213: 7361368428307579019
+    second: MVP_Custom_Attack_right_26
+  - first:
+      213: 730005101614339674
+    second: MVP_Custom_Attack_right_27
+  - first:
+      213: 4992447807594094075
+    second: MVP_Custom_Attack_right_28
+  - first:
+      213: 1052784411162734086
+    second: MVP_Custom_Attack_right_29
+  - first:
+      213: 5925833312839107876
+    second: MVP_Custom_Attack_right_30
+  - first:
+      213: -6716198856552184157
+    second: MVP_Custom_Attack_right_31
+  - first:
+      213: -255535005066544148
+    second: MVP_Custom_Attack_right_32
+  - first:
+      213: 9062713236919923374
+    second: MVP_Custom_Attack_right_33
+  - first:
+      213: -4827898809898209526
+    second: MVP_Custom_Attack_right_34
+  - first:
+      213: 5960523111434930158
+    second: MVP_Custom_Attack_right_35
+  - first:
+      213: 4608285487479414631
+    second: MVP_Custom_Attack_right_36
+  - first:
+      213: -5924190627306630426
+    second: MVP_Custom_Attack_right_37
+  - first:
+      213: 9213632057253964395
+    second: MVP_Custom_Attack_right_38
+  - first:
+      213: 1421106704834457842
+    second: MVP_Custom_Attack_right_39
+  - first:
+      213: 8042311511553119007
+    second: MVP_Custom_Attack_right_40
+  - first:
+      213: 5215221184324492337
+    second: MVP_Custom_Attack_right_41
+  - first:
+      213: 660729839898365760
+    second: MVP_Custom_Attack_right_42
+  - first:
+      213: 2183882113132795856
+    second: MVP_Custom_Attack_right_43
+  - first:
+      213: 3848792394843959699
+    second: MVP_Custom_Attack_right_44
+  - first:
+      213: 7614243694900370923
+    second: MVP_Custom_Attack_right_45
+  - first:
+      213: -5172683491205797237
+    second: MVP_Custom_Attack_right_46
+  - first:
+      213: -8299356815035160751
+    second: MVP_Custom_Attack_right_47
+  - first:
+      213: 6818289611226541180
+    second: MVP_Custom_Attack_right_48
+  - first:
+      213: -4023420493625420289
+    second: MVP_Custom_Attack_right_49
+  - first:
+      213: 3951446619792308097
+    second: MVP_Custom_Attack_right_50
+  - first:
+      213: -2801747137466537604
+    second: MVP_Custom_Attack_right_51
+  - first:
+      213: -3797698877982322648
+    second: MVP_Custom_Attack_right_52
+  - first:
+      213: 2013828286670086332
+    second: MVP_Custom_Attack_right_53
+  - first:
+      213: 4011609873584951116
+    second: MVP_Custom_Attack_right_54
+  - first:
+      213: 9067720316623650774
+    second: MVP_Custom_Attack_right_55
+  - first:
+      213: 7484696432738514363
+    second: MVP_Custom_Attack_right_56
+  - first:
+      213: -2907215902929229957
+    second: MVP_Custom_Attack_right_57
+  - first:
+      213: 6222671091218428007
+    second: MVP_Custom_Attack_right_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 768
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AutoSpriteAnim_000
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 6144
+        width: 895
+        height: 878
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa593b5c677e3364a8f64cf227e81839
+      internalID: -1736134012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_001
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 6144
+        width: 895
+        height: 883
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 659449887e6bb994eb9208ff2bea176d
+      internalID: 990390957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_002
+      rect:
+        serializedVersion: 2
+        x: 3423
+        y: 6144
+        width: 863
+        height: 851
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac51937ff5cb9146ae3c47560666449
+      internalID: 1080805816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_003
+      rect:
+        serializedVersion: 2
+        x: 4955
+        y: 6144
+        width: 873
+        height: 883
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1656e6a743aeec4ab2b08e373851ff3
+      internalID: 602407320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_004
+      rect:
+        serializedVersion: 2
+        x: 6486
+        y: 6144
+        width: 874
+        height: 797
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39292f8408feefc4397866c5ad0a9d5c
+      internalID: -14666014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_005
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 4608
+        width: 906
+        height: 758
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb84e73a99a5cb041835fc8252efa074
+      internalID: -1715728139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_006
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 4608
+        width: 895
+        height: 791
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8af50fbb853145b4db934f3c7bb48025
+      internalID: 266093438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_007
+      rect:
+        serializedVersion: 2
+        x: 3380
+        y: 4608
+        width: 841
+        height: 812
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 011b000b902565140b3f04dcd7320058
+      internalID: 293251404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_008
+      rect:
+        serializedVersion: 2
+        x: 4890
+        y: 4608
+        width: 874
+        height: 812
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4350b32a3e608ba429d8eabeaf7f169a
+      internalID: 652914575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_009
+      rect:
+        serializedVersion: 2
+        x: 6076
+        y: 4608
+        width: 1068
+        height: 1028
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25dd8b4c0d85ce438d72ea96ba5047f
+      internalID: -2037479742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_010
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 3072
+        width: 895
+        height: 1183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaa5a7fee44c9b1439f932f77abb7737
+      internalID: -424957308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_011
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 3072
+        width: 831
+        height: 1151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94fc61258de5f2f4a860b6c15a0124da
+      internalID: 544030466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_012
+      rect:
+        serializedVersion: 2
+        x: 3369
+        y: 3072
+        width: 712
+        height: 903
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de6bd4470f46a224eabe6350bc80f7b0
+      internalID: -1397262140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_013
+      rect:
+        serializedVersion: 2
+        x: 4890
+        y: 3072
+        width: 874
+        height: 860
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d30f9afba599ce499a20770acb1c469
+      internalID: -1329995262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_014
+      rect:
+        serializedVersion: 2
+        x: 6486
+        y: 3072
+        width: 1133
+        height: 870
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cac6ce2facb0db64c9ffb488769a866c
+      internalID: 1745821341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_015
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1536
+        width: 927
+        height: 799
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71c0186e29764b545890d61381e22af8
+      internalID: 1637895800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_016
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 1536
+        width: 895
+        height: 788
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99529751d995e9e46a5c2c47a82cd8a4
+      internalID: -1678155956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_017
+      rect:
+        serializedVersion: 2
+        x: 3455
+        y: 1536
+        width: 896
+        height: 864
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08c63abeedd3f6b42b6cbbdf03c67baf
+      internalID: 1803182548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_018
+      rect:
+        serializedVersion: 2
+        x: 5062
+        y: 1536
+        width: 885
+        height: 886
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9fcf546780d881429e6ee63bbf58ad0
+      internalID: -1476680411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_019
+      rect:
+        serializedVersion: 2
+        x: 6540
+        y: 1536
+        width: 1140
+        height: 853
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf17a72bc0b27c2409a05c2db7391e76
+      internalID: 1321216107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_020
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 0
+        width: 1079
+        height: 933
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64171420e108ac4abb987d8e293b328
+      internalID: -997720169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_021
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 0
+        width: 950
+        height: 890
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac57fe2c9706574fb6baa97eb0b1750
+      internalID: -1922929073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_022
+      rect:
+        serializedVersion: 2
+        x: 3412
+        y: 0
+        width: 906
+        height: 836
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70cc7f44724f7aa4286072e86228f535
+      internalID: -338791216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_023
+      rect:
+        serializedVersion: 2
+        x: 4901
+        y: 0
+        width: 992
+        height: 782
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbebad7c996010f4ba75a068e4eec942
+      internalID: 310752271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AutoSpriteAnim_024
+      rect:
+        serializedVersion: 2
+        x: 6476
+        y: 0
+        width: 949
+        height: 836
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 523080c8e0db0fb40a3d77203312ca01
+      internalID: -1060132844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 009b4b7d2686f704aacba502eba04486
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AutoSpriteAnim_000: -1736134012
+      AutoSpriteAnim_001: 990390957
+      AutoSpriteAnim_002: 1080805816
+      AutoSpriteAnim_003: 602407320
+      AutoSpriteAnim_004: -14666014
+      AutoSpriteAnim_005: -1715728139
+      AutoSpriteAnim_006: 266093438
+      AutoSpriteAnim_007: 293251404
+      AutoSpriteAnim_008: 652914575
+      AutoSpriteAnim_009: -2037479742
+      AutoSpriteAnim_010: -424957308
+      AutoSpriteAnim_011: 544030466
+      AutoSpriteAnim_012: -1397262140
+      AutoSpriteAnim_013: -1329995262
+      AutoSpriteAnim_014: 1745821341
+      AutoSpriteAnim_015: 1637895800
+      AutoSpriteAnim_016: -1678155956
+      AutoSpriteAnim_017: 1803182548
+      AutoSpriteAnim_018: -1476680411
+      AutoSpriteAnim_019: 1321216107
+      AutoSpriteAnim_020: -997720169
+      AutoSpriteAnim_021: -1922929073
+      AutoSpriteAnim_022: -338791216
+      AutoSpriteAnim_023: 310752271
+      AutoSpriteAnim_024: -1060132844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

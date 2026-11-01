@@ -1,0 +1,21 @@
+{
+  "name": "com.autospriteio.autosprite",
+  "version": "1.1.1",
+  "displayName": "AutoSprite",
+  "description": "Import AutoSprite spritesheets into Unity. Browse your characters, auto-slice sprites, build animation clips, and generate Animator Controllers and prefabs — all inside the editor.",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.2d.sprite": "1.0.0"
+  },
+  "author": {
+    "name": "AutoSprite",
+    "url": "https://www.autosprite.io"
+  },
+  "keywords": [
+    "sprite",
+    "spritesheet",
+    "animation",
+    "autosprite",
+    "2d"
+  ]
+}

@@ -1,0 +1,1575 @@
+fileFormatVersion: 2
+guid: 9114c7eba1df2494c983b80651a6a239
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2698953213808550236
+    second: MVP Repo_0
+  - first:
+      213: -234269934187203011
+    second: MVP Repo_1
+  - first:
+      213: -7958342158690496760
+    second: MVP Repo_2
+  - first:
+      213: 8413805251820769414
+    second: MVP Repo_3
+  - first:
+      213: -4873762456077171183
+    second: MVP Repo_4
+  - first:
+      213: -1986178967903059383
+    second: MVP Repo_5
+  - first:
+      213: 5570336543946936383
+    second: MVP Repo_6
+  - first:
+      213: 1613670289857544711
+    second: MVP Repo_7
+  - first:
+      213: 4498931068042757491
+    second: MVP Repo_8
+  - first:
+      213: 8002434696602095838
+    second: MVP Repo_9
+  - first:
+      213: 4406567600812605306
+    second: MVP Repo_10
+  - first:
+      213: 230903709436505738
+    second: MVP Repo_11
+  - first:
+      213: -6452261327955355591
+    second: MVP Repo_12
+  - first:
+      213: 5083421344070722005
+    second: MVP Repo_13
+  - first:
+      213: 1593051379475309090
+    second: MVP Repo_14
+  - first:
+      213: -1949859835063545993
+    second: MVP Repo_15
+  - first:
+      213: 1662928478751504198
+    second: MVP Repo_16
+  - first:
+      213: 6580317672804319929
+    second: MVP Repo_17
+  - first:
+      213: 1460179016553199418
+    second: MVP Repo_18
+  - first:
+      213: 88224871876973483
+    second: MVP Repo_19
+  - first:
+      213: -7565249701048297253
+    second: MVP Repo_20
+  - first:
+      213: -5035024659098062500
+    second: MVP Repo_21
+  - first:
+      213: -2274384620681218495
+    second: MVP Repo_22
+  - first:
+      213: 2136693569871852984
+    second: MVP Repo_23
+  - first:
+      213: 4971150805681583787
+    second: MVP Repo_24
+  - first:
+      213: 162230635921019455
+    second: MVP Repo_25
+  - first:
+      213: 1759075360002346475
+    second: MVP Repo_26
+  - first:
+      213: -8964957829905137031
+    second: MVP Repo_27
+  - first:
+      213: -3395472299138280319
+    second: MVP Repo_28
+  - first:
+      213: -3172879989801992793
+    second: MVP Repo_29
+  - first:
+      213: 7995589459125378905
+    second: MVP Repo_30
+  - first:
+      213: 7311373070663350299
+    second: MVP Repo_31
+  - first:
+      213: 8354662674728606837
+    second: MVP Repo_32
+  - first:
+      213: -5397582518145068251
+    second: MVP Repo_33
+  - first:
+      213: -6885169761316064287
+    second: MVP Repo_34
+  - first:
+      213: 8075519275272768100
+    second: MVP Repo_35
+  - first:
+      213: 2308014155235188187
+    second: MVP Repo_36
+  - first:
+      213: 5270556967315890222
+    second: MVP Repo_37
+  - first:
+      213: -4884147763020563894
+    second: MVP Repo_38
+  - first:
+      213: -1015867638649581158
+    second: MVP Repo_39
+  - first:
+      213: -5299564536507488340
+    second: MVP Repo_40
+  - first:
+      213: -6536480775194219387
+    second: MVP Repo_41
+  - first:
+      213: -8305219631593400671
+    second: MVP Repo_42
+  - first:
+      213: -175297885905254477
+    second: MVP Repo_43
+  - first:
+      213: -3904971336663162112
+    second: MVP Repo_44
+  - first:
+      213: -1884082472075907365
+    second: MVP Repo_45
+  - first:
+      213: 4145754142538267043
+    second: MVP Repo_46
+  - first:
+      213: -2238293794142697801
+    second: MVP Repo_47
+  - first:
+      213: -2147252365500716429
+    second: MVP Repo_48
+  - first:
+      213: 6491084071228173813
+    second: MVP Repo_49
+  - first:
+      213: -1278525127655878821
+    second: MVP Repo_50
+  - first:
+      213: -1276978001646906984
+    second: MVP Repo_51
+  - first:
+      213: 3026724598415606604
+    second: MVP Repo_52
+  - first:
+      213: 7027311166627228059
+    second: MVP Repo_53
+  - first:
+      213: -6228086317036473302
+    second: MVP Repo_54
+  - first:
+      213: 8771742140990839607
+    second: MVP Repo_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MVP Repo_0
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 4632
+        width: 375
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aeda890a546b8ad0800000000000000
+      internalID: -2698953213808550236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_1
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 4632
+        width: 376
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36b73f6cb4bfbcf0800000000000000
+      internalID: -234269934187203011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_2
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 4632
+        width: 376
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fcc36c8f94e8190800000000000000
+      internalID: -7958342158690496760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_3
+      rect:
+        serializedVersion: 2
+        x: 2476
+        y: 4632
+        width: 377
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680d71c5c47d3c470800000000000000
+      internalID: 8413805251820769414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_4
+      rect:
+        serializedVersion: 2
+        x: 3244
+        y: 4632
+        width: 377
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11682e55edaec5cb0800000000000000
+      internalID: -4873762456077171183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_5
+      rect:
+        serializedVersion: 2
+        x: 4011
+        y: 4632
+        width: 378
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94249cd70ccaf64e0800000000000000
+      internalID: -1986178967903059383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_6
+      rect:
+        serializedVersion: 2
+        x: 4779
+        y: 4633
+        width: 378
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f309555e29fcd4d40800000000000000
+      internalID: 5570336543946936383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_7
+      rect:
+        serializedVersion: 2
+        x: 5547
+        y: 4633
+        width: 378
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7028f8b3498e46610800000000000000
+      internalID: 1613670289857544711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_8
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 3865
+        width: 378
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37548a358f96f6e30800000000000000
+      internalID: 4498931068042757491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_9
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 3865
+        width: 378
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed09a3535fb5e0f60800000000000000
+      internalID: 8002434696602095838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_10
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 3865
+        width: 379
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f3e2dc2e5472d30800000000000000
+      internalID: 4406567600812605306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_11
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 3864
+        width: 380
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e684a43b5543300800000000000000
+      internalID: 230903709436505738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_12
+      rect:
+        serializedVersion: 2
+        x: 3243
+        y: 3864
+        width: 380
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9381b3df186f476a0800000000000000
+      internalID: -6452261327955355591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_13
+      rect:
+        serializedVersion: 2
+        x: 4011
+        y: 3864
+        width: 380
+        height: 726
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d169f087c0fb8640800000000000000
+      internalID: 5083421344070722005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_14
+      rect:
+        serializedVersion: 2
+        x: 4779
+        y: 3864
+        width: 381
+        height: 726
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222629e0ac7ab1610800000000000000
+      internalID: 1593051379475309090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_15
+      rect:
+        serializedVersion: 2
+        x: 5548
+        y: 3864
+        width: 381
+        height: 726
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f4c319fc4b0f4e0800000000000000
+      internalID: -1949859835063545993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_16
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 3097
+        width: 380
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6473dde04a8e31710800000000000000
+      internalID: 1662928478751504198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_17
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 3096
+        width: 381
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b20ab43f0cf15b50800000000000000
+      internalID: 6580317672804319929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_18
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 3096
+        width: 380
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37f1264419934410800000000000000
+      internalID: 1460179016553199418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_19
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 3097
+        width: 380
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3d494bd00793100800000000000000
+      internalID: 88224871876973483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_20
+      rect:
+        serializedVersion: 2
+        x: 3249
+        y: 3097
+        width: 379
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8d2e3ba75d20790800000000000000
+      internalID: -7565249701048297253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_21
+      rect:
+        serializedVersion: 2
+        x: 4018
+        y: 3096
+        width: 378
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51b02fcfbfff1ab0800000000000000
+      internalID: -5035024659098062500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_22
+      rect:
+        serializedVersion: 2
+        x: 4788
+        y: 3096
+        width: 377
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1463fa9dc33cf60e0800000000000000
+      internalID: -2274384620681218495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_23
+      rect:
+        serializedVersion: 2
+        x: 5557
+        y: 3096
+        width: 376
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5b21a2b7f07ad10800000000000000
+      internalID: 2136693569871852984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_24
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 2328
+        width: 376
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba63c89c1531df440800000000000000
+      internalID: 4971150805681583787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_25
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 2328
+        width: 375
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3212c167eb504200800000000000000
+      internalID: 162230635921019455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_26
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 2329
+        width: 375
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed051e48bd796810800000000000000
+      internalID: 1759075360002346475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_27
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 2329
+        width: 375
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972c5222a52169380800000000000000
+      internalID: -8964957829905137031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_28
+      rect:
+        serializedVersion: 2
+        x: 3257
+        y: 2329
+        width: 374
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1841f251febd0e0d0800000000000000
+      internalID: -3395472299138280319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_29
+      rect:
+        serializedVersion: 2
+        x: 4026
+        y: 2329
+        width: 373
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad38ecb57aa7f3d0800000000000000
+      internalID: -3172879989801992793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_30
+      rect:
+        serializedVersion: 2
+        x: 4795
+        y: 2329
+        width: 373
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f9609204a06fe60800000000000000
+      internalID: 7995589459125378905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_31
+      rect:
+        serializedVersion: 2
+        x: 5563
+        y: 2329
+        width: 373
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18fe390217377560800000000000000
+      internalID: 7311373070663350299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_32
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1560
+        width: 372
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cd9611079b1f370800000000000000
+      internalID: 8354662674728606837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_33
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1561
+        width: 372
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523da102c4fe715b0800000000000000
+      internalID: -5397582518145068251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_34
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 1560
+        width: 372
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3be7ec496f270a0800000000000000
+      internalID: -6885169761316064287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_35
+      rect:
+        serializedVersion: 2
+        x: 2492
+        y: 1560
+        width: 372
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a0473bef1021070800000000000000
+      internalID: 8075519275272768100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_36
+      rect:
+        serializedVersion: 2
+        x: 3260
+        y: 1560
+        width: 372
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdddd5355a6b70020800000000000000
+      internalID: 2308014155235188187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_37
+      rect:
+        serializedVersion: 2
+        x: 4028
+        y: 1560
+        width: 371
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20e25d13a7c42940800000000000000
+      internalID: 5270556967315890222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_38
+      rect:
+        serializedVersion: 2
+        x: 4796
+        y: 1560
+        width: 371
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4af3a2ac75083cb0800000000000000
+      internalID: -4884147763020563894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_39
+      rect:
+        serializedVersion: 2
+        x: 5563
+        y: 1560
+        width: 371
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a911a73d3c9e6e1f0800000000000000
+      internalID: -1015867638649581158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_40
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 793
+        width: 372
+        height: 727
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7a631e12a2476b0800000000000000
+      internalID: -5299564536507488340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_41
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 792
+        width: 372
+        height: 728
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ce061ed51c945a0800000000000000
+      internalID: -6536480775194219387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_42
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 792
+        width: 373
+        height: 726
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6564d7fbeedbc80800000000000000
+      internalID: -8305219631593400671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_43
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 792
+        width: 374
+        height: 726
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b78db46087319df0800000000000000
+      internalID: -175297885905254477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_44
+      rect:
+        serializedVersion: 2
+        x: 3255
+        y: 793
+        width: 374
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0032c1c3241cec9c0800000000000000
+      internalID: -3904971336663162112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_45
+      rect:
+        serializedVersion: 2
+        x: 4023
+        y: 792
+        width: 373
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde206459f46ad5e0800000000000000
+      internalID: -1884082472075907365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_46
+      rect:
+        serializedVersion: 2
+        x: 4789
+        y: 793
+        width: 375
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9f8107d6da88930800000000000000
+      internalID: 4145754142538267043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_47
+      rect:
+        serializedVersion: 2
+        x: 5556
+        y: 792
+        width: 375
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6c92937abffe0e0800000000000000
+      internalID: -2238293794142697801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_48
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 24
+        width: 375
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a6637a95d6332e0800000000000000
+      internalID: -2147252365500716429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_49
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 25
+        width: 375
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd60c05296f41a50800000000000000
+      internalID: 6491084071228173813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_50
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 24
+        width: 375
+        height: 725
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f09a99b24c14ee0800000000000000
+      internalID: -1278525127655878821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_51
+      rect:
+        serializedVersion: 2
+        x: 2481
+        y: 24
+        width: 374
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89119d1f543474ee0800000000000000
+      internalID: -1276978001646906984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_52
+      rect:
+        serializedVersion: 2
+        x: 3247
+        y: 24
+        width: 375
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43cf796cf5110a20800000000000000
+      internalID: 3026724598415606604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_53
+      rect:
+        serializedVersion: 2
+        x: 4015
+        y: 25
+        width: 375
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99a3f41646068160800000000000000
+      internalID: 7027311166627228059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_54
+      rect:
+        serializedVersion: 2
+        x: 4782
+        y: 24
+        width: 375
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24f1921e746199a0800000000000000
+      internalID: -6228086317036473302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MVP Repo_55
+      rect:
+        serializedVersion: 2
+        x: 5548
+        y: 24
+        width: 377
+        height: 723
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b5517a00d7bb970800000000000000
+      internalID: 8771742140990839607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MVP Repo_0: -2698953213808550236
+      MVP Repo_1: -234269934187203011
+      MVP Repo_10: 4406567600812605306
+      MVP Repo_11: 230903709436505738
+      MVP Repo_12: -6452261327955355591
+      MVP Repo_13: 5083421344070722005
+      MVP Repo_14: 1593051379475309090
+      MVP Repo_15: -1949859835063545993
+      MVP Repo_16: 1662928478751504198
+      MVP Repo_17: 6580317672804319929
+      MVP Repo_18: 1460179016553199418
+      MVP Repo_19: 88224871876973483
+      MVP Repo_2: -7958342158690496760
+      MVP Repo_20: -7565249701048297253
+      MVP Repo_21: -5035024659098062500
+      MVP Repo_22: -2274384620681218495
+      MVP Repo_23: 2136693569871852984
+      MVP Repo_24: 4971150805681583787
+      MVP Repo_25: 162230635921019455
+      MVP Repo_26: 1759075360002346475
+      MVP Repo_27: -8964957829905137031
+      MVP Repo_28: -3395472299138280319
+      MVP Repo_29: -3172879989801992793
+      MVP Repo_3: 8413805251820769414
+      MVP Repo_30: 7995589459125378905
+      MVP Repo_31: 7311373070663350299
+      MVP Repo_32: 8354662674728606837
+      MVP Repo_33: -5397582518145068251
+      MVP Repo_34: -6885169761316064287
+      MVP Repo_35: 8075519275272768100
+      MVP Repo_36: 2308014155235188187
+      MVP Repo_37: 5270556967315890222
+      MVP Repo_38: -4884147763020563894
+      MVP Repo_39: -1015867638649581158
+      MVP Repo_4: -4873762456077171183
+      MVP Repo_40: -5299564536507488340
+      MVP Repo_41: -6536480775194219387
+      MVP Repo_42: -8305219631593400671
+      MVP Repo_43: -175297885905254477
+      MVP Repo_44: -3904971336663162112
+      MVP Repo_45: -1884082472075907365
+      MVP Repo_46: 4145754142538267043
+      MVP Repo_47: -2238293794142697801
+      MVP Repo_48: -2147252365500716429
+      MVP Repo_49: 6491084071228173813
+      MVP Repo_5: -1986178967903059383
+      MVP Repo_50: -1278525127655878821
+      MVP Repo_51: -1276978001646906984
+      MVP Repo_52: 3026724598415606604
+      MVP Repo_53: 7027311166627228059
+      MVP Repo_54: -6228086317036473302
+      MVP Repo_55: 8771742140990839607
+      MVP Repo_6: 5570336543946936383
+      MVP Repo_7: 1613670289857544711
+      MVP Repo_8: 4498931068042757491
+      MVP Repo_9: 8002434696602095838
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

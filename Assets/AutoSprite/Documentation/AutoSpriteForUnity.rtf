@@ -1,0 +1,178 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Arial-BoldMT;\f1\fswiss\fcharset0 ArialMT;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww12000\viewh15840\viewkind0
+\deftab720
+\pard\pardeftab720\qc\partightenfactor0
+
+\f0\b\fs32 \cf0 AutoSprite for Unity\
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs20 \cf0 Offline Documentation v1.0\
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf0 Quick TLDR\
+- Make an API key at `https://www.autosprite.io/apikey`.\
+- Paste the key into the AutoSprite window's API field.\
+- Click **Get Characters** to sync your library.\
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+Table of Contents\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0 \cf0 1. Introduction\
+2. Package Contents\
+3. Requirements\
+4. Installation\
+5. Setup Guide\
+6. AutoSprite Window Overview\
+7. Script Reference\
+\pard\pardeftab720\li720\partightenfactor0
+\cf0 7.1 AutoSpriteWindow\
+7.2 AutoSpriteClient\
+7.3 SpriteSheetImporter\
+7.4 AnimationBuilder\
+7.5 AutoSpriteSettings\
+\pard\pardeftab720\partightenfactor0
+\cf0 8. Troubleshooting and Support\
+\
+\pard\pardeftab720\partightenfactor0
+
+\f0\b\fs24 \cf0 1. Introduction\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 AutoSprite for Unity streamlines the process of bringing characters generated on autosprite.io into the Unity Editor. The tooling ships with an editor window, automated import pipeline, and helper utilities that slice spritesheets, build animation clips, and optionally generate prefabs for rapid iteration.\
+\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs24 \cf0 2. Package Contents\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 The package installs under `Assets/AutoSprite`. Key folders include:\
+- `Editor` \'e2\'80\'94 contains all C# editor scripts and the shared settings asset.\
+- `Documentation` \'e2\'80\'94 hosts this offline reference.\
+- `Imported` \'e2\'80\'94 runtime workspace where downloaded spritesheets, metadata, and generated assets are written. You can delete this folder before distribution; it will be recreated on demand.\
+- `TestData` \'e2\'80\'94 optional local fixtures for internal testing. Remove it prior to publishing if you do not intend to share sample characters.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs24 \cf0 3. Requirements\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 - Unity Editor 2021.3 LTS or newer (tested with current LTS releases).\
+- Editor scripting support enabled; package must remain inside an editor assembly folder (already configured under `Assets/AutoSprite/Editor`).\
+- Internet access to `https://www.autosprite.io` for browsing characters and downloading spritesheets.\
+- A valid AutoSprite account and API key.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs24 \cf0 4. Installation\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 1. Open your Unity project.\
+2. Import the AutoSprite for Unity package (via the Unity Asset Store package, the Package Manager, or by dragging the `Assets/AutoSprite` folder into your project).\
+3. Allow Unity to recompile scripts. The editor window registers under `Window > AutoSprite`.\
+4. Confirm that `Assets/AutoSprite/Editor/AutoSpriteSettings.asset` exists. It is created automatically on first launch; if Unity prompts to save, accept the default location.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs24 \cf0 5. Setup Guide\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 Step 1. Launch the AutoSprite window: choose `Window > AutoSprite`. Dock it anywhere in the editor.\
+Step 2. Create or log in to your AutoSprite account at `https://www.autosprite.io`.\
+Step 3. Navigate to `https://www.autosprite.io/apikey` and select **Create API Key**. Copy the generated key.\
+Step 4. In the AutoSprite window, locate the **API Authentication** panel. Click **Create API Key** if you need to reopen the web page, then paste the key into the **API Key** field. Toggle **Show/Hide** if you need to confirm the value.\
+Step 5. Press **Get Characters** to fetch the first page of characters from your AutoSprite library. Use the search field to filter the list, and **Load More** to paginate when additional pages are available.\
+Step 6. Expand a character entry to view available spritesheets. Use **Import** to download a single animation or **Import All** to pull every spritesheet for that character. Imported content is written to `Assets/AutoSprite/Imported/<CharacterName>/`.\
+Step 7. Once imported, Unity assets (textures, sliced sprites, animation clips, controllers, and optional prefabs) are ready for placement in your scenes. Drag the generated prefab or animation clips into your project as needed.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs24 \cf0 6. AutoSprite Window Overview\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 - **Getting Started** \'e2\'80\'94 quick links to account creation and API key management on autosprite.io.\
+- **API Authentication** \'e2\'80\'94 stores your API base URL and key inside `AutoSpriteSettings.asset`. Keys are saved locally only.\
+- **Character Browser** \'e2\'80\'94 displays cloud characters, supports filtering, pagination, and one-click imports. Progress and warnings appear in the status bar at the bottom of the window.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs24 \cf0 7. Script Reference\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 The following editor scripts power the integration. All scripts reside under `Assets/AutoSprite/Editor`.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs22 \cf0 7.1 AutoSpriteWindow (`Editor/AutoSpriteWindow.cs`)\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 - Provides the editor UI, menu registration (`[MenuItem("Window/AutoSprite")]`), and scrollable layout for setup, authentication, and character browsing.\
+- Persists user preferences (API key visibility, search text, foldout state) during a session.\
+- Key methods:\
+    - `OnEnable()` loads or creates `AutoSpriteSettings` and instantiates `AutoSpriteClient`.\
+    - `FetchCharacters(bool reset)` retrieves character pages asynchronously, handling pagination cursors and status messaging.\
+    - `ImportSpritesheet` and `ImportAllSpritesheets` orchestrate downloads, import them through `SpriteSheetImporter`, refresh the AssetDatabase, and ping the output folder.\
+- Uses `EnsureImportedFolder()` to guarantee the local `Assets/AutoSprite/Imported` workspace exists before saving assets.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs22 \cf0 7.2 AutoSpriteClient (`Editor/AutoSpriteClient.cs`)\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 - Wraps UnityWebRequest calls to the AutoSprite REST API.\
+- `GetCharactersAsync(int limit, string cursor)` fetches paginated character data and returns a `CharacterPage` containing items plus a continuation cursor.\
+- `DownloadBinaryAsync(string url)` and `DownloadTextAsync(string url)` resolve relative or absolute URLs, attach the bearer token, and return spritesheet bytes or JSON metadata.\
+- All methods enforce argument validation and raise detailed exceptions for error responses.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs22 \cf0 7.3 SpriteSheetImporter (`Editor/SpriteSheetImporter.cs`)\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 - Converts AutoSprite atlas metadata into sliced sprites, animation clips, and optional prefabs.\
+- Entry points:\
+    - `ImportSpritesheetFromBytes` \'e2\'80\'94 used by the window after downloading assets.\
+    - `ImportSpritesheetFromLocal` and `ImportSpritesheetFromAtlas` \'e2\'80\'94 utility helpers for manual workflows.\
+- Creates a sanitized output folder under `Assets/AutoSprite/Imported`, writes textures and JSON, then uses Unity's Sprite Data Provider API to slice frames.\
+- Builds animation clips via `AnimationBuilder.BuildSpriteClip`, respecting per-frame durations, looping, and frame rate.\
+- When `buildAnimator` is true, generates an Animator Controller and prefab to accelerate scene placement.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs22 \cf0 7.4 AnimationBuilder (`Editor/AnimationBuilder.cs`)\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 - Houses reusable helpers for constructing animation assets.\
+- `BuildSpriteClip` creates an `AnimationClip` that keyframes a `SpriteRenderer`'s `m_Sprite` property.\
+- `CreateOrUpdateAnimator` collects character clips, rebuilds the default layer state machine, and picks an idle clip as the default state when available.\
+- `CreateOrUpdatePrefab` ensures a prefab contains a `SpriteRenderer` and `Animator` bound to the generated controller, updating existing prefabs in place.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs22 \cf0 7.5 AutoSpriteSettings (`Editor/AutoSpriteSettings.cs`)\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 - ScriptableObject that persists the API base URL and API key. Located at `Assets/AutoSprite/Editor/AutoSpriteSettings.asset`.\
+- `LoadOrCreate()` ensures the asset exists and initializes `baseUrl` to the production endpoint.\
+- `Save()` flags the asset dirty so Unity writes changes to disk.\
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs24 \cf0 8. Troubleshooting and Support\
+\pard\pardeftab720\partightenfactor0
+
+\fs20 \cf0 - **No characters appear after pressing Get Characters** \'e2\'80\'94 confirm the API key is valid and has active characters on autosprite.io. Check the Unity Console for any HTTP error logs.\
+- **Imports succeed but sprites are blank** \'e2\'80\'94 verify the project uses URP/Standard Render Pipeline-compatible materials, and ensure textures are not overridden by project-wide import settings.\
+- **Animator or prefab missing** \'e2\'80\'94 enable the "Build Animator" toggle in your workflow (default behavior in the AutoSprite window). Reimport to regenerate animation assets.\
+- **Source control clutter** \'e2\'80\'94 keep `Assets/AutoSprite/Imported/` inside your `.gitignore` to avoid committing generated files.\
+- For further assistance, visit `https://www.autosprite.io` or contact support via the dashboard.\
+\
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs18 \cf0 End of Document\
+}
