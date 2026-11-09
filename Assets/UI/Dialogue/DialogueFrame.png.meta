@@ -1,0 +1,1757 @@
+fileFormatVersion: 2
+guid: a6ac3822af4ffb0499fd2280a3d82596
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3086331183953859586
+    second: DialogueFrame 1_0
+  - first:
+      213: 914408674785004509
+    second: DialogueFrame 1_1
+  - first:
+      213: -4887175227467566663
+    second: DialogueFrame 1_2
+  - first:
+      213: -106033516336187599
+    second: DialogueFrame 1_3
+  - first:
+      213: 209734816963848136
+    second: DialogueFrame 1_4
+  - first:
+      213: -3873480717738798638
+    second: DialogueFrame 1_5
+  - first:
+      213: -8191845967163936489
+    second: DialogueFrame 1_6
+  - first:
+      213: -4140691621767665537
+    second: DialogueFrame 1_7
+  - first:
+      213: -7899584286848018557
+    second: DialogueFrame 1_8
+  - first:
+      213: 7874853113598588422
+    second: DialogueFrame 1_9
+  - first:
+      213: -7983225144344985649
+    second: DialogueFrame 1_10
+  - first:
+      213: -7791105341204520046
+    second: DialogueFrame 1_11
+  - first:
+      213: -2742706055397262499
+    second: DialogueFrame 1_12
+  - first:
+      213: 4315425541179151532
+    second: DialogueFrame 1_13
+  - first:
+      213: -7925881258203357616
+    second: DialogueFrame 1_14
+  - first:
+      213: -2665045336396211040
+    second: DialogueFrame 1_15
+  - first:
+      213: 9159861926618487297
+    second: DialogueFrame 1_16
+  - first:
+      213: -1458248382983499257
+    second: DialogueFrame 1_17
+  - first:
+      213: 2903833489408770835
+    second: DialogueFrame 1_18
+  - first:
+      213: 2109835300346272826
+    second: DialogueFrame 1_19
+  - first:
+      213: 6882103180207569989
+    second: DialogueFrame 1_20
+  - first:
+      213: 2650770302113068566
+    second: DialogueFrame 1_21
+  - first:
+      213: 5056001060370256642
+    second: DialogueFrame 1_22
+  - first:
+      213: 4728369298983095266
+    second: DialogueFrame 1_23
+  - first:
+      213: 3013352326730706577
+    second: DialogueFrame 1_24
+  - first:
+      213: 4719915337295364828
+    second: DialogueFrame 1_25
+  - first:
+      213: -6017837963786857666
+    second: DialogueFrame 1_26
+  - first:
+      213: -732085886313610652
+    second: DialogueFrame 1_27
+  - first:
+      213: 3921084378726038499
+    second: DialogueFrame 1_28
+  - first:
+      213: -1423748609030677536
+    second: DialogueFrame 1_29
+  - first:
+      213: 5088794411593230429
+    second: DialogueFrame 1_30
+  - first:
+      213: 7989651877395715379
+    second: DialogueFrame 1_31
+  - first:
+      213: -2331475149247450146
+    second: DialogueFrame 1_32
+  - first:
+      213: 2877536744613462266
+    second: DialogueFrame 1_33
+  - first:
+      213: 7111003376954937124
+    second: DialogueFrame 1_34
+  - first:
+      213: 1173002387143526203
+    second: DialogueFrame 1_35
+  - first:
+      213: -4797554437064197527
+    second: DialogueFrame 1_36
+  - first:
+      213: 761465681322774245
+    second: DialogueFrame 1_37
+  - first:
+      213: -1541224736938495696
+    second: DialogueFrame 1_38
+  - first:
+      213: 4731312589539162182
+    second: DialogueFrame 1_39
+  - first:
+      213: -8022268176661969039
+    second: DialogueFrame 1_40
+  - first:
+      213: -1484283343496833032
+    second: DialogueFrame 1_41
+  - first:
+      213: 6861326527272761265
+    second: DialogueFrame 1_42
+  - first:
+      213: -3453813780515181055
+    second: DialogueFrame 1_43
+  - first:
+      213: -9192427661688395879
+    second: DialogueFrame 1_44
+  - first:
+      213: 2950024992376091369
+    second: DialogueFrame 1_45
+  - first:
+      213: -6269815970164501937
+    second: DialogueFrame 1_46
+  - first:
+      213: 5816709515693580802
+    second: DialogueFrame 1_47
+  - first:
+      213: -3941217080078398941
+    second: DialogueFrame 1_48
+  - first:
+      213: 312004967713295614
+    second: DialogueFrame 1_49
+  - first:
+      213: 8028279436785182748
+    second: DialogueFrame 1_50
+  - first:
+      213: 6825548190279494751
+    second: DialogueFrame 1_51
+  - first:
+      213: -502991553664940013
+    second: DialogueFrame 1_52
+  - first:
+      213: 2011035935283786855
+    second: DialogueFrame 1_53
+  - first:
+      213: -8695751873007761339
+    second: DialogueFrame 1_54
+  - first:
+      213: -5452940449412883123
+    second: DialogueFrame 1_55
+  - first:
+      213: -34480290595922597
+    second: DialogueFrame 1_56
+  - first:
+      213: 3047932660458558980
+    second: DialogueFrame 1_57
+  - first:
+      213: -8181952547725263760
+    second: DialogueFrame 1_58
+  - first:
+      213: -4428560703818501050
+    second: DialogueFrame 1_59
+  - first:
+      213: -3836022538686771205
+    second: DialogueFrame 1_60
+  - first:
+      213: 4453855900272978505
+    second: DialogueFrame 1_61
+  - first:
+      213: 74931360848211965
+    second: DialogueFrame 1_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DialogueFrame 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 1602
+        height: 887
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb2839e3262b25d0800000000000000
+      internalID: -3086331183953859586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_1
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 907
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb881058d1a0bc00800000000000000
+      internalID: 914408674785004509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_2
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 907
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1f4b326044d2cb0800000000000000
+      internalID: -4887175227467566663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_3
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 907
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137fe74241b478ef0800000000000000
+      internalID: -106033516336187599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_4
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 908
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7692e64b029e200800000000000000
+      internalID: 209734816963848136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_5
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 893
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d19ade4fc1ae3ac0800000000000000
+      internalID: -3873480717738798638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_6
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 888
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7113a70ce77b05e80800000000000000
+      internalID: -8191845967163936489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_7
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 894
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f782a1888ee4986c0800000000000000
+      internalID: -4140691621767665537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_8
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 890
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3879a25e1f90f5290800000000000000
+      internalID: -7899584286848018557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_9
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 893
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6063c6e1f29194d60800000000000000
+      internalID: 7874853113598588422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_10
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 890
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfb9553703e53190800000000000000
+      internalID: -7983225144344985649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_11
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 893
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2932bd1a8fe60e390800000000000000
+      internalID: -7791105341204520046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_12
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 895
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bbbb4cf53ffe9d0800000000000000
+      internalID: -2742706055397262499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_13
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 775
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca491a46aa873eb30800000000000000
+      internalID: 4315425541179151532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 5
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05edcd02dfc910290800000000000000
+      internalID: -7925881258203357616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_15
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 431
+        width: 47
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acdac5f26bd30bd0800000000000000
+      internalID: -2665045336396211040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_16
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 382
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a58b724ed5e1f70800000000000000
+      internalID: 9159861926618487297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_17
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 145
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7021bf162d243cbe0800000000000000
+      internalID: -1458248382983499257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_18
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 151
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313c7176c2d7c4820800000000000000
+      internalID: 2903833489408770835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_19
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 155
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c18bbf604a74d10800000000000000
+      internalID: 2109835300346272826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_20
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 151
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cbbd32164228f50800000000000000
+      internalID: 6882103180207569989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_21
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 151
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616ba9e9b8d69c420800000000000000
+      internalID: 2650770302113068566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_22
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 137
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2031e533d268a2640800000000000000
+      internalID: 5056001060370256642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_23
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 135
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb00c053da8e9140800000000000000
+      internalID: 4728369298983095266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_24
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 145
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e61e9c9f391d920800000000000000
+      internalID: 3013352326730706577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_25
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 133
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd28869fdf1808140800000000000000
+      internalID: 4719915337295364828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_26
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 123
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33df9c71485c7ca0800000000000000
+      internalID: -6017837963786857666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_27
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 124
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4624331e3cb17d5f0800000000000000
+      internalID: -732085886313610652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_28
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 112
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb7c48b77d7a6630800000000000000
+      internalID: 3921084378726038499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_29
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 129
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb1545fe24dd3ce0800000000000000
+      internalID: -1423748609030677536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_30
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 130
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58e1064e870f9640800000000000000
+      internalID: 5088794411593230429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_31
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 110
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335543f2d02f0ee60800000000000000
+      internalID: 7989651877395715379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_32
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 135
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3747654bfe4afd0800000000000000
+      internalID: -2331475149247450146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_33
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 131
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0c1d26c601fe720800000000000000
+      internalID: 2877536744613462266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_34
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 110
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f800845eb5fa260800000000000000
+      internalID: 7111003376954937124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_35
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 102
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37006ec477574010800000000000000
+      internalID: 1173002387143526203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_36
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 114
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a703478a9ab6db0800000000000000
+      internalID: -4797554437064197527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_37
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 104
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee05e3b005419a00800000000000000
+      internalID: 761465681322774245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_38
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 110
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0317cbb74487c9ae0800000000000000
+      internalID: -1541224736938495696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_39
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 112
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648b0dc8bbff8a140800000000000000
+      internalID: 4731312589539162182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_40
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 116
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177842dd89d2ba090800000000000000
+      internalID: -8022268176661969039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_41
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 91
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f797d4c924c66be0800000000000000
+      internalID: -1484283343496833032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_42
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 92
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7be0aaf14583f50800000000000000
+      internalID: 6861326527272761265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_43
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 78
+        width: 52
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e2b0c6aa69110d0800000000000000
+      internalID: -3453813780515181055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_44
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997a699cebfed6080800000000000000
+      internalID: -9192427661688395879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_45
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 82
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2f915c91890f820800000000000000
+      internalID: 2950024992376091369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_46
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 80
+        width: 35
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42164318932df8a0800000000000000
+      internalID: -6269815970164501937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_47
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 78
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202ec8c7c7a19b050800000000000000
+      internalID: 5816709515693580802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_48
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 80
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a893772fbfd49c0800000000000000
+      internalID: -3941217080078398941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_49
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 64
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc45b47dd6745400800000000000000
+      internalID: 312004967713295614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_50
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 68
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c186723bc9d2a6f60800000000000000
+      internalID: 8028279436785182748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_51
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 83
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c6bee6ae739be50800000000000000
+      internalID: 6825548190279494751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_52
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 84
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31887cec8d30509f0800000000000000
+      internalID: -502991553664940013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_53
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 80
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764b2293782a8eb10800000000000000
+      internalID: 2011035935283786855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_54
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 76
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5484f6a5ebb725780800000000000000
+      internalID: -8695751873007761339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_55
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 84
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4dd26b5d834354b0800000000000000
+      internalID: -5452940449412883123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_56
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 78
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d174fbb50858ff0800000000000000
+      internalID: -34480290595922597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_57
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 82
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40691f52b9e6c4a20800000000000000
+      internalID: 3047932660458558980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_58
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 66
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cbbb7f18dd37e80800000000000000
+      internalID: -8181952547725263760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_59
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 74
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644f4aed0879a82c0800000000000000
+      internalID: -4428560703818501050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_60
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 66
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffce2f33d5b3cac0800000000000000
+      internalID: -3836022538686771205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_61
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a6c8008564fcd30800000000000000
+      internalID: 4453855900272978505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DialogueFrame 1_62
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 31
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffe4e9fca53a0100800000000000000
+      internalID: 74931360848211965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DialogueFrame 1_0: -3086331183953859586
+      DialogueFrame 1_1: 914408674785004509
+      DialogueFrame 1_10: -7983225144344985649
+      DialogueFrame 1_11: -7791105341204520046
+      DialogueFrame 1_12: -2742706055397262499
+      DialogueFrame 1_13: 4315425541179151532
+      DialogueFrame 1_14: -7925881258203357616
+      DialogueFrame 1_15: -2665045336396211040
+      DialogueFrame 1_16: 9159861926618487297
+      DialogueFrame 1_17: -1458248382983499257
+      DialogueFrame 1_18: 2903833489408770835
+      DialogueFrame 1_19: 2109835300346272826
+      DialogueFrame 1_2: -4887175227467566663
+      DialogueFrame 1_20: 6882103180207569989
+      DialogueFrame 1_21: 2650770302113068566
+      DialogueFrame 1_22: 5056001060370256642
+      DialogueFrame 1_23: 4728369298983095266
+      DialogueFrame 1_24: 3013352326730706577
+      DialogueFrame 1_25: 4719915337295364828
+      DialogueFrame 1_26: -6017837963786857666
+      DialogueFrame 1_27: -732085886313610652
+      DialogueFrame 1_28: 3921084378726038499
+      DialogueFrame 1_29: -1423748609030677536
+      DialogueFrame 1_3: -106033516336187599
+      DialogueFrame 1_30: 5088794411593230429
+      DialogueFrame 1_31: 7989651877395715379
+      DialogueFrame 1_32: -2331475149247450146
+      DialogueFrame 1_33: 2877536744613462266
+      DialogueFrame 1_34: 7111003376954937124
+      DialogueFrame 1_35: 1173002387143526203
+      DialogueFrame 1_36: -4797554437064197527
+      DialogueFrame 1_37: 761465681322774245
+      DialogueFrame 1_38: -1541224736938495696
+      DialogueFrame 1_39: 4731312589539162182
+      DialogueFrame 1_4: 209734816963848136
+      DialogueFrame 1_40: -8022268176661969039
+      DialogueFrame 1_41: -1484283343496833032
+      DialogueFrame 1_42: 6861326527272761265
+      DialogueFrame 1_43: -3453813780515181055
+      DialogueFrame 1_44: -9192427661688395879
+      DialogueFrame 1_45: 2950024992376091369
+      DialogueFrame 1_46: -6269815970164501937
+      DialogueFrame 1_47: 5816709515693580802
+      DialogueFrame 1_48: -3941217080078398941
+      DialogueFrame 1_49: 312004967713295614
+      DialogueFrame 1_5: -3873480717738798638
+      DialogueFrame 1_50: 8028279436785182748
+      DialogueFrame 1_51: 6825548190279494751
+      DialogueFrame 1_52: -502991553664940013
+      DialogueFrame 1_53: 2011035935283786855
+      DialogueFrame 1_54: -8695751873007761339
+      DialogueFrame 1_55: -5452940449412883123
+      DialogueFrame 1_56: -34480290595922597
+      DialogueFrame 1_57: 3047932660458558980
+      DialogueFrame 1_58: -8181952547725263760
+      DialogueFrame 1_59: -4428560703818501050
+      DialogueFrame 1_6: -8191845967163936489
+      DialogueFrame 1_60: -3836022538686771205
+      DialogueFrame 1_61: 4453855900272978505
+      DialogueFrame 1_62: 74931360848211965
+      DialogueFrame 1_7: -4140691621767665537
+      DialogueFrame 1_8: -7899584286848018557
+      DialogueFrame 1_9: 7874853113598588422
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -13,6 +13,11 @@ public class CinematicIntroController : MonoBehaviour
     [SerializeField] private Canvas menuCanvas;
     [SerializeField] private string nextSceneName = "Chapter01";
 
+    [Header("Transition to Chapter01")]
+    [SerializeField, Min(0.05f)] private float fadeToBlackDuration = 1f;
+    [SerializeField, Min(0f)] private float blackHoldDuration = 0.2f;
+    [SerializeField, Min(0.05f)] private float fadeFromBlackDuration = 1.5f;
+
     [Header("Loading Screen")]
     [SerializeField] private Sprite loadingBackground;
     [SerializeField] private TMP_FontAsset loadingFont;
@@ -45,6 +50,9 @@ public class CinematicIntroController : MonoBehaviour
     private bool busy;
     private bool loadingScene;
     private bool menuWasEnabled;
+    private CanvasGroup sceneFadeGroup;
+    private bool transitionStarted;
+    private bool videoFinished;
 
     public void PlayIntro()
     {
@@ -65,6 +73,8 @@ public class CinematicIntroController : MonoBehaviour
         busy = true;
         videoPrepared = false;
         loadingScene = false;
+        transitionStarted = false;
+        videoFinished = false;
         menuWasEnabled = menuCanvas.enabled;
         pausedPlayers.Clear();
 
@@ -139,6 +149,26 @@ public class CinematicIntroController : MonoBehaviour
         fitter.aspectRatio = (float)introClip.width / Mathf.Max(1f, introClip.height);
         fitter.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
         CreateLoadingScreen();
+        CreateSceneFade();
+    }
+
+    // A black UI image ABOVE the video and the loading screen.
+    // It remains visible while the next scene loads.
+    private void CreateSceneFade()
+    {
+        GameObject fade = new GameObject("ChapterTransitionFade",
+            typeof(RectTransform), typeof(Image), typeof(CanvasGroup));
+        fade.transform.SetParent(overlay.transform, false);
+        Stretch(fade.GetComponent<RectTransform>());
+
+        Image image = fade.GetComponent<Image>();
+        image.color = Color.black;
+        image.raycastTarget = false;
+
+        sceneFadeGroup = fade.GetComponent<CanvasGroup>();
+        sceneFadeGroup.alpha = 0f;
+        sceneFadeGroup.interactable = false;
+        sceneFadeGroup.blocksRaycasts = false;
     }
 
     private static void Stretch(RectTransform rect)
@@ -376,12 +406,89 @@ public class CinematicIntroController : MonoBehaviour
         videoPrepared = true;
     }
 
+    private void Update()
+    {
+        // Start fading during the LAST seconds of the video, when its
+        // duration is available. OnFinished provides a fallback.
+        if (!busy || transitionStarted || introPlayer == null ||
+            !introPlayer.isPlaying || !videoPrepared)
+            return;
+
+        double length = introPlayer.length;
+        if (length <= 0d || double.IsNaN(length) || double.IsInfinity(length))
+            return;
+
+        if (introPlayer.time >= length - fadeToBlackDuration)
+            StartCoroutine(FadeVideoAndLoadChapter());
+    }
+
     private void OnFinished(VideoPlayer player)
     {
         if (!busy || loadingScene) return;
+        videoFinished = true;
+
+        // Video duration can be unavailable on some platforms.
+        if (!transitionStarted)
+            StartCoroutine(FadeVideoAndLoadChapter());
+    }
+
+    private IEnumerator FadeVideoAndLoadChapter()
+    {
+        transitionStarted = true;
+
+        // Fade over the last moment of the video.
+        yield return FadeSceneImageTo(1f, fadeToBlackDuration);
+
+        // Do not switch scenes before the video actually ends.
+        while (!videoFinished)
+            yield return null;
+
         loadingScene = true;
-        // Keep the last frame visible while the chapter loads.
-        SceneManager.LoadSceneAsync(nextSceneName, LoadSceneMode.Single);
+        if (blackHoldDuration > 0f)
+            yield return new WaitForSecondsRealtime(blackHoldDuration);
+
+        // The coroutine must SURVIVE the unloading of Menu.
+        // DontDestroyOnLoad only works with root GameObjects.
+        transform.SetParent(null, true);
+        DontDestroyOnLoad(gameObject);
+
+        AsyncOperation operation = SceneManager.LoadSceneAsync(
+            nextSceneName, LoadSceneMode.Single);
+        if (operation == null)
+        {
+            Debug.LogError("Could not load scene: " + nextSceneName, this);
+            Destroy(gameObject);
+            yield break;
+        }
+
+        while (!operation.isDone)
+            yield return null;
+
+        // Leave one frame for Chapter01 to draw behind the black fade.
+        yield return null;
+        yield return FadeSceneImageTo(0f, fadeFromBlackDuration);
+
+        Cleanup();
+        Destroy(gameObject);
+    }
+
+    private IEnumerator FadeSceneImageTo(float target, float duration)
+    {
+        if (sceneFadeGroup == null) yield break;
+
+        float start = sceneFadeGroup.alpha;
+        float elapsed = 0f;
+        duration = Mathf.Max(0.05f, duration);
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            sceneFadeGroup.alpha = Mathf.Lerp(start, target,
+                Mathf.Clamp01(elapsed / duration));
+            yield return null;
+        }
+
+        sceneFadeGroup.alpha = target;
     }
 
     private void OnVideoError(VideoPlayer player, string message)
@@ -405,6 +512,7 @@ public class CinematicIntroController : MonoBehaviour
 
     private void Cleanup()
     {
+        sceneFadeGroup = null;
         loadingGroup = null;
         loadingText = null;
         loadingFill = null;
