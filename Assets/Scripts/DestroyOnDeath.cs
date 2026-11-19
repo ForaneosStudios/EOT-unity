@@ -24,6 +24,15 @@ public class DestroyOnDeath : MonoBehaviour
 
     private void HandleDeath()
     {
+        EnemyDeathAnimation deathAnimation =
+            GetComponentInChildren<EnemyDeathAnimation>();
+
+        if (deathAnimation != null)
+        {
+            deathAnimation.PlayDeath();
+            return;
+        }
+
         Destroy(gameObject, delay);
     }
 }

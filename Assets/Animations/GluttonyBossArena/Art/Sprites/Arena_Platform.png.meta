@@ -1,0 +1,4305 @@
+fileFormatVersion: 2
+guid: 82868ae701f74fa4994e3bb3147c5ff3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8100257633440000166
+    second: Arena_Platform_0
+  - first:
+      213: -2061589870692882962
+    second: Arena_Platform_1
+  - first:
+      213: 3704360027655688386
+    second: Arena_Platform_2
+  - first:
+      213: 7185263140855667738
+    second: Arena_Platform_3
+  - first:
+      213: -6038704704439437722
+    second: Arena_Platform_4
+  - first:
+      213: -1011903159141559807
+    second: Arena_Platform_5
+  - first:
+      213: 440968022020142561
+    second: Arena_Platform_6
+  - first:
+      213: -7285023745105992828
+    second: Arena_Platform_7
+  - first:
+      213: -760595594282869126
+    second: Arena_Platform_8
+  - first:
+      213: -1407808945435783897
+    second: Arena_Platform_9
+  - first:
+      213: -3410872888672857639
+    second: Arena_Platform_10
+  - first:
+      213: 9053243122171874776
+    second: Arena_Platform_11
+  - first:
+      213: -4590034185007427113
+    second: Arena_Platform_12
+  - first:
+      213: 5398400905764637616
+    second: Arena_Platform_13
+  - first:
+      213: -6283766440975337221
+    second: Arena_Platform_14
+  - first:
+      213: -2185809066977141292
+    second: Arena_Platform_15
+  - first:
+      213: 475503208469195407
+    second: Arena_Platform_16
+  - first:
+      213: -5982638615593801338
+    second: Arena_Platform_17
+  - first:
+      213: 1128373661482510856
+    second: Arena_Platform_18
+  - first:
+      213: 2202721104655142710
+    second: Arena_Platform_19
+  - first:
+      213: -7793909598609016627
+    second: Arena_Platform_20
+  - first:
+      213: -5633267155925750308
+    second: Arena_Platform_21
+  - first:
+      213: 4461428691252424040
+    second: Arena_Platform_22
+  - first:
+      213: -6311333842889745099
+    second: Arena_Platform_23
+  - first:
+      213: 7036565500260030770
+    second: Arena_Platform_24
+  - first:
+      213: -2134615475765478218
+    second: Arena_Platform_25
+  - first:
+      213: -3001138364363444853
+    second: Arena_Platform_26
+  - first:
+      213: 6515101973249049836
+    second: Arena_Platform_27
+  - first:
+      213: -826710832806973907
+    second: Arena_Platform_28
+  - first:
+      213: -4520268748387623669
+    second: Arena_Platform_29
+  - first:
+      213: 3760400115328342011
+    second: Arena_Platform_30
+  - first:
+      213: -6804967378589674035
+    second: Arena_Platform_31
+  - first:
+      213: 5457981094352845830
+    second: Arena_Platform_32
+  - first:
+      213: -1932877714422052824
+    second: Arena_Platform_33
+  - first:
+      213: -2488352214788277568
+    second: Arena_Platform_34
+  - first:
+      213: 1658277648213867630
+    second: Arena_Platform_35
+  - first:
+      213: 3589813483295688377
+    second: Arena_Platform_36
+  - first:
+      213: -3793056949714414238
+    second: Arena_Platform_37
+  - first:
+      213: 2162361305076039130
+    second: Arena_Platform_38
+  - first:
+      213: 8453721674944382903
+    second: Arena_Platform_39
+  - first:
+      213: 2157102714652187082
+    second: Arena_Platform_40
+  - first:
+      213: -5211973766806738967
+    second: Arena_Platform_41
+  - first:
+      213: 5973137798312026343
+    second: Arena_Platform_42
+  - first:
+      213: -8197933314498762557
+    second: Arena_Platform_43
+  - first:
+      213: 6206325602807995324
+    second: Arena_Platform_44
+  - first:
+      213: 5772319050461144584
+    second: Arena_Platform_45
+  - first:
+      213: 723489337771488255
+    second: Arena_Platform_46
+  - first:
+      213: -3191971704321930006
+    second: Arena_Platform_47
+  - first:
+      213: 2449633374566473469
+    second: Arena_Platform_48
+  - first:
+      213: 2452942528488423076
+    second: Arena_Platform_49
+  - first:
+      213: -255604395820000103
+    second: Arena_Platform_50
+  - first:
+      213: 8358208560304625524
+    second: Arena_Platform_51
+  - first:
+      213: -333274513322660462
+    second: Arena_Platform_52
+  - first:
+      213: -8875346335442567447
+    second: Arena_Platform_53
+  - first:
+      213: -3112940221696943578
+    second: Arena_Platform_54
+  - first:
+      213: 9150284399433012166
+    second: Arena_Platform_55
+  - first:
+      213: -4078349511106734269
+    second: Arena_Platform_56
+  - first:
+      213: -7552977276633385947
+    second: Arena_Platform_57
+  - first:
+      213: 5945651105024125837
+    second: Arena_Platform_58
+  - first:
+      213: -5869714689010346009
+    second: Arena_Platform_59
+  - first:
+      213: 2298994202909229266
+    second: Arena_Platform_60
+  - first:
+      213: 6476386205594384712
+    second: Arena_Platform_61
+  - first:
+      213: -2087807328604925459
+    second: Arena_Platform_62
+  - first:
+      213: 4122704429954330030
+    second: Arena_Platform_63
+  - first:
+      213: -6402902489269758829
+    second: Arena_Platform_64
+  - first:
+      213: 296669654982602246
+    second: Arena_Platform_65
+  - first:
+      213: -4275932483312670289
+    second: Arena_Platform_66
+  - first:
+      213: -5226116608534963186
+    second: Arena_Platform_67
+  - first:
+      213: 2156626187305185110
+    second: Arena_Platform_68
+  - first:
+      213: 1471406018441540596
+    second: Arena_Platform_69
+  - first:
+      213: -7806530694280089905
+    second: Arena_Platform_70
+  - first:
+      213: -1114090144350909955
+    second: Arena_Platform_71
+  - first:
+      213: -2600611009280656612
+    second: Arena_Platform_72
+  - first:
+      213: -8750993776964103867
+    second: Arena_Platform_73
+  - first:
+      213: 5453293873813580001
+    second: Arena_Platform_74
+  - first:
+      213: -436629336288435461
+    second: Arena_Platform_75
+  - first:
+      213: 2240234431925691681
+    second: Arena_Platform_76
+  - first:
+      213: -650030781103180539
+    second: Arena_Platform_77
+  - first:
+      213: -2955240133040269739
+    second: Arena_Platform_78
+  - first:
+      213: -3648100464241717511
+    second: Arena_Platform_79
+  - first:
+      213: -2344935095148729135
+    second: Arena_Platform_80
+  - first:
+      213: -2959059056147492758
+    second: Arena_Platform_81
+  - first:
+      213: -6576202339312364088
+    second: Arena_Platform_82
+  - first:
+      213: 208081819581158644
+    second: Arena_Platform_83
+  - first:
+      213: 6710849020667615422
+    second: Arena_Platform_84
+  - first:
+      213: 3356646399342253170
+    second: Arena_Platform_85
+  - first:
+      213: -319165864832643156
+    second: Arena_Platform_86
+  - first:
+      213: -5542326435252874109
+    second: Arena_Platform_87
+  - first:
+      213: 6086503631880364804
+    second: Arena_Platform_88
+  - first:
+      213: -5799987475454272784
+    second: Arena_Platform_89
+  - first:
+      213: -7727815618453181197
+    second: Arena_Platform_90
+  - first:
+      213: 51526959008383017
+    second: Arena_Platform_91
+  - first:
+      213: 6593222222006309005
+    second: Arena_Platform_92
+  - first:
+      213: 7347693041623143247
+    second: Arena_Platform_93
+  - first:
+      213: 6962548390367801632
+    second: Arena_Platform_94
+  - first:
+      213: -7543775365947415122
+    second: Arena_Platform_95
+  - first:
+      213: -3854467618969968119
+    second: Arena_Platform_96
+  - first:
+      213: -8459568603849830897
+    second: Arena_Platform_97
+  - first:
+      213: -4129560157783593552
+    second: Arena_Platform_98
+  - first:
+      213: -4677986496175747799
+    second: Arena_Platform_99
+  - first:
+      213: 433661766974317304
+    second: Arena_Platform_100
+  - first:
+      213: -3071019418300445078
+    second: Arena_Platform_101
+  - first:
+      213: 5478967889226513785
+    second: Arena_Platform_102
+  - first:
+      213: -6728249955723085086
+    second: Arena_Platform_103
+  - first:
+      213: 6327672605320528103
+    second: Arena_Platform_104
+  - first:
+      213: 3881081005738311596
+    second: Arena_Platform_105
+  - first:
+      213: -1624204825704821460
+    second: Arena_Platform_106
+  - first:
+      213: -5352676964506269433
+    second: Arena_Platform_107
+  - first:
+      213: 4806608154271421822
+    second: Arena_Platform_108
+  - first:
+      213: 7926608494891938001
+    second: Arena_Platform_109
+  - first:
+      213: -3919003478639781252
+    second: Arena_Platform_110
+  - first:
+      213: 9087172065767862919
+    second: Arena_Platform_111
+  - first:
+      213: 6030110378596962550
+    second: Arena_Platform_112
+  - first:
+      213: 1662605257643689997
+    second: Arena_Platform_113
+  - first:
+      213: 6811656211561914378
+    second: Arena_Platform_114
+  - first:
+      213: -7138696731948745041
+    second: Arena_Platform_115
+  - first:
+      213: 6793146503919980187
+    second: Arena_Platform_116
+  - first:
+      213: 6072705704053864899
+    second: Arena_Platform_117
+  - first:
+      213: 410225589547620674
+    second: Arena_Platform_118
+  - first:
+      213: 4042316326480052787
+    second: Arena_Platform_119
+  - first:
+      213: 7338647528838687165
+    second: Arena_Platform_120
+  - first:
+      213: -6716864912786602774
+    second: Arena_Platform_121
+  - first:
+      213: 8197932643382845674
+    second: Arena_Platform_122
+  - first:
+      213: 4485031344939919297
+    second: Arena_Platform_123
+  - first:
+      213: 5276613354549004256
+    second: Arena_Platform_124
+  - first:
+      213: 6662552374548777132
+    second: Arena_Platform_125
+  - first:
+      213: 4244369032079469720
+    second: Arena_Platform_126
+  - first:
+      213: 8040140200664607394
+    second: Arena_Platform_127
+  - first:
+      213: 2923284498069814375
+    second: Arena_Platform_128
+  - first:
+      213: 6574281309092392113
+    second: Arena_Platform_129
+  - first:
+      213: 8851495185016858669
+    second: Arena_Platform_130
+  - first:
+      213: -3538036714471116599
+    second: Arena_Platform_131
+  - first:
+      213: 9162253633131392014
+    second: Arena_Platform_132
+  - first:
+      213: -6093419207990121213
+    second: Arena_Platform_133
+  - first:
+      213: 1627750437765739362
+    second: Arena_Platform_134
+  - first:
+      213: -3647791332718977794
+    second: Arena_Platform_135
+  - first:
+      213: -7968763917927579700
+    second: Arena_Platform_136
+  - first:
+      213: 5781954538632639121
+    second: Arena_Platform_137
+  - first:
+      213: -6858324746440055800
+    second: Arena_Platform_138
+  - first:
+      213: -8738540273906349284
+    second: Arena_Platform_139
+  - first:
+      213: -3530826284274455754
+    second: Arena_Platform_140
+  - first:
+      213: 6636175145159970220
+    second: Arena_Platform_141
+  - first:
+      213: -4617548032628392417
+    second: Arena_Platform_142
+  - first:
+      213: -192448724919966181
+    second: Arena_Platform_143
+  - first:
+      213: -8370790019426739918
+    second: Arena_Platform_144
+  - first:
+      213: 8395001818775443407
+    second: Arena_Platform_145
+  - first:
+      213: 9218632632675515691
+    second: Arena_Platform_146
+  - first:
+      213: 6093591938994510406
+    second: Arena_Platform_147
+  - first:
+      213: -8914197333020905632
+    second: Arena_Platform_148
+  - first:
+      213: 1757834188087552671
+    second: Arena_Platform_149
+  - first:
+      213: 1551510169811262662
+    second: Arena_Platform_150
+  - first:
+      213: 867592218201939723
+    second: Arena_Platform_151
+  - first:
+      213: -6561068934867883564
+    second: Arena_Platform_152
+  - first:
+      213: -3785059784163810827
+    second: Arena_Platform_153
+  - first:
+      213: -5940817584499474959
+    second: Arena_Platform_154
+  - first:
+      213: -6368376109492951580
+    second: Arena_Platform_155
+  - first:
+      213: -5384080770275693287
+    second: Arena_Platform_156
+  - first:
+      213: -2064806877939816417
+    second: Arena_Platform_157
+  - first:
+      213: -7347823720679288355
+    second: Arena_Platform_158
+  - first:
+      213: -4160592874161941851
+    second: Arena_Platform_159
+  - first:
+      213: 1241571903971091538
+    second: Arena_Platform_160
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arena_Platform_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 554
+        width: 135
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8665e8665e96070800000000000000
+      internalID: 8100257633440000166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 578
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5aec47fe2c363e0800000000000000
+      internalID: -2061589870692882962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_2
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 616
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0d29091d7886330800000000000000
+      internalID: 3704360027655688386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_3
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 604
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cd868e1ce27b360800000000000000
+      internalID: 7185263140855667738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_4
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 576
+        width: 124
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6663864d016323ca0800000000000000
+      internalID: -6038704704439437722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_5
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 554
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1029544207ff4f1f0800000000000000
+      internalID: -1011903159141559807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_6
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 562
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e531d56412ae1600800000000000000
+      internalID: 440968022020142561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_7
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 607
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483eba4608566ea90800000000000000
+      internalID: -7285023745105992828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_8
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 554
+        width: 126
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7eda093652d175f0800000000000000
+      internalID: -760595594282869126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_9
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 562
+        width: 78
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72dcea71935767ce0800000000000000
+      internalID: -1407808945435783897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_10
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 628
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1d4a8ed252aa0d0800000000000000
+      internalID: -3410872888672857639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_11
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 612
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd8d4a47a493ad70800000000000000
+      internalID: 9053243122171874776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_12
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 610
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d19bbf4a3cec40c0800000000000000
+      internalID: -4590034185007427113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_13
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 624
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb8f379509faea40800000000000000
+      internalID: 5398400905764637616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_14
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 642
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8f42af6b39bc8a0800000000000000
+      internalID: -6283766440975337221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_15
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 626
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dddff70c327aa1e0800000000000000
+      internalID: -2185809066977141292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_16
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 601
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a6d5616a3599600800000000000000
+      internalID: 475503208469195407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_17
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 577
+        width: 81
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6892ff160e569fca0800000000000000
+      internalID: -5982638615593801338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_18
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 552
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a6292edd9c8af00800000000000000
+      internalID: 1128373661482510856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_19
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 631
+        width: 22
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fc9369c23a19e10800000000000000
+      internalID: 2202721104655142710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_20
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 553
+        width: 58
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8f663938876d390800000000000000
+      internalID: -7793909598609016627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_21
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 601
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddab263e5d92d1b0800000000000000
+      internalID: -5633267155925750308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_22
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 548
+        width: 293
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d26dcc1cd2aed30800000000000000
+      internalID: 4461428691252424040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_23
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 629
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dd7ab0f43a968a0800000000000000
+      internalID: -6311333842889745099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_24
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 653
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23994c98a07e6a160800000000000000
+      internalID: 7036565500260030770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_25
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 596
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc72f2d8825062e0800000000000000
+      internalID: -2134615475765478218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_26
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 600
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8de15eee80d956d0800000000000000
+      internalID: -3001138364363444853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_27
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 584
+        width: 65
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4c4f6e9ba4a6a50800000000000000
+      internalID: 6515101973249049836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_28
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 637
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ea29ea0eee684f0800000000000000
+      internalID: -826710832806973907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_29
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 629
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d5e03d587c441c0800000000000000
+      internalID: -4520268748387623669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_30
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 634
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7db7f3bff9f2430800000000000000
+      internalID: 3760400115328342011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_31
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 608
+        width: 63
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc59a033936ef81a0800000000000000
+      internalID: -6804967378589674035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_32
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 628
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cf2bf33e4aebb40800000000000000
+      internalID: 5457981094352845830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_33
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 614
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828ca95a5f90d25e0800000000000000
+      internalID: -1932877714422052824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_34
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 630
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cafc7138d8977dd0800000000000000
+      internalID: -2488352214788277568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_35
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 600
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cf1c03cb2630710800000000000000
+      internalID: 1658277648213867630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_36
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 630
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b64fb9e75491d130800000000000000
+      internalID: 3589813483295688377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_37
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 590
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265127bfcca5c5bc0800000000000000
+      internalID: -3793056949714414238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_38
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 578
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add7b197620420e10800000000000000
+      internalID: 2162361305076039130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_39
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 600
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b78419d217a15570800000000000000
+      internalID: 8453721674944382903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_40
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 554
+        width: 104
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9dfda7d719fed10800000000000000
+      internalID: 2157102714652187082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_41
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 548
+        width: 212
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e764da29795ba7b0800000000000000
+      internalID: -5211973766806738967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_42
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 584
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0e8d63e29d4e250800000000000000
+      internalID: 5973137798312026343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_43
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 594
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8e5f0c5171b3e80800000000000000
+      internalID: -8197933314498762557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_44
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 616
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb58c3d04c412650800000000000000
+      internalID: 6206325602807995324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_45
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 597
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806e4f4e7956b1050800000000000000
+      internalID: 5772319050461144584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_46
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 548
+        width: 57
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3f6a038b95a0a00800000000000000
+      internalID: 723489337771488255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_47
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 594
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec0bce85a6d3b3d0800000000000000
+      internalID: -3191971704321930006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_48
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 596
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfed9f05398def120800000000000000
+      internalID: 2449633374566473469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_49
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 601
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae3001cb3a9a0220800000000000000
+      internalID: 2452942528488423076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_50
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 600
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cde100829e37cf0800000000000000
+      internalID: -255604395820000103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_51
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 590
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4771693e6625ef370800000000000000
+      internalID: 8358208560304625524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_52
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 574
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d26bc8898ff5bf0800000000000000
+      internalID: -333274513322660462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_53
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 592
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee7161188f64d480800000000000000
+      internalID: -8875346335442567447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_54
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 592
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a5ab68c5d9cc4d0800000000000000
+      internalID: -3112940221696943578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_55
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 592
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3d0065e275cfe70800000000000000
+      internalID: 9150284399433012166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_56
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 594
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34758984abac667c0800000000000000
+      internalID: -4078349511106734269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_57
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 594
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5247bad2f2f6e2790800000000000000
+      internalID: -7552977276633385947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_58
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 596
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b2f59bd22338250800000000000000
+      internalID: 5945651105024125837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_59
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 558
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e755a4e6959a8ea0800000000000000
+      internalID: -5869714689010346009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_60
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 604
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d046150c0ba7ef10800000000000000
+      internalID: 2298994202909229266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_61
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 593
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84971bcc0feb0e950800000000000000
+      internalID: 6476386205594384712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_62
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 598
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1db0bdb4e9603e0800000000000000
+      internalID: -2087807328604925459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_63
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 572
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead6b5506d9c63930800000000000000
+      internalID: 4122704429954330030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_64
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 562
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3949c9b2c125427a0800000000000000
+      internalID: -6402902489269758829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_65
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 594
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e20e8ba7bfd1400800000000000000
+      internalID: 296669654982602246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_66
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 584
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa92890bf06d8a4c0800000000000000
+      internalID: -4275932483312670289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_67
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 578
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c118932aa1977b0800000000000000
+      internalID: -5226116608534963186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_68
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 554
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f61af4710eded10800000000000000
+      internalID: 2156626187305185110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_69
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 580
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f374995afb7b6410800000000000000
+      internalID: 1471406018441540596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_70
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 568
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce604fb1b1a9a390800000000000000
+      internalID: -7806530694280089905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_71
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 554
+        width: 48
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9433a9ae4f980f0800000000000000
+      internalID: -1114090144350909955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_72
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 566
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b3bd0d016c8ebd0800000000000000
+      internalID: -2600611009280656612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_73
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 560
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541966c46893e8680800000000000000
+      internalID: -8750993776964103867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_74
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 569
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8e87ca2edfdab40800000000000000
+      internalID: 5453293873813580001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_75
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 572
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf263089ee7c0f9f0800000000000000
+      internalID: -436629336288435461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_76
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 562
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125a788b859e61f10800000000000000
+      internalID: 2240234431925691681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_77
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 580
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5057647d270aaf6f0800000000000000
+      internalID: -650030781103180539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_78
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 547
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556182ca1c0ecf6d0800000000000000
+      internalID: -2955240133040269739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_79
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 569
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe4febc4f75f5dc0800000000000000
+      internalID: -3648100464241717511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_80
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 548
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc205874fd157fd0800000000000000
+      internalID: -2344935095148729135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_81
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 556
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a601de8577f4fe6d0800000000000000
+      internalID: -2959059056147492758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_82
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 562
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5913a80d2acb4a0800000000000000
+      internalID: -6576202339312364088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_83
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 562
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f41a5cff4143e200800000000000000
+      internalID: 208081819581158644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_84
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 562
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8db22f0a9b12d50800000000000000
+      internalID: 6710849020667615422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_85
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 562
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274936dad14359e20800000000000000
+      internalID: 3356646399342253170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_86
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 558
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf48324658129bf0800000000000000
+      internalID: -319165864832643156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_87
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 546
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384de7db873b513b0800000000000000
+      internalID: -5542326435252874109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_88
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 552
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403aa563eca977450800000000000000
+      internalID: 6086503631880364804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_89
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 558
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa55d7ee1e428fa0800000000000000
+      internalID: -5799987475454272784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_90
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 548
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fce16483a841c490800000000000000
+      internalID: -7727815618453181197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_91
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 550
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9200d080f7f07b000800000000000000
+      internalID: 51526959008383017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_92
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 546
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80d5e3bda4df7b50800000000000000
+      internalID: 6593222222006309005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_93
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 556
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f439e8044ef38f560800000000000000
+      internalID: 7347693041623143247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_94
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 554
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02137533fd0ff9060800000000000000
+      internalID: 6962548390367801632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 2163
+        height: 544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5ac57f5402f4790800000000000000
+      internalID: -7543775365947415122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_96
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 530
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902ac055f1e228ac0800000000000000
+      internalID: -3854467618969968119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_97
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 540
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ecb7eec23999a80800000000000000
+      internalID: -8459568603849830897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_98
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 514
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bde3b47aead0b6c0800000000000000
+      internalID: -4129560157783593552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_99
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 143
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92dce571114741fb0800000000000000
+      internalID: -4677986496175747799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_100
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 159
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f22c25541da40600800000000000000
+      internalID: 433661766974317304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_101
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 142
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e00e92c1c8165d0800000000000000
+      internalID: -3071019418300445078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_102
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 152
+        width: 52
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d3e153444390c40800000000000000
+      internalID: 5478967889226513785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_103
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 152
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea7615205470a2a0800000000000000
+      internalID: -6728249955723085086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_104
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 160
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0c91785b860d750800000000000000
+      internalID: 6327672605320528103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_105
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 159
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf3c83ac9e5cd530800000000000000
+      internalID: 3881081005738311596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_106
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 160
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d8361015aa579e0800000000000000
+      internalID: -1624204825704821460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_107
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 114
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709003519a877b5b0800000000000000
+      internalID: -5352676964506269433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_108
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 134
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7518d956a084b240800000000000000
+      internalID: 4806608154271421822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_109
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0b0abdd68f00e60800000000000000
+      internalID: 7926608494891938001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_110
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 144
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ad7269917ec99c0800000000000000
+      internalID: -3919003478639781252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_111
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 144
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78232f019de1c1e70800000000000000
+      internalID: 9087172065767862919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_112
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 134
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f01ba0c0714fa350800000000000000
+      internalID: 6030110378596962550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_113
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 142
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d088c874ca2c21710800000000000000
+      internalID: 1662605257643689997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_114
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 144
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a002b361c3dd78e50800000000000000
+      internalID: 6811656211561914378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_115
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faef3fc05214eec90800000000000000
+      internalID: -7138696731948745041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_116
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 144
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e4651f0ca164e50800000000000000
+      internalID: 6793146503919980187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_117
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 144
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c97e9bc9a5964450800000000000000
+      internalID: 6072705704053864899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_118
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 140
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249d2ce000a61b500800000000000000
+      internalID: 410225589547620674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_119
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 136
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3320b952841391830800000000000000
+      internalID: 4042316326480052787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_120
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 138
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db96a30bb0d18d560800000000000000
+      internalID: 7338647528838687165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_121
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 113
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4c11503f6e8c2a0800000000000000
+      internalID: -6716864912786602774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_122
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 130
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0e96dfd48e4c170800000000000000
+      internalID: 8197932643382845674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_123
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 130
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7e2a9de380e3e30800000000000000
+      internalID: 4485031344939919297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_124
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 126
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7c9f6a3eb4a3940800000000000000
+      internalID: 5276613354549004256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_125
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca84a6eb514267c50800000000000000
+      internalID: 6662552374548777132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_126
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 116
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ce3c4a52707ea30800000000000000
+      internalID: 4244369032079469720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_127
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 112
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aaa3fcf9e0549f60800000000000000
+      internalID: 8040140200664607394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_128
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 112
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c7bd443c7919820800000000000000
+      internalID: 2923284498069814375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_129
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 128
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc21f1c40a8c3b50800000000000000
+      internalID: 6574281309092392113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_130
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 112
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28a20a39f3d6da70800000000000000
+      internalID: 8851495185016858669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_131
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 126
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0b8af7a5e56eec0800000000000000
+      internalID: -3538036714471116599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_132
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 115
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c24d8b22dd62f70800000000000000
+      internalID: 9162253633131392014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_133
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 108
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30de430c383df6ba0800000000000000
+      internalID: -6093419207990121213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_134
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 110
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2637302266ee69610800000000000000
+      internalID: 1627750437765739362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_135
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 114
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc59861c11706dc0800000000000000
+      internalID: -3647791332718977794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_136
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 110
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccff9fcdf63496190800000000000000
+      internalID: -7968763917927579700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_137
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 110
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192f7aec401ad3050800000000000000
+      internalID: 5781954538632639121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_138
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 93
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8046b26eaf552d0a0800000000000000
+      internalID: -6858324746440055800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_139
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 112
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b0e5e6be77ab680800000000000000
+      internalID: -8738540273906349284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_140
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 94
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b653a933cfffec0800000000000000
+      internalID: -3530826284274455754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_141
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad4982722e681c50800000000000000
+      internalID: 6636175145159970220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_142
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 87
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e71e5778c2befb0800000000000000
+      internalID: -4617548032628392417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_143
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 95
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b162ba187e8445df0800000000000000
+      internalID: -192448724919966181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_144
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 95
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2391fa2e3daf4db80800000000000000
+      internalID: -8370790019426739918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_145
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc75ed0fca9018470800000000000000
+      internalID: 8395001818775443407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_146
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 97
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2db27979892fef70800000000000000
+      internalID: 9218632632675515691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_147
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 89
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a93f15599c09450800000000000000
+      internalID: 6093591938994510406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_148
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 64
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fed8b41c86a4480800000000000000
+      internalID: -8914197333020905632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_149
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 73
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9aeef271e4156810800000000000000
+      internalID: 1757834188087552671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_150
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 60
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc91097742188510800000000000000
+      internalID: 1551510169811262662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_151
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 66
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fd1d7968e4a0c00800000000000000
+      internalID: 867592218201939723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_152
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 74
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d96956d09662f4a0800000000000000
+      internalID: -6561068934867883564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_153
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 62
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1ac4f2e24c87bc0800000000000000
+      internalID: -3785059784163810827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_154
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdb388f1e9fd8da0800000000000000
+      internalID: -5940817584499474959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_155
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 47
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5a6956babfe97a0800000000000000
+      internalID: -6368376109492951580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_156
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 46
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91da4b5c017e745b0800000000000000
+      internalID: -5384080770275693287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_157
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 45
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f182d9695155853e0800000000000000
+      internalID: -2064806877939816417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_158
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 31
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1d8b8a149470a90800000000000000
+      internalID: -7347823720679288355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_159
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 47
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a25e8023da9246c0800000000000000
+      internalID: -4160592874161941851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arena_Platform_160
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 34
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2546d4b8113fa3110800000000000000
+      internalID: 1241571903971091538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arena_Platform_0: 8100257633440000166
+      Arena_Platform_1: -2061589870692882962
+      Arena_Platform_10: -3410872888672857639
+      Arena_Platform_100: 433661766974317304
+      Arena_Platform_101: -3071019418300445078
+      Arena_Platform_102: 5478967889226513785
+      Arena_Platform_103: -6728249955723085086
+      Arena_Platform_104: 6327672605320528103
+      Arena_Platform_105: 3881081005738311596
+      Arena_Platform_106: -1624204825704821460
+      Arena_Platform_107: -5352676964506269433
+      Arena_Platform_108: 4806608154271421822
+      Arena_Platform_109: 7926608494891938001
+      Arena_Platform_11: 9053243122171874776
+      Arena_Platform_110: -3919003478639781252
+      Arena_Platform_111: 9087172065767862919
+      Arena_Platform_112: 6030110378596962550
+      Arena_Platform_113: 1662605257643689997
+      Arena_Platform_114: 6811656211561914378
+      Arena_Platform_115: -7138696731948745041
+      Arena_Platform_116: 6793146503919980187
+      Arena_Platform_117: 6072705704053864899
+      Arena_Platform_118: 410225589547620674
+      Arena_Platform_119: 4042316326480052787
+      Arena_Platform_12: -4590034185007427113
+      Arena_Platform_120: 7338647528838687165
+      Arena_Platform_121: -6716864912786602774
+      Arena_Platform_122: 8197932643382845674
+      Arena_Platform_123: 4485031344939919297
+      Arena_Platform_124: 5276613354549004256
+      Arena_Platform_125: 6662552374548777132
+      Arena_Platform_126: 4244369032079469720
+      Arena_Platform_127: 8040140200664607394
+      Arena_Platform_128: 2923284498069814375
+      Arena_Platform_129: 6574281309092392113
+      Arena_Platform_13: 5398400905764637616
+      Arena_Platform_130: 8851495185016858669
+      Arena_Platform_131: -3538036714471116599
+      Arena_Platform_132: 9162253633131392014
+      Arena_Platform_133: -6093419207990121213
+      Arena_Platform_134: 1627750437765739362
+      Arena_Platform_135: -3647791332718977794
+      Arena_Platform_136: -7968763917927579700
+      Arena_Platform_137: 5781954538632639121
+      Arena_Platform_138: -6858324746440055800
+      Arena_Platform_139: -8738540273906349284
+      Arena_Platform_14: -6283766440975337221
+      Arena_Platform_140: -3530826284274455754
+      Arena_Platform_141: 6636175145159970220
+      Arena_Platform_142: -4617548032628392417
+      Arena_Platform_143: -192448724919966181
+      Arena_Platform_144: -8370790019426739918
+      Arena_Platform_145: 8395001818775443407
+      Arena_Platform_146: 9218632632675515691
+      Arena_Platform_147: 6093591938994510406
+      Arena_Platform_148: -8914197333020905632
+      Arena_Platform_149: 1757834188087552671
+      Arena_Platform_15: -2185809066977141292
+      Arena_Platform_150: 1551510169811262662
+      Arena_Platform_151: 867592218201939723
+      Arena_Platform_152: -6561068934867883564
+      Arena_Platform_153: -3785059784163810827
+      Arena_Platform_154: -5940817584499474959
+      Arena_Platform_155: -6368376109492951580
+      Arena_Platform_156: -5384080770275693287
+      Arena_Platform_157: -2064806877939816417
+      Arena_Platform_158: -7347823720679288355
+      Arena_Platform_159: -4160592874161941851
+      Arena_Platform_16: 475503208469195407
+      Arena_Platform_160: 1241571903971091538
+      Arena_Platform_17: -5982638615593801338
+      Arena_Platform_18: 1128373661482510856
+      Arena_Platform_19: 2202721104655142710
+      Arena_Platform_2: 3704360027655688386
+      Arena_Platform_20: -7793909598609016627
+      Arena_Platform_21: -5633267155925750308
+      Arena_Platform_22: 4461428691252424040
+      Arena_Platform_23: -6311333842889745099
+      Arena_Platform_24: 7036565500260030770
+      Arena_Platform_25: -2134615475765478218
+      Arena_Platform_26: -3001138364363444853
+      Arena_Platform_27: 6515101973249049836
+      Arena_Platform_28: -826710832806973907
+      Arena_Platform_29: -4520268748387623669
+      Arena_Platform_3: 7185263140855667738
+      Arena_Platform_30: 3760400115328342011
+      Arena_Platform_31: -6804967378589674035
+      Arena_Platform_32: 5457981094352845830
+      Arena_Platform_33: -1932877714422052824
+      Arena_Platform_34: -2488352214788277568
+      Arena_Platform_35: 1658277648213867630
+      Arena_Platform_36: 3589813483295688377
+      Arena_Platform_37: -3793056949714414238
+      Arena_Platform_38: 2162361305076039130
+      Arena_Platform_39: 8453721674944382903
+      Arena_Platform_4: -6038704704439437722
+      Arena_Platform_40: 2157102714652187082
+      Arena_Platform_41: -5211973766806738967
+      Arena_Platform_42: 5973137798312026343
+      Arena_Platform_43: -8197933314498762557
+      Arena_Platform_44: 6206325602807995324
+      Arena_Platform_45: 5772319050461144584
+      Arena_Platform_46: 723489337771488255
+      Arena_Platform_47: -3191971704321930006
+      Arena_Platform_48: 2449633374566473469
+      Arena_Platform_49: 2452942528488423076
+      Arena_Platform_5: -1011903159141559807
+      Arena_Platform_50: -255604395820000103
+      Arena_Platform_51: 8358208560304625524
+      Arena_Platform_52: -333274513322660462
+      Arena_Platform_53: -8875346335442567447
+      Arena_Platform_54: -3112940221696943578
+      Arena_Platform_55: 9150284399433012166
+      Arena_Platform_56: -4078349511106734269
+      Arena_Platform_57: -7552977276633385947
+      Arena_Platform_58: 5945651105024125837
+      Arena_Platform_59: -5869714689010346009
+      Arena_Platform_6: 440968022020142561
+      Arena_Platform_60: 2298994202909229266
+      Arena_Platform_61: 6476386205594384712
+      Arena_Platform_62: -2087807328604925459
+      Arena_Platform_63: 4122704429954330030
+      Arena_Platform_64: -6402902489269758829
+      Arena_Platform_65: 296669654982602246
+      Arena_Platform_66: -4275932483312670289
+      Arena_Platform_67: -5226116608534963186
+      Arena_Platform_68: 2156626187305185110
+      Arena_Platform_69: 1471406018441540596
+      Arena_Platform_7: -7285023745105992828
+      Arena_Platform_70: -7806530694280089905
+      Arena_Platform_71: -1114090144350909955
+      Arena_Platform_72: -2600611009280656612
+      Arena_Platform_73: -8750993776964103867
+      Arena_Platform_74: 5453293873813580001
+      Arena_Platform_75: -436629336288435461
+      Arena_Platform_76: 2240234431925691681
+      Arena_Platform_77: -650030781103180539
+      Arena_Platform_78: -2955240133040269739
+      Arena_Platform_79: -3648100464241717511
+      Arena_Platform_8: -760595594282869126
+      Arena_Platform_80: -2344935095148729135
+      Arena_Platform_81: -2959059056147492758
+      Arena_Platform_82: -6576202339312364088
+      Arena_Platform_83: 208081819581158644
+      Arena_Platform_84: 6710849020667615422
+      Arena_Platform_85: 3356646399342253170
+      Arena_Platform_86: -319165864832643156
+      Arena_Platform_87: -5542326435252874109
+      Arena_Platform_88: 6086503631880364804
+      Arena_Platform_89: -5799987475454272784
+      Arena_Platform_9: -1407808945435783897
+      Arena_Platform_90: -7727815618453181197
+      Arena_Platform_91: 51526959008383017
+      Arena_Platform_92: 6593222222006309005
+      Arena_Platform_93: 7347693041623143247
+      Arena_Platform_94: 6962548390367801632
+      Arena_Platform_95: -7543775365947415122
+      Arena_Platform_96: -3854467618969968119
+      Arena_Platform_97: -8459568603849830897
+      Arena_Platform_98: -4129560157783593552
+      Arena_Platform_99: -4677986496175747799
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

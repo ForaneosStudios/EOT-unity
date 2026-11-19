@@ -15,6 +15,10 @@ public class UpgradeMenuController : MonoBehaviour
     [SerializeField] private GameObject player;
     [SerializeField] private PauseMenuController pauseController;
 
+    [Header("Upgrade Sound")]
+    [SerializeField] private AudioSource upgradeAudio;
+    [SerializeField] private AudioClip upgradeSound;
+
     [Header("Artwork")]
     [SerializeField] private TMP_FontAsset menuFont;
     [SerializeField] private Sprite buttonSprite;
@@ -34,18 +38,22 @@ public class UpgradeMenuController : MonoBehaviour
     [SerializeField] private float iconOffsetX = -140f;
     [SerializeField, Range(9f, 18f)] private float levelDotSpacing = 13f;
 
-    [Header("Visual Preview")]
-    [SerializeField, Min(0)] private int souls = 0;
-    [SerializeField] private int[] previewLevels = { 1, 1, 1, 1, 1 };
+    private PlayerUpgrades playerUpgrades;
+    private int souls;
+    private int selectedUpgrade;
+    private Button buyButton;
+    private TMP_Text[] rowLevels;
+    private Image[,] levelPips;
+    private GameObject[,] pipCenters;
 
     private readonly string[] names =
         { "ATAQUE", "MOVIMIENTO", "DASH", "VIDA MÁXIMA", "RECUPERACIÓN" };
     private readonly string[] descriptions = {
         "Aumenta el daño de tus golpes.",
         "Aumenta tu velocidad de movimiento.",
-        "Mejora tu desplazamiento rápido.",
+        "Reduce el tiempo de recarga del dash.",
         "Aumenta tu cantidad máxima de vida.",
-        "Aumenta la probabilidad de recuperar vida."
+        "Aumenta la cantidad de vida recuperada al recibir curación."
     };
 
     private GameObject menuRoot;
@@ -70,6 +78,10 @@ public class UpgradeMenuController : MonoBehaviour
         }
         if (pauseController == null)
             pauseController = FindFirstObjectByType<PauseMenuController>();
+
+        playerUpgrades = player.GetComponent<PlayerUpgrades>();
+        if (playerUpgrades == null)
+            Debug.LogWarning("UpgradeMenuController: agrega Player Upgrades al Player asignado.", this);
 
         foreach (MonoBehaviour component in player.GetComponentsInChildren<MonoBehaviour>(true))
         {
@@ -105,6 +117,9 @@ public class UpgradeMenuController : MonoBehaviour
 #endif
         if (open && (toggle || escape)) CloseMenu();
         else if (!open && toggle) OpenMenu();
+
+        if (open && playerUpgrades != null && souls != playerUpgrades.SoulPoints)
+            RefreshProgress();
     }
 
     public void OpenMenu()
@@ -129,8 +144,8 @@ public class UpgradeMenuController : MonoBehaviour
         }
         open = true;
         menuRoot.SetActive(true);
-        SetSoulCount(souls);
-        SelectUpgrade(0);
+        selectedUpgrade = 0;
+        RefreshProgress();
         Time.timeScale = 0f;
         AudioListener.pause = true;
         Cursor.lockState = CursorLockMode.None;
@@ -188,13 +203,44 @@ public class UpgradeMenuController : MonoBehaviour
 
     private int Level(int index)
     {
-        return previewLevels != null && index < previewLevels.Length
-            ? Mathf.Clamp(previewLevels[index], 1, 10) : 1;
+        return playerUpgrades != null ? playerUpgrades.GetLevel((PlayerUpgrades.Stat)index) : 1;
+    }
+
+    private void RefreshProgress()
+    {
+        SetSoulCount(playerUpgrades != null ? playerUpgrades.SoulPoints : 0);
+        for (int row = 0; row < names.Length; row++)
+        {
+            int level = Level(row);
+            rowLevels[row].text = $"NIVEL {level} / {PlayerUpgrades.MaxLevel}";
+            for (int pip = 0; pip < PlayerUpgrades.MaxLevel; pip++)
+            {
+                bool unlocked = pip < level;
+                levelPips[row, pip].color = unlocked
+                    ? new Color32(220, 25, 37, 255) : new Color32(151, 133, 124, 255);
+                pipCenters[row, pip].SetActive(!unlocked);
+            }
+        }
+        SelectUpgrade(selectedUpgrade);
+    }
+
+    private void BuySelectedUpgrade()
+    {
+        if (!open || playerUpgrades == null) return;
+        bool upgraded = playerUpgrades.TryUpgrade((PlayerUpgrades.Stat)selectedUpgrade);
+        if (upgraded && upgradeAudio != null && upgradeSound != null)
+        {
+            upgradeAudio.ignoreListenerPause = true;
+            upgradeAudio.PlayOneShot(upgradeSound);
+        }
+
+        RefreshProgress();
     }
 
     public void SelectUpgrade(int index)
     {
-        if (index < 0 || index >= names.Length) return;
+        if (rowImages == null || index < 0 || index >= names.Length) return;
+        selectedUpgrade = index;
         for (int i = 0; i < rowImages.Length; i++)
         {
             Sprite stateSprite = i == index && selectedButtonSprite != null
@@ -210,9 +256,11 @@ public class UpgradeMenuController : MonoBehaviour
         detailTitle.text = names[index];
         detailDescription.text = descriptions[index];
         int level = Level(index);
-        levelText.text = "NIVEL ACTUAL  " + level + " / 10";
-        costText.text = level >= 10 ? "NIVEL MÁXIMO"
-            : "COSTO  " + level + (level == 1 ? " ALMA" : " ALMAS");
+        levelText.text = $"NIVEL ACTUAL  {level} / {PlayerUpgrades.MaxLevel}";
+        int cost = playerUpgrades != null ? playerUpgrades.Cost : 1;
+        costText.text = level >= PlayerUpgrades.MaxLevel ? "NIVEL MÁXIMO"
+            : $"COSTO  {cost} {(cost == 1 ? "ALMA" : "ALMAS")}";
+        buyButton.interactable = playerUpgrades != null && playerUpgrades.CanUpgrade((PlayerUpgrades.Stat)index);
     }
 
     private void BuildIcons()
@@ -305,8 +353,11 @@ art.preserveAspect = true;
         Text("CharacterName", menuRoot.transform, "EL HEREDERO",
             new Vector2(-475, -258), new Vector2(260, 45), 23);
 
-        rowImages = new Image[5];
-        for (int i = 0; i < 5; i++)
+        rowImages = new Image[names.Length];
+        rowLevels = new TMP_Text[names.Length];
+        levelPips = new Image[names.Length, PlayerUpgrades.MaxLevel];
+        pipCenters = new GameObject[names.Length, PlayerUpgrades.MaxLevel];
+        for (int i = 0; i < names.Length; i++)
         {
             int capturedIndex = i;
             int level = Level(i);
@@ -326,21 +377,21 @@ art.preserveAspect = true;
             categoryLabel.fontSizeMin = 14f;
             categoryLabel.fontSizeMax = 20f;
             categoryLabel.margin = new Vector4(2f, 0f, 2f, 0f);
-            Text("Level", row.transform, "NIVEL " + level + " / 10",
+            rowLevels[i] = Text("Level", row.transform, $"NIVEL {level} / {PlayerUpgrades.MaxLevel}",
                 new Vector2(levelsOffsetX, 17), new Vector2(150, 25), 14);
 
-            for (int j = 0; j < 10; j++)
+            for (int j = 0; j < PlayerUpgrades.MaxLevel; j++)
             {
                 bool unlocked = j < level;
                 Image pip = MakeImage("Level_" + (j + 1), row.transform, null,
                     unlocked ? new Color32(220, 25, 37, 255) : new Color32(151, 133, 124, 255));
                 Place(pip.rectTransform, new Vector2(levelsOffsetX + (j - 4.5f) * levelDotSpacing, -10), new Vector2(8, 8));
                 pip.rectTransform.localRotation = Quaternion.Euler(0, 0, 45);
-                if (!unlocked)
-                {
-                    Image hollow = MakeImage("Center", pip.transform, null, new Color32(18, 13, 14, 255));
-                    Place(hollow.rectTransform, Vector2.zero, new Vector2(6, 6));
-                }
+                Image hollow = MakeImage("Center", pip.transform, null, new Color32(18, 13, 14, 255));
+                Place(hollow.rectTransform, Vector2.zero, new Vector2(6, 6));
+                levelPips[i, j] = pip;
+                pipCenters[i, j] = hollow.gameObject;
+                hollow.gameObject.SetActive(!unlocked);
             }
         }
 
@@ -363,8 +414,8 @@ art.preserveAspect = true;
             new Vector2(0, -214), new Vector2(280, 65), 24);
         if (selectedButtonSprite != null)
             buy.transform.Find("Visual").GetComponent<Image>().sprite = selectedButtonSprite;
-        // Visual prototype only: purchases are connected in the next step.
-        buy.GetComponent<Button>().interactable = false;
+        buyButton = buy.GetComponent<Button>();
+        buyButton.onClick.AddListener(BuySelectedUpgrade);
 
         GameObject back = MakeButton("BackButton", menuRoot.transform, "VOLVER",
             new Vector2(-475, -335), new Vector2(270, 60), 23);

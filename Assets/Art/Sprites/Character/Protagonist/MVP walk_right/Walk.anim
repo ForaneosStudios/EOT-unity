@@ -235,4 +235,39 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.083333336
+    functionName: PlayClip
+    data: 
+    objectReferenceParameter: {fileID: 8300000, guid: d8f6c537a45c72c4a81b9c3af12d9277, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 1.0833334
+    functionName: PlayClip
+    data: 
+    objectReferenceParameter: {fileID: 8300000, guid: d8f6c537a45c72c4a81b9c3af12d9277, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 2.1666667
+    functionName: PlayClip
+    data: 
+    objectReferenceParameter: {fileID: 8300000, guid: d8f6c537a45c72c4a81b9c3af12d9277, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 3.1666667
+    functionName: PlayClip
+    data: 
+    objectReferenceParameter: {fileID: 8300000, guid: d8f6c537a45c72c4a81b9c3af12d9277, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 4.25
+    functionName: PlayClip
+    data: 
+    objectReferenceParameter: {fileID: 8300000, guid: d8f6c537a45c72c4a81b9c3af12d9277, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

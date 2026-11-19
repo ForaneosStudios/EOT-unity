@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class Health : MonoBehaviour
@@ -11,22 +12,28 @@ public class Health : MonoBehaviour
     [SerializeField] private float blinkInterval = 0.1f;
     [SerializeField] private SpriteRenderer[] blinkRenderers;
 
-    // Other components react to these events instead of polling Health
+    [Header("Damage Sound")]
+    [SerializeField] private AudioSource damageAudioSource;
+    [SerializeField] private AudioClip damageSound;
+
+    // Other components react to these events instead of polling Health.
     public event Action OnDeath;
     public event Action<int, int> OnHealthChanged; // current, max
 
     public int CurrentHealth { get; private set; }
-    public int MaxHealth => maxHealth;
+    public int MaxHealth => maxHealth + (upgrades != null ? upgrades.MaxHealthBonus : 0);
     public bool IsInvulnerable => invulnerabilityTimer > 0f;
     public bool IsDead { get; private set; }
 
+    private PlayerUpgrades upgrades;
     private float invulnerabilityTimer;
+    private readonly HashSet<SpriteRenderer> hiddenByBlink = new HashSet<SpriteRenderer>();
 
     private void Awake()
     {
-        CurrentHealth = maxHealth;
+        upgrades = GetComponent<PlayerUpgrades>();
+        CurrentHealth = MaxHealth;
 
-        // Fallback: if no renderers were assigned, blink every sprite in the children
         if (blinkRenderers == null || blinkRenderers.Length == 0)
         {
             blinkRenderers = GetComponentsInChildren<SpriteRenderer>(true);
@@ -35,7 +42,12 @@ public class Health : MonoBehaviour
 
     private void Start()
     {
-        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
+    }
+
+    private void OnDisable()
+    {
+        SetRenderersVisible(true);
     }
 
     private void Update()
@@ -58,16 +70,26 @@ public class Health : MonoBehaviour
         }
     }
 
-    // Returns true only if the damage was actually applied
+    // Returns true only if the damage was actually applied.
     public bool TakeDamage(int amount)
     {
-        if (IsDead || IsInvulnerable || amount <= 0)
+        return ApplyDamage(amount, false);
+    }
+
+    public bool TakeFallDamage()
+    {
+        return ApplyDamage(1, true);
+    }
+
+    private bool ApplyDamage(int amount, bool ignoreInvulnerability)
+    {
+        if (IsDead || amount <= 0 || (!ignoreInvulnerability && IsInvulnerable))
         {
             return false;
         }
 
         CurrentHealth = Mathf.Max(0, CurrentHealth - amount);
-        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
 
         if (CurrentHealth == 0)
         {
@@ -76,6 +98,11 @@ public class Health : MonoBehaviour
         else
         {
             SetInvulnerable(invulnerabilityDuration);
+
+            if (damageAudioSource != null && damageSound != null)
+            {
+                damageAudioSource.PlayOneShot(damageSound);
+            }
         }
 
         return true;
@@ -88,59 +115,83 @@ public class Health : MonoBehaviour
             return;
         }
 
-        CurrentHealth = Mathf.Min(maxHealth, CurrentHealth + amount);
-        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+        int bonus = upgrades != null ? upgrades.RecoveryBonus : 0;
+        CurrentHealth += (int)Math.Min(MaxHealth - CurrentHealth, (long)amount + bonus);
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
     }
 
-       // Instant death that ignores invulnerability (used by KillZone)
-   public void Kill()
-   {
-       if (IsDead)
-       {
-           return;
-       }
+    public void ApplyMaxHealthUpgrade(int gained)
+    {
+        if (!IsDead)
+            CurrentHealth = Mathf.Clamp(CurrentHealth + gained, 0, MaxHealth);
 
-       CurrentHealth = 0;
-       OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
-       Die();
-   }
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
+    }
 
-   private void Die()
-   {
-       IsDead = true;
-       invulnerabilityTimer = 0f;
-       SetRenderersVisible(true);
-       OnDeath?.Invoke();
-   }
+    // Instant death that ignores invulnerability (used by KillZone).
+    public void Kill()
+    {
+        if (IsDead)
+        {
+            return;
+        }
 
-    // Used by the dash and by respawn to grant temporary invulnerability
+        CurrentHealth = 0;
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
+        Die();
+    }
+
+    private void Die()
+    {
+        IsDead = true;
+        invulnerabilityTimer = 0f;
+        SetRenderersVisible(true);
+        OnDeath?.Invoke();
+    }
+
+    // Used by the dash and by respawn to grant temporary invulnerability.
     public void SetInvulnerable(float duration)
     {
         invulnerabilityTimer = Mathf.Max(invulnerabilityTimer, duration);
     }
 
-    // Used by respawn (stage 6) to bring the character back to full health
+    // Used by respawn to bring the character back to full health.
     public void ResetHealth()
     {
         IsDead = false;
-        CurrentHealth = maxHealth;
+        CurrentHealth = MaxHealth;
         invulnerabilityTimer = 0f;
         SetRenderersVisible(true);
-        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+        OnHealthChanged?.Invoke(CurrentHealth, MaxHealth);
     }
 
     private void SetRenderersVisible(bool visible)
     {
+        if (visible)
+        {
+            foreach (SpriteRenderer spriteRenderer in hiddenByBlink)
+            {
+                if (spriteRenderer != null)
+                    spriteRenderer.forceRenderingOff = false;
+            }
+
+            hiddenByBlink.Clear();
+            return;
+        }
+
+        // Temporarily suppress drawing without changing any renderer's enabled state.
         foreach (SpriteRenderer spriteRenderer in blinkRenderers)
         {
-            if (spriteRenderer != null)
+            if (spriteRenderer != null && spriteRenderer.enabled &&
+                spriteRenderer.gameObject.activeInHierarchy && !spriteRenderer.forceRenderingOff)
             {
-                spriteRenderer.enabled = visible;
+                spriteRenderer.forceRenderingOff = true;
+                hiddenByBlink.Add(spriteRenderer);
             }
         }
     }
 
-    // Right-click the component header in Play mode to test damage without an attack
+    // Right-click the component header in Play mode to test damage without an attack.
     [ContextMenu("Debug/Take 1 Damage")]
     private void DebugTakeDamage()
     {

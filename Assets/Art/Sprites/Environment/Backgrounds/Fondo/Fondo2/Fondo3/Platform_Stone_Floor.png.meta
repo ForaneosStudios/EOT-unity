@@ -1,0 +1,4305 @@
+fileFormatVersion: 2
+guid: 1ab897a60ca11724484050255d26bd59
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -444927628491716542
+    second: Platform_Stone_Floor_0
+  - first:
+      213: 3746115715321684239
+    second: Platform_Stone_Floor_1
+  - first:
+      213: -2030715125615199051
+    second: Platform_Stone_Floor_2
+  - first:
+      213: -3995814670627554645
+    second: Platform_Stone_Floor_3
+  - first:
+      213: -257917734613091017
+    second: Platform_Stone_Floor_4
+  - first:
+      213: 8336051621469125041
+    second: Platform_Stone_Floor_5
+  - first:
+      213: -6326168775532319323
+    second: Platform_Stone_Floor_6
+  - first:
+      213: 9072140927602568454
+    second: Platform_Stone_Floor_7
+  - first:
+      213: 5903019434095683969
+    second: Platform_Stone_Floor_8
+  - first:
+      213: -5000470904798711209
+    second: Platform_Stone_Floor_9
+  - first:
+      213: 3997213108698352608
+    second: Platform_Stone_Floor_10
+  - first:
+      213: 8134293336726010623
+    second: Platform_Stone_Floor_11
+  - first:
+      213: 1364197511472448733
+    second: Platform_Stone_Floor_12
+  - first:
+      213: -8185177081852245984
+    second: Platform_Stone_Floor_13
+  - first:
+      213: 7530309851725240698
+    second: Platform_Stone_Floor_14
+  - first:
+      213: 7364257855078436498
+    second: Platform_Stone_Floor_15
+  - first:
+      213: 3631374538678725946
+    second: Platform_Stone_Floor_16
+  - first:
+      213: 4766818873493397909
+    second: Platform_Stone_Floor_17
+  - first:
+      213: 4449413076025603316
+    second: Platform_Stone_Floor_18
+  - first:
+      213: -2041427893479256372
+    second: Platform_Stone_Floor_19
+  - first:
+      213: 5778122552745499033
+    second: Platform_Stone_Floor_20
+  - first:
+      213: -8903951817945290242
+    second: Platform_Stone_Floor_21
+  - first:
+      213: -799572597904938588
+    second: Platform_Stone_Floor_22
+  - first:
+      213: 8565553337806709037
+    second: Platform_Stone_Floor_23
+  - first:
+      213: -8355605188156004619
+    second: Platform_Stone_Floor_24
+  - first:
+      213: 2506697314554851022
+    second: Platform_Stone_Floor_25
+  - first:
+      213: 4203661447170304551
+    second: Platform_Stone_Floor_26
+  - first:
+      213: -7376517523180843701
+    second: Platform_Stone_Floor_27
+  - first:
+      213: 1719545259982732811
+    second: Platform_Stone_Floor_28
+  - first:
+      213: -8947952278996167231
+    second: Platform_Stone_Floor_29
+  - first:
+      213: 442033940672023070
+    second: Platform_Stone_Floor_30
+  - first:
+      213: -3891847606532402907
+    second: Platform_Stone_Floor_31
+  - first:
+      213: 5569664238989508250
+    second: Platform_Stone_Floor_32
+  - first:
+      213: 5915622331699045857
+    second: Platform_Stone_Floor_33
+  - first:
+      213: -8175797221647310873
+    second: Platform_Stone_Floor_34
+  - first:
+      213: -3485126978647742885
+    second: Platform_Stone_Floor_35
+  - first:
+      213: 3873171427748185702
+    second: Platform_Stone_Floor_36
+  - first:
+      213: -2156513090343947409
+    second: Platform_Stone_Floor_37
+  - first:
+      213: -621844204862272644
+    second: Platform_Stone_Floor_38
+  - first:
+      213: 5260475703341952761
+    second: Platform_Stone_Floor_39
+  - first:
+      213: -2072844689457936843
+    second: Platform_Stone_Floor_40
+  - first:
+      213: -293534180826026535
+    second: Platform_Stone_Floor_41
+  - first:
+      213: -1219275462842449155
+    second: Platform_Stone_Floor_42
+  - first:
+      213: -1448761860430997906
+    second: Platform_Stone_Floor_43
+  - first:
+      213: 7324903656257535267
+    second: Platform_Stone_Floor_44
+  - first:
+      213: 2217083303941597728
+    second: Platform_Stone_Floor_45
+  - first:
+      213: 3425923569230015357
+    second: Platform_Stone_Floor_46
+  - first:
+      213: -6453289256587972758
+    second: Platform_Stone_Floor_47
+  - first:
+      213: 6387603333398692381
+    second: Platform_Stone_Floor_48
+  - first:
+      213: -413260797657841139
+    second: Platform_Stone_Floor_49
+  - first:
+      213: 7519447389148406900
+    second: Platform_Stone_Floor_50
+  - first:
+      213: -7735893130548326384
+    second: Platform_Stone_Floor_51
+  - first:
+      213: -3236869756444155713
+    second: Platform_Stone_Floor_52
+  - first:
+      213: -5950991005658090485
+    second: Platform_Stone_Floor_53
+  - first:
+      213: 2943199362047890251
+    second: Platform_Stone_Floor_54
+  - first:
+      213: -2322474518277307827
+    second: Platform_Stone_Floor_55
+  - first:
+      213: 2213368754990251611
+    second: Platform_Stone_Floor_56
+  - first:
+      213: -5633193661865022607
+    second: Platform_Stone_Floor_57
+  - first:
+      213: 2885031824103601954
+    second: Platform_Stone_Floor_58
+  - first:
+      213: 4896426305690373088
+    second: Platform_Stone_Floor_59
+  - first:
+      213: -8982866151375517461
+    second: Platform_Stone_Floor_60
+  - first:
+      213: 6299324223450230065
+    second: Platform_Stone_Floor_61
+  - first:
+      213: 6915303978719260059
+    second: Platform_Stone_Floor_62
+  - first:
+      213: -2121686489019117763
+    second: Platform_Stone_Floor_63
+  - first:
+      213: 4085454886460402973
+    second: Platform_Stone_Floor_64
+  - first:
+      213: 3089658342494002610
+    second: Platform_Stone_Floor_65
+  - first:
+      213: 5674294171708495630
+    second: Platform_Stone_Floor_66
+  - first:
+      213: 3143870508771018936
+    second: Platform_Stone_Floor_67
+  - first:
+      213: 2416634212591623011
+    second: Platform_Stone_Floor_68
+  - first:
+      213: -5524442437061032441
+    second: Platform_Stone_Floor_69
+  - first:
+      213: -8867979308072374966
+    second: Platform_Stone_Floor_70
+  - first:
+      213: -1218176703179011631
+    second: Platform_Stone_Floor_71
+  - first:
+      213: -2194843428515097633
+    second: Platform_Stone_Floor_72
+  - first:
+      213: 7683587121170718874
+    second: Platform_Stone_Floor_73
+  - first:
+      213: -6524777951818582242
+    second: Platform_Stone_Floor_74
+  - first:
+      213: 563897001385360756
+    second: Platform_Stone_Floor_75
+  - first:
+      213: -3353306895524323568
+    second: Platform_Stone_Floor_76
+  - first:
+      213: 8108200803003371786
+    second: Platform_Stone_Floor_77
+  - first:
+      213: -3427383684183610365
+    second: Platform_Stone_Floor_78
+  - first:
+      213: -4600131043530413828
+    second: Platform_Stone_Floor_79
+  - first:
+      213: 5729579947289380832
+    second: Platform_Stone_Floor_80
+  - first:
+      213: 3706541054405031743
+    second: Platform_Stone_Floor_81
+  - first:
+      213: 3293197037895737830
+    second: Platform_Stone_Floor_82
+  - first:
+      213: 9106333951938787401
+    second: Platform_Stone_Floor_83
+  - first:
+      213: 3638457591008127303
+    second: Platform_Stone_Floor_84
+  - first:
+      213: -5219180011191734144
+    second: Platform_Stone_Floor_85
+  - first:
+      213: 8707169485298703144
+    second: Platform_Stone_Floor_86
+  - first:
+      213: 7532559588697536800
+    second: Platform_Stone_Floor_87
+  - first:
+      213: -7426815281677546808
+    second: Platform_Stone_Floor_88
+  - first:
+      213: -5907339859456645843
+    second: Platform_Stone_Floor_89
+  - first:
+      213: 5671819611936385013
+    second: Platform_Stone_Floor_90
+  - first:
+      213: -5017402594176625922
+    second: Platform_Stone_Floor_91
+  - first:
+      213: 4702560643708253765
+    second: Platform_Stone_Floor_92
+  - first:
+      213: 1618193493971534263
+    second: Platform_Stone_Floor_93
+  - first:
+      213: -3139287007505554994
+    second: Platform_Stone_Floor_94
+  - first:
+      213: -6159444025909523115
+    second: Platform_Stone_Floor_95
+  - first:
+      213: -5913462305332848345
+    second: Platform_Stone_Floor_96
+  - first:
+      213: 3256679212891911179
+    second: Platform_Stone_Floor_97
+  - first:
+      213: -1917667260561218563
+    second: Platform_Stone_Floor_98
+  - first:
+      213: 1265055240868166890
+    second: Platform_Stone_Floor_99
+  - first:
+      213: 6719291602671396142
+    second: Platform_Stone_Floor_100
+  - first:
+      213: -5567845758637355320
+    second: Platform_Stone_Floor_101
+  - first:
+      213: -7919474054473149761
+    second: Platform_Stone_Floor_102
+  - first:
+      213: -8224436686678810420
+    second: Platform_Stone_Floor_103
+  - first:
+      213: -2083240045776010826
+    second: Platform_Stone_Floor_104
+  - first:
+      213: -7158575755251459543
+    second: Platform_Stone_Floor_105
+  - first:
+      213: 6116195049177878035
+    second: Platform_Stone_Floor_106
+  - first:
+      213: -482061083464593794
+    second: Platform_Stone_Floor_107
+  - first:
+      213: 3857722887281132143
+    second: Platform_Stone_Floor_108
+  - first:
+      213: 2251398334523642438
+    second: Platform_Stone_Floor_109
+  - first:
+      213: 7720799391248801458
+    second: Platform_Stone_Floor_110
+  - first:
+      213: 3961328709707702350
+    second: Platform_Stone_Floor_111
+  - first:
+      213: 6803968942075217732
+    second: Platform_Stone_Floor_112
+  - first:
+      213: -5598814336263109632
+    second: Platform_Stone_Floor_113
+  - first:
+      213: 3377467696271917074
+    second: Platform_Stone_Floor_114
+  - first:
+      213: -8656126272579109286
+    second: Platform_Stone_Floor_115
+  - first:
+      213: -971343345900593703
+    second: Platform_Stone_Floor_116
+  - first:
+      213: 6467692349581981575
+    second: Platform_Stone_Floor_117
+  - first:
+      213: -1299954617886612795
+    second: Platform_Stone_Floor_118
+  - first:
+      213: 8777457103553159956
+    second: Platform_Stone_Floor_119
+  - first:
+      213: 77153742918220137
+    second: Platform_Stone_Floor_120
+  - first:
+      213: 1882170368906201843
+    second: Platform_Stone_Floor_121
+  - first:
+      213: -811199935585344814
+    second: Platform_Stone_Floor_122
+  - first:
+      213: 3043357560325909291
+    second: Platform_Stone_Floor_123
+  - first:
+      213: 4585922026353374629
+    second: Platform_Stone_Floor_124
+  - first:
+      213: -4459911878897001992
+    second: Platform_Stone_Floor_125
+  - first:
+      213: -8015514587863878352
+    second: Platform_Stone_Floor_126
+  - first:
+      213: 429244128039996059
+    second: Platform_Stone_Floor_127
+  - first:
+      213: -156813372316781458
+    second: Platform_Stone_Floor_128
+  - first:
+      213: -9075906692817099233
+    second: Platform_Stone_Floor_129
+  - first:
+      213: 124463340545835498
+    second: Platform_Stone_Floor_130
+  - first:
+      213: -1742550051730498953
+    second: Platform_Stone_Floor_131
+  - first:
+      213: -947791602284428934
+    second: Platform_Stone_Floor_132
+  - first:
+      213: 7622246985132132842
+    second: Platform_Stone_Floor_133
+  - first:
+      213: -2970350511271561036
+    second: Platform_Stone_Floor_134
+  - first:
+      213: -5711718511004626666
+    second: Platform_Stone_Floor_135
+  - first:
+      213: -1577027191273061881
+    second: Platform_Stone_Floor_136
+  - first:
+      213: -3333741090160339527
+    second: Platform_Stone_Floor_137
+  - first:
+      213: -1687952190575516146
+    second: Platform_Stone_Floor_138
+  - first:
+      213: -8856029339492225696
+    second: Platform_Stone_Floor_139
+  - first:
+      213: 621148979366142442
+    second: Platform_Stone_Floor_140
+  - first:
+      213: -8802979794966682468
+    second: Platform_Stone_Floor_141
+  - first:
+      213: -5130234739139856880
+    second: Platform_Stone_Floor_142
+  - first:
+      213: 6434823986170541048
+    second: Platform_Stone_Floor_143
+  - first:
+      213: -3815746649260530115
+    second: Platform_Stone_Floor_144
+  - first:
+      213: 3989290413654345841
+    second: Platform_Stone_Floor_145
+  - first:
+      213: 2642080603576329368
+    second: Platform_Stone_Floor_146
+  - first:
+      213: 1517159462824633683
+    second: Platform_Stone_Floor_147
+  - first:
+      213: 644549377030524912
+    second: Platform_Stone_Floor_148
+  - first:
+      213: -5412001580490173733
+    second: Platform_Stone_Floor_149
+  - first:
+      213: 685808522336804747
+    second: Platform_Stone_Floor_150
+  - first:
+      213: -3274902014488971575
+    second: Platform_Stone_Floor_151
+  - first:
+      213: -671247627970830444
+    second: Platform_Stone_Floor_152
+  - first:
+      213: -1408344966186426120
+    second: Platform_Stone_Floor_153
+  - first:
+      213: 3829579440907194326
+    second: Platform_Stone_Floor_154
+  - first:
+      213: -3589846197480776515
+    second: Platform_Stone_Floor_155
+  - first:
+      213: -4418965444135302373
+    second: Platform_Stone_Floor_156
+  - first:
+      213: 7581060225147917281
+    second: Platform_Stone_Floor_157
+  - first:
+      213: 5571047053576251900
+    second: Platform_Stone_Floor_158
+  - first:
+      213: 2799208905546812017
+    second: Platform_Stone_Floor_159
+  - first:
+      213: 4260177277983898516
+    second: Platform_Stone_Floor_160
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 554
+        width: 135
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2488ef0edac43d9f0800000000000000
+      internalID: -444927628491716542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 578
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01e1433560ecf330800000000000000
+      internalID: 3746115715321684239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_2
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 616
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc71b93a5371d3e0800000000000000
+      internalID: -2030715125615199051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_3
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 604
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa33f05ab30c88c0800000000000000
+      internalID: -3995814670627554645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_4
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 576
+        width: 124
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dfc17df21bb6cf0800000000000000
+      internalID: -257917734613091017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_5
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 554
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b97cfe88ca9fa370800000000000000
+      internalID: 8336051621469125041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_6
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 562
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad6a31240fe438a0800000000000000
+      internalID: -6326168775532319323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_7
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 607
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60da80e7b18b6ed70800000000000000
+      internalID: 9072140927602568454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_8
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 554
+        width: 126
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189208756ecbbe150800000000000000
+      internalID: 5903019434095683969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_9
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 562
+        width: 78
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752fbc9a432ca9ab0800000000000000
+      internalID: -5000470904798711209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_10
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 628
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb008be424f87730800000000000000
+      internalID: 3997213108698352608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_11
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 612
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa716241b0d2e070800000000000000
+      internalID: 8134293336726010623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_12
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 610
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd489caa86a9ee210800000000000000
+      internalID: 1364197511472448733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_13
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 624
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028478c9fc8686e80800000000000000
+      internalID: -8185177081852245984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_14
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 642
+        width: 20
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7915b0b9e8018860800000000000000
+      internalID: 7530309851725240698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_15
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 626
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e845e6089133660800000000000000
+      internalID: 7364257855078436498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_16
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 601
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3de75037eb356230800000000000000
+      internalID: 3631374538678725946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_17
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 577
+        width: 81
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591a33f7284272240800000000000000
+      internalID: 4766818873493397909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_18
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 552
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4fb7f5e9d7fbd30800000000000000
+      internalID: 4449413076025603316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_19
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 631
+        width: 22
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce489695246ba3e0800000000000000
+      internalID: -2041427893479256372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_20
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 553
+        width: 58
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999911119d3003050800000000000000
+      internalID: 5778122552745499033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_21
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 601
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef96d2a2ffece6480800000000000000
+      internalID: -8903951817945290242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_22
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 548
+        width: 293
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a96db165f857e4f0800000000000000
+      internalID: -799572597904938588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_23
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 629
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2161a4e065fed670800000000000000
+      internalID: 8565553337806709037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_24
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 653
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6ec8ce95dea0c80800000000000000
+      internalID: -8355605188156004619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_25
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 596
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecea7713de399c220800000000000000
+      internalID: 2506697314554851022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_26
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 600
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a279270d7665a30800000000000000
+      internalID: 4203661447170304551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_27
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 584
+        width: 65
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d8c57256851a990800000000000000
+      internalID: -7376517523180843701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_28
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 637
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e3a7cad4d0dd710800000000000000
+      internalID: 1719545259982732811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_29
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 629
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5594f7fcc72d380800000000000000
+      internalID: -8947952278996167231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_30
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 634
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a0c6ce68b622600800000000000000
+      internalID: 442033940672023070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_31
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 608
+        width: 63
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5219ea4c8316df9c0800000000000000
+      internalID: -3891847606532402907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_32
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 628
+        width: 70
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e7a23bd1c6b4d40800000000000000
+      internalID: 5569664238989508250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_33
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 614
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e52a4a1b23881250800000000000000
+      internalID: 5915622331699045857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_34
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 630
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef16108ebbb98e80800000000000000
+      internalID: -8175797221647310873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_35
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 600
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5622985a7752afc0800000000000000
+      internalID: -3485126978647742885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_36
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 630
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6668f1184e440c530800000000000000
+      internalID: 3873171427748185702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_37
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 590
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63b19025c68212e0800000000000000
+      internalID: -2156513090343947409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_38
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 578
+        width: 67
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b8c878df3ce57f0800000000000000
+      internalID: -621844204862272644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_39
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 600
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe254fe7c6f00940800000000000000
+      internalID: 5260475703341952761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_40
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 554
+        width: 104
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5360e42ccb6cb33e0800000000000000
+      internalID: -2072844689457936843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_41
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 548
+        width: 212
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dded6eb7382debf0800000000000000
+      internalID: -293534180826026535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_42
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 584
+        width: 53
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df20de13d63441fe0800000000000000
+      internalID: -1219275462842449155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_43
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 594
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6650e883c6f4ebe0800000000000000
+      internalID: -1448761860430997906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_44
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 616
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32db03df01947a560800000000000000
+      internalID: 7324903656257535267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_45
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 597
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a63e0b489a4ce10800000000000000
+      internalID: 2217083303941597728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_46
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 548
+        width: 57
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7be79bb5535b8f20800000000000000
+      internalID: 3425923569230015357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_47
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 594
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6faa34bc9f4176a0800000000000000
+      internalID: -6453289256587972758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_48
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 596
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d128455836355a850800000000000000
+      internalID: 6387603333398692381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_49
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 601
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02820c7e7dc34af0800000000000000
+      internalID: -413260797657841139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_50
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 600
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474ed698f817a5860800000000000000
+      internalID: 7519447389148406900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_51
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 590
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010584d2f2694a490800000000000000
+      internalID: -7735893130548326384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_52
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 574
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0e0fe2b145413d0800000000000000
+      internalID: -3236869756444155713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_53
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 592
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b047436c535d96da0800000000000000
+      internalID: -5950991005658090485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_54
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 592
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43550ed93858d820800000000000000
+      internalID: 2943199362047890251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_55
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 592
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d424f2a0bb9e4cfd0800000000000000
+      internalID: -2322474518277307827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_56
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 594
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e742ed72777be10800000000000000
+      internalID: 2213368754990251611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_57
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 594
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bad81e530e2d1b0800000000000000
+      internalID: -5633193661865022607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_58
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 596
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22774619821b90820800000000000000
+      internalID: 2885031824103601954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_59
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 558
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb8d8b58c993f340800000000000000
+      internalID: 4896426305690373088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_60
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 604
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8c16e14d2765380800000000000000
+      internalID: -8982866151375517461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_61
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 593
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13da3c78102bb6750800000000000000
+      internalID: 6299324223450230065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_62
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 598
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d286d645818ff50800000000000000
+      internalID: 6915303978719260059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_63
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 572
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f054121614e82e0800000000000000
+      internalID: -2121686489019117763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_64
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 562
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d2b55d29372b830800000000000000
+      internalID: 4085454886460402973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_65
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 594
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd5dad84eba0ea20800000000000000
+      internalID: 3089658342494002610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_66
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 584
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0711c74c742fbe40800000000000000
+      internalID: 5674294171708495630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_67
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 578
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b88f1f129541ab20800000000000000
+      internalID: 3143870508771018936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_68
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 554
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b5491330c998120800000000000000
+      internalID: 2416634212591623011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_69
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 580
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70642ec8fdc3553b0800000000000000
+      internalID: -5524442437061032441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_70
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 568
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4de4dacdcb9ee480800000000000000
+      internalID: -8867979308072374966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_71
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 554
+        width: 48
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9cb5d1eba281fe0800000000000000
+      internalID: -1218176703179011631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_72
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 566
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3d1c1d7895a81e0800000000000000
+      internalID: -2194843428515097633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_73
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 560
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90a52ef6c591aa60800000000000000
+      internalID: 7683587121170718874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_74
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 569
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e177d87c5055375a0800000000000000
+      internalID: -6524777951818582242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_75
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 572
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d7b79c55d53d700800000000000000
+      internalID: 563897001385360756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_76
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 562
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f97652529a671d0800000000000000
+      internalID: -3353306895524323568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_77
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 580
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a019d86dbad168070800000000000000
+      internalID: 8108200803003371786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_78
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 547
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30c2443c2bc7f60d0800000000000000
+      internalID: -3427383684183610365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_79
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 569
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf86f1e303d0920c0800000000000000
+      internalID: -4600131043530413828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_80
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 548
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7826efa9e838f40800000000000000
+      internalID: 5729579947289380832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_81
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 556
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37b63d6377407330800000000000000
+      internalID: 3706541054405031743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_82
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 562
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1e4230249c3bd20800000000000000
+      internalID: 3293197037895737830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_83
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 562
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948f36b5b72306e70800000000000000
+      internalID: 9106333951938787401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_84
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 562
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749ec52d6e56e7230800000000000000
+      internalID: 3638457591008127303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_85
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 562
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080f816ae6fb197b0800000000000000
+      internalID: -5219180011191734144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_86
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 558
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b995aa38416d870800000000000000
+      internalID: 8707169485298703144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_87
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 546
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02977c56907098860800000000000000
+      internalID: 7532559588697536800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_88
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 552
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caca2ba9d6aee890800000000000000
+      internalID: -7426815281677546808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_89
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 558
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25a49d32b9e40ea0800000000000000
+      internalID: -5907339859456645843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_90
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 548
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7ef8fe2e956be40800000000000000
+      internalID: 5671819611936385013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_91
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 550
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef29af68cea9e5ab0800000000000000
+      internalID: -5017402594176625922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_92
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 546
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54676fe7df9d24140800000000000000
+      internalID: 4702560643708253765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_93
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 556
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b18502c86af47610800000000000000
+      internalID: 1618193493971534263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_94
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 554
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1e1ad69130f64d0800000000000000
+      internalID: -3139287007505554994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 2163
+        height: 544
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55dc2c5ea42458aa0800000000000000
+      internalID: -6159444025909523115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_96
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 530
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72919f93d592feda0800000000000000
+      internalID: -5913462305332848345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_97
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 540
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0432df4d7c023d20800000000000000
+      internalID: 3256679212891911179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_98
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 514
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df32ad869c31365e0800000000000000
+      internalID: -1917667260561218563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_99
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 143
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec713df9016e8110800000000000000
+      internalID: 1265055240868166890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_100
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 159
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e256e7fbc18bf3d50800000000000000
+      internalID: 6719291602671396142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_101
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 142
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce414048c90bb2b0800000000000000
+      internalID: -5567845758637355320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_102
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 152
+        width: 52
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2943f7e40681290800000000000000
+      internalID: -7919474054473149761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_103
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 152
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0a1dc886eecdd80800000000000000
+      internalID: -8224436686678810420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_104
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 160
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b107a14738d613e0800000000000000
+      internalID: -2083240045776010826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_105
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 159
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a53824741a7ac90800000000000000
+      internalID: -7158575755251459543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_106
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 160
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e00430ef611e450800000000000000
+      internalID: 6116195049177878035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_107
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 114
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e8d08afff5f49f0800000000000000
+      internalID: -482061083464593794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_108
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 134
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f624942e682698530800000000000000
+      internalID: 3857722887281132143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_109
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 144
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64210395bd29e3f10800000000000000
+      internalID: 2251398334523642438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_110
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 144
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bedf69c32ac52b60800000000000000
+      internalID: 7720799391248801458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_111
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 144
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e402fa4397779f630800000000000000
+      internalID: 3961328709707702350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_112
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 134
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4470f2f24bd8c6e50800000000000000
+      internalID: 6803968942075217732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_113
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 142
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0044ca366040d42b0800000000000000
+      internalID: -5598814336263109632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_114
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 144
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21005a4a9fc2fde20800000000000000
+      internalID: 3377467696271917074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_115
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5efef764034fd780800000000000000
+      internalID: -8656126272579109286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_116
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 144
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddd7a09f581582f0800000000000000
+      internalID: -971343345900593703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_117
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 144
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7877855bcebd1c950800000000000000
+      internalID: 6467692349581981575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_118
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 140
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c26db89922a5fde0800000000000000
+      internalID: -1299954617886612795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_119
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 136
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413e3801bbacfc970800000000000000
+      internalID: 8777457103553159956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_120
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 138
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9697bbf9bea121100800000000000000
+      internalID: 77153742918220137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_121
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 113
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa8b657affce1a10800000000000000
+      internalID: 1882170368906201843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_122
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 130
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2ad9dd4f90eb4f0800000000000000
+      internalID: -811199935585344814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_123
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 130
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ba9b3a39d2c3a20800000000000000
+      internalID: 3043357560325909291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_124
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 126
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5be6429c774af30800000000000000
+      internalID: 4585922026353374629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_125
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f99cc896c53b12c0800000000000000
+      internalID: -4459911878897001992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_126
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 116
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035796a43fb23c090800000000000000
+      internalID: -8015514587863878352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_127
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 112
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a0fbd924bf4f500800000000000000
+      internalID: 429244128039996059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_128
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 112
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64f6079113e2ddf0800000000000000
+      internalID: -156813372316781458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_129
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 128
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16eb08f2f6eb0280800000000000000
+      internalID: -9075906692817099233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_130
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 112
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae10bc0bfbe2ab100800000000000000
+      internalID: 124463340545835498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_131
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 126
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ad34bd5f731d7e0800000000000000
+      internalID: -1742550051730498953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_132
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 115
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a710db03f84c8d2f0800000000000000
+      internalID: -947791602284428934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_133
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 108
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9c713af39a7c960800000000000000
+      internalID: 7622246985132132842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_134
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 110
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8324592f137c6d0800000000000000
+      internalID: -2970350511271561036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_135
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 114
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611db86b646ebb0b0800000000000000
+      internalID: -5711718511004626666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_136
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 110
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702890fff164d1ae0800000000000000
+      internalID: -1577027191273061881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_137
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 110
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b59ed3342c2cb1d0800000000000000
+      internalID: -3333741090160339527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_138
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 93
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0667e20d603398e0800000000000000
+      internalID: -1687952190575516146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_139
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 112
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06de02bac30191580800000000000000
+      internalID: -8856029339492225696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_140
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 94
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae127bba4b3ce9800800000000000000
+      internalID: 621148979366142442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_141
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94e114448885d580800000000000000
+      internalID: -8802979794966682468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_142
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 87
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01633379faebdc8b0800000000000000
+      internalID: -5130234739139856880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_143
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 95
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3bbdf72561d4950800000000000000
+      internalID: 6434823986170541048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_144
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 95
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3660f1a3aebb0bc0800000000000000
+      internalID: -3815746649260530115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_145
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1780dbbbe7ecc5730800000000000000
+      internalID: 3989290413654345841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_146
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 97
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894ed148f4e8aa420800000000000000
+      internalID: 2642080603576329368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_147
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 89
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355e8414e780e0510800000000000000
+      internalID: 1517159462824633683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_148
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 64
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff8a125e36e1f800800000000000000
+      internalID: 644549377030524912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_149
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 73
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2d70f8c35b4e4b0800000000000000
+      internalID: -5412001580490173733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_150
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 60
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f12dda73b748900800000000000000
+      internalID: 685808522336804747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_151
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 66
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c67c2018f53d82d0800000000000000
+      internalID: -3274902014488971575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_152
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 74
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f997ab6df3fa6f0800000000000000
+      internalID: -671247627970830444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_153
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 62
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0af3907bd847ce0800000000000000
+      internalID: -1408344966186426120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_154
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df89662636652530800000000000000
+      internalID: 3829579440907194326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_155
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 47
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc1fd837ed4e2ec0800000000000000
+      internalID: -3589846197480776515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_156
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 46
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bc69b575eaca2c0800000000000000
+      internalID: -4418965444135302373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_157
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 45
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3d8cccb16553960800000000000000
+      internalID: 7581060225147917281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_158
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 31
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9266f47c5505d40800000000000000
+      internalID: 5571047053576251900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_159
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 47
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a4a333ba9c8d620800000000000000
+      internalID: 2799208905546812017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_Stone_Floor_160
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 34
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bbb66b9a03f1b30800000000000000
+      internalID: 4260177277983898516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Platform_Stone_Floor_0: -444927628491716542
+      Platform_Stone_Floor_1: 3746115715321684239
+      Platform_Stone_Floor_10: 3997213108698352608
+      Platform_Stone_Floor_100: 6719291602671396142
+      Platform_Stone_Floor_101: -5567845758637355320
+      Platform_Stone_Floor_102: -7919474054473149761
+      Platform_Stone_Floor_103: -8224436686678810420
+      Platform_Stone_Floor_104: -2083240045776010826
+      Platform_Stone_Floor_105: -7158575755251459543
+      Platform_Stone_Floor_106: 6116195049177878035
+      Platform_Stone_Floor_107: -482061083464593794
+      Platform_Stone_Floor_108: 3857722887281132143
+      Platform_Stone_Floor_109: 2251398334523642438
+      Platform_Stone_Floor_11: 8134293336726010623
+      Platform_Stone_Floor_110: 7720799391248801458
+      Platform_Stone_Floor_111: 3961328709707702350
+      Platform_Stone_Floor_112: 6803968942075217732
+      Platform_Stone_Floor_113: -5598814336263109632
+      Platform_Stone_Floor_114: 3377467696271917074
+      Platform_Stone_Floor_115: -8656126272579109286
+      Platform_Stone_Floor_116: -971343345900593703
+      Platform_Stone_Floor_117: 6467692349581981575
+      Platform_Stone_Floor_118: -1299954617886612795
+      Platform_Stone_Floor_119: 8777457103553159956
+      Platform_Stone_Floor_12: 1364197511472448733
+      Platform_Stone_Floor_120: 77153742918220137
+      Platform_Stone_Floor_121: 1882170368906201843
+      Platform_Stone_Floor_122: -811199935585344814
+      Platform_Stone_Floor_123: 3043357560325909291
+      Platform_Stone_Floor_124: 4585922026353374629
+      Platform_Stone_Floor_125: -4459911878897001992
+      Platform_Stone_Floor_126: -8015514587863878352
+      Platform_Stone_Floor_127: 429244128039996059
+      Platform_Stone_Floor_128: -156813372316781458
+      Platform_Stone_Floor_129: -9075906692817099233
+      Platform_Stone_Floor_13: -8185177081852245984
+      Platform_Stone_Floor_130: 124463340545835498
+      Platform_Stone_Floor_131: -1742550051730498953
+      Platform_Stone_Floor_132: -947791602284428934
+      Platform_Stone_Floor_133: 7622246985132132842
+      Platform_Stone_Floor_134: -2970350511271561036
+      Platform_Stone_Floor_135: -5711718511004626666
+      Platform_Stone_Floor_136: -1577027191273061881
+      Platform_Stone_Floor_137: -3333741090160339527
+      Platform_Stone_Floor_138: -1687952190575516146
+      Platform_Stone_Floor_139: -8856029339492225696
+      Platform_Stone_Floor_14: 7530309851725240698
+      Platform_Stone_Floor_140: 621148979366142442
+      Platform_Stone_Floor_141: -8802979794966682468
+      Platform_Stone_Floor_142: -5130234739139856880
+      Platform_Stone_Floor_143: 6434823986170541048
+      Platform_Stone_Floor_144: -3815746649260530115
+      Platform_Stone_Floor_145: 3989290413654345841
+      Platform_Stone_Floor_146: 2642080603576329368
+      Platform_Stone_Floor_147: 1517159462824633683
+      Platform_Stone_Floor_148: 644549377030524912
+      Platform_Stone_Floor_149: -5412001580490173733
+      Platform_Stone_Floor_15: 7364257855078436498
+      Platform_Stone_Floor_150: 685808522336804747
+      Platform_Stone_Floor_151: -3274902014488971575
+      Platform_Stone_Floor_152: -671247627970830444
+      Platform_Stone_Floor_153: -1408344966186426120
+      Platform_Stone_Floor_154: 3829579440907194326
+      Platform_Stone_Floor_155: -3589846197480776515
+      Platform_Stone_Floor_156: -4418965444135302373
+      Platform_Stone_Floor_157: 7581060225147917281
+      Platform_Stone_Floor_158: 5571047053576251900
+      Platform_Stone_Floor_159: 2799208905546812017
+      Platform_Stone_Floor_16: 3631374538678725946
+      Platform_Stone_Floor_160: 4260177277983898516
+      Platform_Stone_Floor_17: 4766818873493397909
+      Platform_Stone_Floor_18: 4449413076025603316
+      Platform_Stone_Floor_19: -2041427893479256372
+      Platform_Stone_Floor_2: -2030715125615199051
+      Platform_Stone_Floor_20: 5778122552745499033
+      Platform_Stone_Floor_21: -8903951817945290242
+      Platform_Stone_Floor_22: -799572597904938588
+      Platform_Stone_Floor_23: 8565553337806709037
+      Platform_Stone_Floor_24: -8355605188156004619
+      Platform_Stone_Floor_25: 2506697314554851022
+      Platform_Stone_Floor_26: 4203661447170304551
+      Platform_Stone_Floor_27: -7376517523180843701
+      Platform_Stone_Floor_28: 1719545259982732811
+      Platform_Stone_Floor_29: -8947952278996167231
+      Platform_Stone_Floor_3: -3995814670627554645
+      Platform_Stone_Floor_30: 442033940672023070
+      Platform_Stone_Floor_31: -3891847606532402907
+      Platform_Stone_Floor_32: 5569664238989508250
+      Platform_Stone_Floor_33: 5915622331699045857
+      Platform_Stone_Floor_34: -8175797221647310873
+      Platform_Stone_Floor_35: -3485126978647742885
+      Platform_Stone_Floor_36: 3873171427748185702
+      Platform_Stone_Floor_37: -2156513090343947409
+      Platform_Stone_Floor_38: -621844204862272644
+      Platform_Stone_Floor_39: 5260475703341952761
+      Platform_Stone_Floor_4: -257917734613091017
+      Platform_Stone_Floor_40: -2072844689457936843
+      Platform_Stone_Floor_41: -293534180826026535
+      Platform_Stone_Floor_42: -1219275462842449155
+      Platform_Stone_Floor_43: -1448761860430997906
+      Platform_Stone_Floor_44: 7324903656257535267
+      Platform_Stone_Floor_45: 2217083303941597728
+      Platform_Stone_Floor_46: 3425923569230015357
+      Platform_Stone_Floor_47: -6453289256587972758
+      Platform_Stone_Floor_48: 6387603333398692381
+      Platform_Stone_Floor_49: -413260797657841139
+      Platform_Stone_Floor_5: 8336051621469125041
+      Platform_Stone_Floor_50: 7519447389148406900
+      Platform_Stone_Floor_51: -7735893130548326384
+      Platform_Stone_Floor_52: -3236869756444155713
+      Platform_Stone_Floor_53: -5950991005658090485
+      Platform_Stone_Floor_54: 2943199362047890251
+      Platform_Stone_Floor_55: -2322474518277307827
+      Platform_Stone_Floor_56: 2213368754990251611
+      Platform_Stone_Floor_57: -5633193661865022607
+      Platform_Stone_Floor_58: 2885031824103601954
+      Platform_Stone_Floor_59: 4896426305690373088
+      Platform_Stone_Floor_6: -6326168775532319323
+      Platform_Stone_Floor_60: -8982866151375517461
+      Platform_Stone_Floor_61: 6299324223450230065
+      Platform_Stone_Floor_62: 6915303978719260059
+      Platform_Stone_Floor_63: -2121686489019117763
+      Platform_Stone_Floor_64: 4085454886460402973
+      Platform_Stone_Floor_65: 3089658342494002610
+      Platform_Stone_Floor_66: 5674294171708495630
+      Platform_Stone_Floor_67: 3143870508771018936
+      Platform_Stone_Floor_68: 2416634212591623011
+      Platform_Stone_Floor_69: -5524442437061032441
+      Platform_Stone_Floor_7: 9072140927602568454
+      Platform_Stone_Floor_70: -8867979308072374966
+      Platform_Stone_Floor_71: -1218176703179011631
+      Platform_Stone_Floor_72: -2194843428515097633
+      Platform_Stone_Floor_73: 7683587121170718874
+      Platform_Stone_Floor_74: -6524777951818582242
+      Platform_Stone_Floor_75: 563897001385360756
+      Platform_Stone_Floor_76: -3353306895524323568
+      Platform_Stone_Floor_77: 8108200803003371786
+      Platform_Stone_Floor_78: -3427383684183610365
+      Platform_Stone_Floor_79: -4600131043530413828
+      Platform_Stone_Floor_8: 5903019434095683969
+      Platform_Stone_Floor_80: 5729579947289380832
+      Platform_Stone_Floor_81: 3706541054405031743
+      Platform_Stone_Floor_82: 3293197037895737830
+      Platform_Stone_Floor_83: 9106333951938787401
+      Platform_Stone_Floor_84: 3638457591008127303
+      Platform_Stone_Floor_85: -5219180011191734144
+      Platform_Stone_Floor_86: 8707169485298703144
+      Platform_Stone_Floor_87: 7532559588697536800
+      Platform_Stone_Floor_88: -7426815281677546808
+      Platform_Stone_Floor_89: -5907339859456645843
+      Platform_Stone_Floor_9: -5000470904798711209
+      Platform_Stone_Floor_90: 5671819611936385013
+      Platform_Stone_Floor_91: -5017402594176625922
+      Platform_Stone_Floor_92: 4702560643708253765
+      Platform_Stone_Floor_93: 1618193493971534263
+      Platform_Stone_Floor_94: -3139287007505554994
+      Platform_Stone_Floor_95: -6159444025909523115
+      Platform_Stone_Floor_96: -5913462305332848345
+      Platform_Stone_Floor_97: 3256679212891911179
+      Platform_Stone_Floor_98: -1917667260561218563
+      Platform_Stone_Floor_99: 1265055240868166890
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,4 +1,3 @@
-
 using System.Collections;
 using TMPro;
 using Unity.Cinemachine;
@@ -12,6 +11,9 @@ public class DoorPassage : MonoBehaviour
     [SerializeField] private Rigidbody2D player;
     [SerializeField] private Transform destination;
     [SerializeField] private Collider2D doorBlockingCollider;
+
+    [Tooltip("Disable for entrances that do not require breaking a door.")]
+    [SerializeField] private bool requiresBrokenDoor = true;
 
     [Header("Cameras")]
     [SerializeField] private CinemachineCamera fixedCamera;
@@ -36,14 +38,22 @@ public class DoorPassage : MonoBehaviour
     private bool playerIsNear;
     private static bool isTransitioning;
 
+    private bool CanEnterDoor =>
+        !requiresBrokenDoor ||
+        (doorBlockingCollider != null &&
+         !doorBlockingCollider.enabled);
+
     private void Awake()
     {
         BoxCollider2D zone = GetComponent<BoxCollider2D>();
+
         if (!zone.isTrigger)
+        {
             Debug.LogWarning(
                 "DoorPassage: activa Is Trigger en el Box Collider 2D.",
                 this
             );
+        }
 
         if (interactionHint != null)
         {
@@ -60,14 +70,12 @@ public class DoorPassage : MonoBehaviour
         }
     }
 
-    private bool DoorIsBroken =>
-        doorBlockingCollider != null &&
-        !doorBlockingCollider.enabled;
-
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (player != null && other.attachedRigidbody == player)
+        {
             playerIsNear = true;
+        }
     }
 
     private void OnTriggerExit2D(Collider2D other)
@@ -82,12 +90,14 @@ public class DoorPassage : MonoBehaviour
     private void Update()
     {
         bool canUse = playerIsNear &&
-                      DoorIsBroken &&
+                      CanEnterDoor &&
                       !isTransitioning &&
                       Time.timeScale > 0f;
 
         if (interactionHint != null)
+        {
             interactionHint.alpha = canUse ? 1f : 0f;
+        }
 
         if (canUse &&
             Keyboard.current != null &&
@@ -103,6 +113,7 @@ public class DoorPassage : MonoBehaviour
                     "DoorPassage: faltan referencias en Inspector.",
                     this
                 );
+
                 return;
             }
 
@@ -113,30 +124,40 @@ public class DoorPassage : MonoBehaviour
     private void LateUpdate()
     {
         if (!playerIsNear ||
-            !DoorIsBroken ||
+            !CanEnterDoor ||
             isTransitioning ||
             interactionHint == null ||
             hintRect == null ||
             hintAnchor == null ||
             worldCamera == null)
+        {
             return;
+        }
 
-        var parentRect = hintRect.parent as RectTransform;
+        RectTransform parentRect =
+            hintRect.parent as RectTransform;
+
         if (parentRect == null)
+        {
             return;
+        }
 
         Vector3 screenPoint =
             worldCamera.WorldToScreenPoint(hintAnchor.position);
 
         if (screenPoint.z <= 0f)
+        {
             return;
+        }
 
-        Canvas canvas = hintRect.GetComponentInParent<Canvas>();
+        Canvas canvas =
+            hintRect.GetComponentInParent<Canvas>();
 
         Camera uiCamera =
             (canvas != null &&
              canvas.renderMode != RenderMode.ScreenSpaceOverlay)
-            ? canvas.worldCamera : null;
+            ? canvas.worldCamera
+            : null;
 
         if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
             parentRect,
@@ -152,6 +173,7 @@ public class DoorPassage : MonoBehaviour
     {
         isTransitioning = true;
         playerIsNear = false;
+
         HideHint();
 
         bool[] previousStates = controlsToDisable != null
@@ -165,7 +187,9 @@ public class DoorPassage : MonoBehaviour
                 MonoBehaviour component = controlsToDisable[i];
 
                 if (component == null)
+                {
                     continue;
+                }
 
                 previousStates[i] = component.enabled;
                 component.enabled = false;
@@ -173,7 +197,6 @@ public class DoorPassage : MonoBehaviour
         }
 
         player.linearVelocity = Vector2.zero;
-
         fadeOverlay.blocksRaycasts = true;
 
         yield return Fade(0f, 1f, fadeOutDuration);
@@ -187,11 +210,13 @@ public class DoorPassage : MonoBehaviour
             destination.position - oldPosition;
 
         playerCamera.OnTargetObjectWarped(
-            player.transform, displacement
+            player.transform,
+            displacement
         );
 
         fixedCamera.OnTargetObjectWarped(
-            player.transform, displacement
+            player.transform,
+            displacement
         );
 
         fixedCamera.Priority =
@@ -229,7 +254,10 @@ public class DoorPassage : MonoBehaviour
         isTransitioning = false;
     }
 
-    private IEnumerator Fade(float from, float to, float duration)
+    private IEnumerator Fade(
+        float from,
+        float to,
+        float duration)
     {
         if (duration <= 0f)
         {
@@ -257,6 +285,8 @@ public class DoorPassage : MonoBehaviour
     private void HideHint()
     {
         if (interactionHint != null)
+        {
             interactionHint.alpha = 0f;
+        }
     }
 }

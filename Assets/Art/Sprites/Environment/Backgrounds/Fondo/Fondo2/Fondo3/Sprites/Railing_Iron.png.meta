@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: f4f7969da2a0cd743940426003445d41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2030119867584611073
+    second: Railing_Iron_0
+  - first:
+      213: -5977889933377231364
+    second: Railing_Iron_1
+  - first:
+      213: 8212448833646882457
+    second: Railing_Iron_2
+  - first:
+      213: 3342801751097243936
+    second: Railing_Iron_3
+  - first:
+      213: 2175104475167148928
+    second: Railing_Iron_4
+  - first:
+      213: -3052045024920864146
+    second: Railing_Iron_5
+  - first:
+      213: -9025623741295978791
+    second: Railing_Iron_6
+  - first:
+      213: 8107027562469514854
+    second: Railing_Iron_7
+  - first:
+      213: -4563414466391782537
+    second: Railing_Iron_8
+  - first:
+      213: 1998936612923246461
+    second: Railing_Iron_9
+  - first:
+      213: 1863999307788873128
+    second: Railing_Iron_10
+  - first:
+      213: -5697833024484864495
+    second: Railing_Iron_11
+  - first:
+      213: -2878755348316217797
+    second: Railing_Iron_12
+  - first:
+      213: 8543845691623366230
+    second: Railing_Iron_13
+  - first:
+      213: 8707674930473846692
+    second: Railing_Iron_14
+  - first:
+      213: 7892095479728326779
+    second: Railing_Iron_15
+  - first:
+      213: 4788166704484121759
+    second: Railing_Iron_16
+  - first:
+      213: -2513868523875986120
+    second: Railing_Iron_17
+  - first:
+      213: -8032230820416088486
+    second: Railing_Iron_18
+  - first:
+      213: 822503814697328782
+    second: Railing_Iron_19
+  - first:
+      213: 2806868930995670655
+    second: Railing_Iron_20
+  - first:
+      213: 5738073852276750511
+    second: Railing_Iron_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Railing_Iron_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 26
+        width: 2091
+        height: 676
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcf7298cb093d3e0800000000000000
+      internalID: -2030119867584611073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_1
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 699
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5aaae17c44a0da0800000000000000
+      internalID: -5977889933377231364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_2
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 693
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ee799e3ba78f170800000000000000
+      internalID: 8212448833646882457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_3
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 590
+        width: 57
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02974b05b74046e20800000000000000
+      internalID: 3342801751097243936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_4
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 660
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b43b7fef58f2e10800000000000000
+      internalID: 2175104475167148928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_5
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 610
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6af7136835f4a5d0800000000000000
+      internalID: -3052045024920864146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_6
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 612
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d698bfe60b8eb280800000000000000
+      internalID: -9025623741295978791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_7
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 618
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66edb4d7d92f18070800000000000000
+      internalID: 8107027562469514854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_8
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 606
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bc6d788be7ba0c0800000000000000
+      internalID: -4563414466391782537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_9
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 622
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7700d53246adbb10800000000000000
+      internalID: 1998936612923246461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_10
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 598
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad645a9e714ed910800000000000000
+      internalID: 1863999307788873128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_11
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 599
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e071a7d0b3de0b0800000000000000
+      internalID: -5697833024484864495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_12
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 596
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e1b54534b9c08d0800000000000000
+      internalID: -2878755348316217797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_13
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 578
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e56f8a366d19670800000000000000
+      internalID: 8543845691623366230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_14
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 599
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7c77ac630e7d870800000000000000
+      internalID: 8707674930473846692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_15
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 593
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b784ca2560b568d60800000000000000
+      internalID: 7892095479728326779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_16
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 600
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cf02abf3cf27240800000000000000
+      internalID: 4788166704484121759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_17
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 596
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835165685e1fc1dd0800000000000000
+      internalID: -2513868523875986120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_18
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 610
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56972b10a8c78090800000000000000
+      internalID: -8032230820416088486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_19
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 598
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8020759cde1a6b00800000000000000
+      internalID: 822503814697328782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_20
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 585
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ec31bdb6004f620800000000000000
+      internalID: 2806868930995670655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Railing_Iron_21
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 65
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8b9eb54cbb1af40800000000000000
+      internalID: 5738073852276750511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Railing_Iron_0: -2030119867584611073
+      Railing_Iron_1: -5977889933377231364
+      Railing_Iron_10: 1863999307788873128
+      Railing_Iron_11: -5697833024484864495
+      Railing_Iron_12: -2878755348316217797
+      Railing_Iron_13: 8543845691623366230
+      Railing_Iron_14: 8707674930473846692
+      Railing_Iron_15: 7892095479728326779
+      Railing_Iron_16: 4788166704484121759
+      Railing_Iron_17: -2513868523875986120
+      Railing_Iron_18: -8032230820416088486
+      Railing_Iron_19: 822503814697328782
+      Railing_Iron_2: 8212448833646882457
+      Railing_Iron_20: 2806868930995670655
+      Railing_Iron_21: 5738073852276750511
+      Railing_Iron_3: 3342801751097243936
+      Railing_Iron_4: 2175104475167148928
+      Railing_Iron_5: -3052045024920864146
+      Railing_Iron_6: -9025623741295978791
+      Railing_Iron_7: 8107027562469514854
+      Railing_Iron_8: -4563414466391782537
+      Railing_Iron_9: 1998936612923246461
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

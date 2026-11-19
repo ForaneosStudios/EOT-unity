@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 
@@ -6,16 +5,12 @@ public class PlayerWakeUpController : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] private Animator animator;
-
-    [SerializeField]
-    private MonoBehaviour[] controlsToDisable;
+    [SerializeField] private LevelAudio levelAudio;
+    [SerializeField] private MonoBehaviour[] controlsToDisable;
 
     [Header("Animation States")]
-    [SerializeField]
-    private string wakeUpState = "Player_WakeUp";
-
-    [SerializeField]
-    private string idleState = "MVP_Idle";
+    [SerializeField] private string wakeUpState = "Player_WakeUp";
+    [SerializeField] private string idleState = "MVP_Idle";
 
     private bool controlsLocked;
 
@@ -97,7 +92,7 @@ public class PlayerWakeUpController : MonoBehaviour
             yield break;
         }
 
-        // Keep controls locked until Idle starts.
+        // Keep controls locked until the transition to Idle finishes.
         float waitStart = Time.time;
 
         while (true)
@@ -127,5 +122,8 @@ public class PlayerWakeUpController : MonoBehaviour
         }
 
         UnlockControls();
+
+        if (levelAudio != null)
+            levelAudio.StartLevelAudio();
     }
 }

@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: c4d4221576d3797419fad9f857483b0c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6697109562082722953
+    second: BlueSoul_Float_13_0
+  - first:
+      213: -2055532579710207738
+    second: BlueSoul_Float_13_1
+  - first:
+      213: -4415321347390667429
+    second: BlueSoul_Float_13_2
+  - first:
+      213: 5748585086327744744
+    second: BlueSoul_Float_13_3
+  - first:
+      213: -7706778350949843196
+    second: BlueSoul_Float_13_4
+  - first:
+      213: 615805740443819239
+    second: BlueSoul_Float_13_5
+  - first:
+      213: 859937093088590638
+    second: BlueSoul_Float_13_6
+  - first:
+      213: -1390344145099418046
+    second: BlueSoul_Float_13_7
+  - first:
+      213: 8089019654332520477
+    second: BlueSoul_Float_13_8
+  - first:
+      213: 3694959156167108819
+    second: BlueSoul_Float_13_9
+  - first:
+      213: 3414033101786138228
+    second: BlueSoul_Float_13_10
+  - first:
+      213: -782923986462629228
+    second: BlueSoul_Float_13_11
+  - first:
+      213: 7656664836332656298
+    second: BlueSoul_Float_13_12
+  - first:
+      213: -7282970219346941333
+    second: BlueSoul_Float_13_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 35
+        width: 91
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bff2a06561f03a0800000000000000
+      internalID: -6697109562082722953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 150
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609712a62084973e0800000000000000
+      internalID: -2055532579710207738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_2
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 98
+        width: 57
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55849fb0a0a9b2c0800000000000000
+      internalID: -4415321347390667429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 123
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e86cafbda317cf40800000000000000
+      internalID: 5748585086327744744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_4
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 53
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fb6fc0ce50c0590800000000000000
+      internalID: -7706778350949843196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_5
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 56
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ecdcc9ee08cb8800800000000000000
+      internalID: 615805740443819239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_6
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 19
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b3ab2ea3c1feb00800000000000000
+      internalID: 859937093088590638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_7
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 17
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2461ecbcd5184bce0800000000000000
+      internalID: -1390344145099418046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_8
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 13
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1894a5a488f14070800000000000000
+      internalID: 8089019654332520477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 11
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8eaea96c1274330800000000000000
+      internalID: 3694959156167108819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 15
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476436b8405116f20800000000000000
+      internalID: 3414033101786138228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_11
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 21
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49223cc48ce7225f0800000000000000
+      internalID: -782923986462629228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_12
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 5
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa615d51a10f14a60800000000000000
+      internalID: 7656664836332656298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueSoul_Float_13_13
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 8
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6aa31e1c21bdea90800000000000000
+      internalID: -7282970219346941333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlueSoul_Float_13_0: -6697109562082722953
+      BlueSoul_Float_13_1: -2055532579710207738
+      BlueSoul_Float_13_10: 3414033101786138228
+      BlueSoul_Float_13_11: -782923986462629228
+      BlueSoul_Float_13_12: 7656664836332656298
+      BlueSoul_Float_13_13: -7282970219346941333
+      BlueSoul_Float_13_2: -4415321347390667429
+      BlueSoul_Float_13_3: 5748585086327744744
+      BlueSoul_Float_13_4: -7706778350949843196
+      BlueSoul_Float_13_5: 615805740443819239
+      BlueSoul_Float_13_6: 859937093088590638
+      BlueSoul_Float_13_7: -1390344145099418046
+      BlueSoul_Float_13_8: 8089019654332520477
+      BlueSoul_Float_13_9: 3694959156167108819
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -13,6 +12,7 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("Jump")]
     [SerializeField] private float jumpForce = 14f;
+    [SerializeField, Min(0.1f)] private float doubleJumpForce = 12f;
     [SerializeField] private float jumpCutMultiplier = 0.5f;
     [SerializeField] private float coyoteTime = 0.1f;
     [SerializeField] private float jumpBufferTime = 0.1f;
@@ -30,14 +30,30 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Transform visual;
     [SerializeField] private Knockable knockable;
     [SerializeField] private Animator animator;
+    [SerializeField] private PlayerAttack playerAttack;
 
     [Header("Diagnostico")]
     [SerializeField] private bool debugJump = true;
 
     public int FacingDirection { get; private set; } = 1;
     public bool IsGrounded { get; private set; }
+    public bool DoubleJumpUnlocked { get; private set; }
+
+    public bool UnlockDoubleJump()
+    {
+        if (DoubleJumpUnlocked)
+            return false;
+
+        DoubleJumpUnlocked = true;
+        return true;
+    }
 
     public float SpeedMultiplier { get; set; } = 1f;
+
+    private float GroundMoveScale =>
+        IsGrounded && playerAttack != null
+            ? playerAttack.GroundAttackMoveScale
+            : 1f;
 
     private Rigidbody2D rb;
     private Collider2D bodyCollider;
@@ -49,34 +65,47 @@ public class PlayerMovement : MonoBehaviour
     private float coyoteTimer;
     private float jumpBufferTimer;
     private bool jumpCutRequested;
+    private bool airJumpSpent;
 
     private bool groundWarningShown;
 
-    private void Awake()
+    private PlayerUpgrades upgrades;
+
+    private void Initialize()
     {
+        upgrades = GetComponentInParent<PlayerUpgrades>();
         rb = GetComponent<Rigidbody2D>();
         bodyCollider = GetComponent<Collider2D>();
+
+        if (playerAttack == null)
+            playerAttack = GetComponent<PlayerAttack>();
 
         controls = new PlayerControls();
     }
 
     private void OnEnable()
     {
+        // OnEnable also runs when Unity reloads the scripts during play.
+        if (controls == null)
+            Initialize();
+
         controls.Player.Enable();
     }
 
     private void OnDisable()
     {
-        controls.Player.Disable();
+        if (controls != null) controls.Player.Disable();
     }
 
     private void OnDestroy()
     {
-        controls.Dispose();
+        controls?.Dispose();
     }
 
     private void Update()
     {
+        if (controls == null) return;
+
         // MOVIMIENTO NORMAL
         moveInput =
             controls.Player.Move.ReadValue<Vector2>();
@@ -125,6 +154,7 @@ public class PlayerMovement : MonoBehaviour
         UpdateFacing();
 
         bool isMoving =
+            GroundMoveScale > 0f &&
             Mathf.Abs(moveInput.x) > 0.1f;
 
         // CORRER CON SHIFT
@@ -141,11 +171,14 @@ public class PlayerMovement : MonoBehaviour
         {
             animator.SetBool("Walking", isMoving);
             animator.SetBool("MVP_Running", isRunning);
+            animator.SetBool("IsGrounded", IsGrounded);
         }
     }
 
     private void FixedUpdate()
     {
+        if (controls == null) return;
+
         CheckGround();
 
         ApplyHorizontalMovement();
@@ -208,6 +241,7 @@ public class PlayerMovement : MonoBehaviour
         if (IsGrounded)
         {
             coyoteTimer = coyoteTime;
+            airJumpSpent = false;
         }
         else
         {
@@ -230,13 +264,22 @@ public class PlayerMovement : MonoBehaviour
             return;
         }
 
+        float attackMoveScale = GroundMoveScale;
+        if (attackMoveScale == 0f)
+        {
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            return;
+        }
+
         float currentSpeed =
             isRunning ? runSpeed : moveSpeed;
 
         float targetSpeed =
             moveInput.x *
             currentSpeed *
-            SpeedMultiplier;
+            SpeedMultiplier *
+            (upgrades != null ? upgrades.MovementMultiplier : 1f) *
+            attackMoveScale;
 
         float rate =
             Mathf.Abs(targetSpeed) > 0.01f
@@ -281,6 +324,12 @@ public class PlayerMovement : MonoBehaviour
                 );
             }
         }
+        else if (jumpBufferTimer > 0f && !IsGrounded && DoubleJumpUnlocked && !airJumpSpent)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, doubleJumpForce);
+            airJumpSpent = true;
+            jumpBufferTimer = 0f;
+        }
 
         // Salto corto al soltar la tecla.
         if (jumpCutRequested)
@@ -319,6 +368,9 @@ public class PlayerMovement : MonoBehaviour
 
     private void UpdateFacing()
     {
+        if (GroundMoveScale < 1f)
+            return;
+
         if (moveInput.x > 0.1f)
         {
             FacingDirection = 1;

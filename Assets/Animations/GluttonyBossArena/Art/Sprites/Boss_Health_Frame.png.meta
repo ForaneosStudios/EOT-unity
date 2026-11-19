@@ -1,0 +1,1315 @@
+fileFormatVersion: 2
+guid: 62d5c2c38a15360429954dbebd88331e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7464833226508686622
+    second: Boss_Health_Frame_0
+  - first:
+      213: -7720108644695106775
+    second: Boss_Health_Frame_1
+  - first:
+      213: 6915443391438203123
+    second: Boss_Health_Frame_2
+  - first:
+      213: -2865115033978244328
+    second: Boss_Health_Frame_3
+  - first:
+      213: 1914419379242772141
+    second: Boss_Health_Frame_4
+  - first:
+      213: 3542218633336611380
+    second: Boss_Health_Frame_5
+  - first:
+      213: 6106081310799682560
+    second: Boss_Health_Frame_6
+  - first:
+      213: 2325381411712848331
+    second: Boss_Health_Frame_7
+  - first:
+      213: -8195795882742933517
+    second: Boss_Health_Frame_8
+  - first:
+      213: -5964974763088460904
+    second: Boss_Health_Frame_9
+  - first:
+      213: 3204954710820838897
+    second: Boss_Health_Frame_10
+  - first:
+      213: 1854625845131676165
+    second: Boss_Health_Frame_11
+  - first:
+      213: 5199681212828407654
+    second: Boss_Health_Frame_12
+  - first:
+      213: 64127764594303807
+    second: Boss_Health_Frame_13
+  - first:
+      213: 5222756725333654496
+    second: Boss_Health_Frame_14
+  - first:
+      213: -9047084254473416795
+    second: Boss_Health_Frame_15
+  - first:
+      213: -5324012170668884555
+    second: Boss_Health_Frame_16
+  - first:
+      213: 6474032424282273066
+    second: Boss_Health_Frame_17
+  - first:
+      213: -4309780949549500577
+    second: Boss_Health_Frame_18
+  - first:
+      213: 2275154135099530085
+    second: Boss_Health_Frame_19
+  - first:
+      213: 5775469749628156254
+    second: Boss_Health_Frame_20
+  - first:
+      213: 5618631840687308367
+    second: Boss_Health_Frame_21
+  - first:
+      213: 3986527057432663180
+    second: Boss_Health_Frame_22
+  - first:
+      213: -2432630679546009534
+    second: Boss_Health_Frame_23
+  - first:
+      213: 3842820594879670461
+    second: Boss_Health_Frame_24
+  - first:
+      213: 6850064807494629588
+    second: Boss_Health_Frame_25
+  - first:
+      213: -4216207797738318076
+    second: Boss_Health_Frame_26
+  - first:
+      213: -4513017938810543957
+    second: Boss_Health_Frame_27
+  - first:
+      213: -2588271524859334394
+    second: Boss_Health_Frame_28
+  - first:
+      213: -1682525323630859357
+    second: Boss_Health_Frame_29
+  - first:
+      213: 394097607784272738
+    second: Boss_Health_Frame_30
+  - first:
+      213: -256275169391061657
+    second: Boss_Health_Frame_31
+  - first:
+      213: -8242410676214570071
+    second: Boss_Health_Frame_32
+  - first:
+      213: 4915212319809526016
+    second: Boss_Health_Frame_33
+  - first:
+      213: 7431894673555974157
+    second: Boss_Health_Frame_34
+  - first:
+      213: 344175495547344975
+    second: Boss_Health_Frame_35
+  - first:
+      213: -3978956732622484872
+    second: Boss_Health_Frame_36
+  - first:
+      213: 1162172500431800022
+    second: Boss_Health_Frame_37
+  - first:
+      213: -2325313455477231460
+    second: Boss_Health_Frame_38
+  - first:
+      213: -563225218724423288
+    second: Boss_Health_Frame_39
+  - first:
+      213: 8993872722600983357
+    second: Boss_Health_Frame_40
+  - first:
+      213: 2829568723116575083
+    second: Boss_Health_Frame_41
+  - first:
+      213: -7931601917346134081
+    second: Boss_Health_Frame_42
+  - first:
+      213: -8873791228489696210
+    second: Boss_Health_Frame_43
+  - first:
+      213: -6217263146074634345
+    second: Boss_Health_Frame_44
+  - first:
+      213: 647397497147542610
+    second: Boss_Health_Frame_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_Health_Frame_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 19
+        width: 2139
+        height: 672
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eaaa6a1bb5976890800000000000000
+      internalID: -7464833226508686622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_1
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 632
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b968d271aacd490800000000000000
+      internalID: -7720108644695106775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_2
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 610
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f82ffaff1798ff50800000000000000
+      internalID: 6915443391438203123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_3
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 600
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813781f7e011d38d0800000000000000
+      internalID: -2865115033978244328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_4
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 590
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6a3ea4842619a10800000000000000
+      internalID: 1914419379242772141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_5
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 594
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4326ccc541d782130800000000000000
+      internalID: 3542218633336611380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_6
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 578
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cdddbc9982db450800000000000000
+      internalID: 6106081310799682560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_7
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 574
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1d074d21a654020800000000000000
+      internalID: 2325381411712848331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_8
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 547
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f79f7d511fa24e80800000000000000
+      internalID: -8195795882742933517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_9
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 160
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89341f78e07283da0800000000000000
+      internalID: -5964974763088460904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_10
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 136
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdd0b334594a7c20800000000000000
+      internalID: 3204954710820838897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_11
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 128
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a05524164fcb910800000000000000
+      internalID: 1854625845131676165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_12
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 125
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667d8e3938af82840800000000000000
+      internalID: 5199681212828407654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_13
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 112
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3322e4bcd3d3e000800000000000000
+      internalID: 64127764594303807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_14
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 111
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb7bc10295fa7840800000000000000
+      internalID: 5222756725333654496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_15
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 112
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af0517ddcc427280800000000000000
+      internalID: -9047084254473416795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_16
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 103
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdbc6b732f4d16b0800000000000000
+      internalID: -5324012170668884555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_17
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 108
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25b4b1603268d950800000000000000
+      internalID: 6474032424282273066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_18
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 103
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f573b528f059034c0800000000000000
+      internalID: -4309780949549500577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_19
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 118
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b5edfa1a8f29f10800000000000000
+      internalID: 2275154135099530085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_20
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 111
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59b9953327962050800000000000000
+      internalID: 5775469749628156254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_21
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 112
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ebddbe3e369fd40800000000000000
+      internalID: 5618631840687308367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_22
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 124
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84d1c9bc3df25730800000000000000
+      internalID: 3986527057432663180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_23
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 114
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24861fb194f8d3ed0800000000000000
+      internalID: -2432630679546009534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_24
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 112
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8ab5d88f0745530800000000000000
+      internalID: 3842820594879670461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_25
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 112
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d83f1336a1501f50800000000000000
+      internalID: 6850064807494629588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_26
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 110
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407539ca8550d75c0800000000000000
+      internalID: -4216207797738318076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_27
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 114
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba06b3c781a8e51c0800000000000000
+      internalID: -4513017938810543957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_28
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 98
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601308ae2cc941cd0800000000000000
+      internalID: -2588271524859334394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_29
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 93
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab226fe12876a8e0800000000000000
+      internalID: -1682525323630859357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_30
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 95
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26310deafad187500800000000000000
+      internalID: 394097607784272738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_31
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 112
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76551bb5717817cf0800000000000000
+      internalID: -256275169391061657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_32
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 108
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3e75ff8231d9d80800000000000000
+      internalID: -8242410676214570071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_33
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 110
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009dedd1097563440800000000000000
+      internalID: 4915212319809526016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_34
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 101
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08eb6964d4632760800000000000000
+      internalID: 7431894673555974157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_35
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 112
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f485e782ac1c6c400800000000000000
+      internalID: 344175495547344975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_36
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 97
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a436fdee7e7c8c0800000000000000
+      internalID: -3978956732622484872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_37
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d607ff4bbdd02010800000000000000
+      internalID: 1162172500431800022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_38
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 97
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90f7d67bb3dabfd0800000000000000
+      internalID: -2325313455477231460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_39
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889936dc5a50f28f0800000000000000
+      internalID: -563225218724423288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_40
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bf4b1f697a0dc70800000000000000
+      internalID: 8993872722600983357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_41
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 99
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b694be013c5a44720800000000000000
+      internalID: 2829568723116575083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_42
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 90
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7c6c0641a4de190800000000000000
+      internalID: -7931601917346134081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_43
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 75
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cf4ee94e5f9d480800000000000000
+      internalID: -8873791228489696210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_44
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 79
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797081feb18d7b9a0800000000000000
+      internalID: -6217263146074634345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_Health_Frame_45
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 22
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25cc4f5f7940cf800800000000000000
+      internalID: 647397497147542610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_Health_Frame_0: -7464833226508686622
+      Boss_Health_Frame_1: -7720108644695106775
+      Boss_Health_Frame_10: 3204954710820838897
+      Boss_Health_Frame_11: 1854625845131676165
+      Boss_Health_Frame_12: 5199681212828407654
+      Boss_Health_Frame_13: 64127764594303807
+      Boss_Health_Frame_14: 5222756725333654496
+      Boss_Health_Frame_15: -9047084254473416795
+      Boss_Health_Frame_16: -5324012170668884555
+      Boss_Health_Frame_17: 6474032424282273066
+      Boss_Health_Frame_18: -4309780949549500577
+      Boss_Health_Frame_19: 2275154135099530085
+      Boss_Health_Frame_2: 6915443391438203123
+      Boss_Health_Frame_20: 5775469749628156254
+      Boss_Health_Frame_21: 5618631840687308367
+      Boss_Health_Frame_22: 3986527057432663180
+      Boss_Health_Frame_23: -2432630679546009534
+      Boss_Health_Frame_24: 3842820594879670461
+      Boss_Health_Frame_25: 6850064807494629588
+      Boss_Health_Frame_26: -4216207797738318076
+      Boss_Health_Frame_27: -4513017938810543957
+      Boss_Health_Frame_28: -2588271524859334394
+      Boss_Health_Frame_29: -1682525323630859357
+      Boss_Health_Frame_3: -2865115033978244328
+      Boss_Health_Frame_30: 394097607784272738
+      Boss_Health_Frame_31: -256275169391061657
+      Boss_Health_Frame_32: -8242410676214570071
+      Boss_Health_Frame_33: 4915212319809526016
+      Boss_Health_Frame_34: 7431894673555974157
+      Boss_Health_Frame_35: 344175495547344975
+      Boss_Health_Frame_36: -3978956732622484872
+      Boss_Health_Frame_37: 1162172500431800022
+      Boss_Health_Frame_38: -2325313455477231460
+      Boss_Health_Frame_39: -563225218724423288
+      Boss_Health_Frame_4: 1914419379242772141
+      Boss_Health_Frame_40: 8993872722600983357
+      Boss_Health_Frame_41: 2829568723116575083
+      Boss_Health_Frame_42: -7931601917346134081
+      Boss_Health_Frame_43: -8873791228489696210
+      Boss_Health_Frame_44: -6217263146074634345
+      Boss_Health_Frame_45: 647397497147542610
+      Boss_Health_Frame_5: 3542218633336611380
+      Boss_Health_Frame_6: 6106081310799682560
+      Boss_Health_Frame_7: 2325381411712848331
+      Boss_Health_Frame_8: -8195795882742933517
+      Boss_Health_Frame_9: -5964974763088460904
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

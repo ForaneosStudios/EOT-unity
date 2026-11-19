@@ -1,4 +1,3 @@
-
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -72,6 +71,47 @@ public class PlayerAttack : MonoBehaviour
 
     private AttackStage currentStage = AttackStage.None;
 
+    public float GroundAttackMoveScale
+    {
+        get
+        {
+            if (!isActiveAndEnabled || animator == null ||
+                currentStage == AttackStage.None)
+            {
+                return 1f;
+            }
+
+            AnimatorStateInfo state = animator.GetCurrentAnimatorStateInfo(0);
+            if (animator.IsInTransition(0))
+            {
+                AnimatorStateInfo next = animator.GetNextAnimatorStateInfo(0);
+                if (next.shortNameHash == Attack2State)
+                {
+                    state = next;
+                }
+            }
+
+            if (state.shortNameHash == Attack2State)
+            {
+                float unlockTime = Mathf.Min(1f, attack2HitTime + 0.15f);
+                return state.normalizedTime < unlockTime ? 0f : 1f;
+            }
+
+            if (currentStage == AttackStage.First && !firstStateSeen)
+            {
+                return 0.35f;
+            }
+
+            if (state.shortNameHash == Attack1State)
+            {
+                float unlockTime = Mathf.Min(1f, attack1HitTime + 0.05f);
+                return state.normalizedTime < unlockTime ? 0.35f : 1f;
+            }
+
+            return 1f;
+        }
+    }
+
     private PlayerControls controls;
 
     private float cooldownTimer;
@@ -94,9 +134,11 @@ public class PlayerAttack : MonoBehaviour
     private readonly HashSet<BreakableDoor> hitDoors =
         new HashSet<BreakableDoor>();
 
-    private void Awake()
+    private PlayerUpgrades upgrades;
+
+    private void Initialize()
     {
-        controls = new PlayerControls();
+        upgrades = GetComponentInParent<PlayerUpgrades>();
 
         if (movement == null)
             movement = GetComponent<PlayerMovement>();
@@ -127,18 +169,27 @@ public class PlayerAttack : MonoBehaviour
 
         if (attackVisual != null)
             attackVisual.SetActive(false);
+
+        controls = new PlayerControls();
     }
 
     private void OnEnable()
     {
+        // OnEnable also runs when Unity reloads the scripts during play.
+        if (controls == null)
+            Initialize();
+
         controls.Player.Enable();
         controls.Player.Attack.performed += OnAttackPerformed;
     }
 
     private void OnDisable()
     {
-        controls.Player.Attack.performed -= OnAttackPerformed;
-        controls.Player.Disable();
+        if (controls != null)
+        {
+            controls.Player.Attack.performed -= OnAttackPerformed;
+            controls.Player.Disable();
+        }
 
         currentStage = AttackStage.None;
         attackBufferedUntil = -1f;
@@ -154,11 +205,13 @@ public class PlayerAttack : MonoBehaviour
 
     private void OnDestroy()
     {
-        controls.Dispose();
+        controls?.Dispose();
     }
 
     private void Update()
     {
+        if (controls == null) return;
+
         if (cooldownTimer > 0f)
         {
             cooldownTimer = Mathf.Max(
@@ -425,6 +478,7 @@ public class PlayerAttack : MonoBehaviour
         // Evita duplicar daño por varios
         // colliders del mismo enemigo.
         hitTargets.Clear();
+        int hitDamage = damage + (upgrades != null ? upgrades.AttackBonus : 0);
 
         foreach (Collider2D hit in hits)
         {
@@ -437,7 +491,7 @@ public class PlayerAttack : MonoBehaviour
                 continue;
             }
 
-            if (!targetHealth.TakeDamage(damage))
+            if (!targetHealth.TakeDamage(hitDamage))
                 continue;
 
             hit.GetComponentInParent<EnemyPatrol>()?.AlertFromHit(transform);

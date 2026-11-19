@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: ca2b55df24781db46819a9486d7adb65
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2353548590464658155
+    second: RedSoul_Float_09_0
+  - first:
+      213: 8558249559768683461
+    second: RedSoul_Float_09_1
+  - first:
+      213: 2451183747756192505
+    second: RedSoul_Float_09_2
+  - first:
+      213: -5151553836265143713
+    second: RedSoul_Float_09_3
+  - first:
+      213: -3093269618483251881
+    second: RedSoul_Float_09_4
+  - first:
+      213: -135455733966848733
+    second: RedSoul_Float_09_5
+  - first:
+      213: -7027359113089104976
+    second: RedSoul_Float_09_6
+  - first:
+      213: -3787555925703843859
+    second: RedSoul_Float_09_7
+  - first:
+      213: 6975745967815402487
+    second: RedSoul_Float_09_8
+  - first:
+      213: -6834485288854453670
+    second: RedSoul_Float_09_9
+  - first:
+      213: -4188156789295972772
+    second: RedSoul_Float_09_10
+  - first:
+      213: -3228293963438981536
+    second: RedSoul_Float_09_11
+  - first:
+      213: 5038775594139079089
+    second: RedSoul_Float_09_12
+  - first:
+      213: 6326422172727013877
+    second: RedSoul_Float_09_13
+  - first:
+      213: 991530860817608860
+    second: RedSoul_Float_09_14
+  - first:
+      213: -7203493200246223134
+    second: RedSoul_Float_09_15
+  - first:
+      213: 4629358944379211056
+    second: RedSoul_Float_09_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RedSoul_Float_09_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 124
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5159bbfc604865fd0800000000000000
+      internalID: -2353548590464658155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 31
+        width: 80
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3d72d81a205c670800000000000000
+      internalID: 8558249559768683461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_2
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2f734b1aa540220800000000000000
+      internalID: 2451183747756192505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 121
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f528d1c74110288b0800000000000000
+      internalID: -5151553836265143713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 122
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7553ccbbbaf7215d0800000000000000
+      internalID: -3093269618483251881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_5
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 128
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dbd164ab3ce1ef0800000000000000
+      internalID: -135455733966848733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_6
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 108
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b348338e1ec97e90800000000000000
+      internalID: -7027359113089104976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 97
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def1f71f3f5ef6bc0800000000000000
+      internalID: -3787555925703843859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_8
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 111
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f32007aff3dec060800000000000000
+      internalID: 6975745967815402487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_9
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 97
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52823727d70721a0800000000000000
+      internalID: -6834485288854453670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_10
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 95
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e7f56079da0e5c0800000000000000
+      internalID: -4188156789295972772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_11
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 73
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e7ea69ebbc233d0800000000000000
+      internalID: -3228293963438981536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_12
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 31
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1519fc4b35de540800000000000000
+      internalID: 5038775594139079089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_13
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 12
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f17c808277fbc750800000000000000
+      internalID: 6326422172727013877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_14
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90fed68010a2cd00800000000000000
+      internalID: 991530860817608860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_15
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 13
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eec161a91d080c90800000000000000
+      internalID: -7203493200246223134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSoul_Float_09_16
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 9
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d0089be69ce3040800000000000000
+      internalID: 4629358944379211056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RedSoul_Float_09_0: -2353548590464658155
+      RedSoul_Float_09_1: 8558249559768683461
+      RedSoul_Float_09_10: -4188156789295972772
+      RedSoul_Float_09_11: -3228293963438981536
+      RedSoul_Float_09_12: 5038775594139079089
+      RedSoul_Float_09_13: 6326422172727013877
+      RedSoul_Float_09_14: 991530860817608860
+      RedSoul_Float_09_15: -7203493200246223134
+      RedSoul_Float_09_16: 4629358944379211056
+      RedSoul_Float_09_2: 2451183747756192505
+      RedSoul_Float_09_3: -5151553836265143713
+      RedSoul_Float_09_4: -3093269618483251881
+      RedSoul_Float_09_5: -135455733966848733
+      RedSoul_Float_09_6: -7027359113089104976
+      RedSoul_Float_09_7: -3787555925703843859
+      RedSoul_Float_09_8: 6975745967815402487
+      RedSoul_Float_09_9: -6834485288854453670
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

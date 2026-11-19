@@ -1,0 +1,6307 @@
+fileFormatVersion: 2
+guid: 73b0d237cfda1114090aca6c52fd0c73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8188113658076722509
+    second: Platform_IronGrate_0
+  - first:
+      213: 6060403145010603332
+    second: Platform_IronGrate_1
+  - first:
+      213: 8461092162391813884
+    second: Platform_IronGrate_2
+  - first:
+      213: -1967940445249479116
+    second: Platform_IronGrate_3
+  - first:
+      213: -5784610196145658617
+    second: Platform_IronGrate_4
+  - first:
+      213: -7845333657937656497
+    second: Platform_IronGrate_5
+  - first:
+      213: 1860627967630855985
+    second: Platform_IronGrate_6
+  - first:
+      213: -8108316627637897528
+    second: Platform_IronGrate_7
+  - first:
+      213: 1162262787658023346
+    second: Platform_IronGrate_8
+  - first:
+      213: 21703501108878401
+    second: Platform_IronGrate_9
+  - first:
+      213: 3388783374210189291
+    second: Platform_IronGrate_10
+  - first:
+      213: -7662027244924361229
+    second: Platform_IronGrate_11
+  - first:
+      213: -5373562798788897573
+    second: Platform_IronGrate_12
+  - first:
+      213: 8582827281696827330
+    second: Platform_IronGrate_13
+  - first:
+      213: -3251735384739707951
+    second: Platform_IronGrate_14
+  - first:
+      213: 6941326012387807308
+    second: Platform_IronGrate_15
+  - first:
+      213: 5899642121745873383
+    second: Platform_IronGrate_16
+  - first:
+      213: 2065223160382186181
+    second: Platform_IronGrate_17
+  - first:
+      213: -1309762296481209058
+    second: Platform_IronGrate_18
+  - first:
+      213: -1705270771672884809
+    second: Platform_IronGrate_19
+  - first:
+      213: -7382499552469282259
+    second: Platform_IronGrate_20
+  - first:
+      213: -2976709869065897023
+    second: Platform_IronGrate_21
+  - first:
+      213: -4881651314125004149
+    second: Platform_IronGrate_22
+  - first:
+      213: 7821225274153006246
+    second: Platform_IronGrate_23
+  - first:
+      213: -341987609303133621
+    second: Platform_IronGrate_24
+  - first:
+      213: 1191296172764342009
+    second: Platform_IronGrate_25
+  - first:
+      213: 2635290843515960123
+    second: Platform_IronGrate_26
+  - first:
+      213: -5345401514320233771
+    second: Platform_IronGrate_27
+  - first:
+      213: 5358395957622925310
+    second: Platform_IronGrate_28
+  - first:
+      213: -1726331913811717975
+    second: Platform_IronGrate_29
+  - first:
+      213: -6290392453566271949
+    second: Platform_IronGrate_30
+  - first:
+      213: -6591132657216064921
+    second: Platform_IronGrate_31
+  - first:
+      213: 5353353819102240337
+    second: Platform_IronGrate_32
+  - first:
+      213: 2266599671532175016
+    second: Platform_IronGrate_33
+  - first:
+      213: -1618832241541101695
+    second: Platform_IronGrate_34
+  - first:
+      213: 200940255568811339
+    second: Platform_IronGrate_35
+  - first:
+      213: -4004261068392810753
+    second: Platform_IronGrate_36
+  - first:
+      213: -3381578796226163467
+    second: Platform_IronGrate_37
+  - first:
+      213: 6679876290031416542
+    second: Platform_IronGrate_38
+  - first:
+      213: 991842803630683021
+    second: Platform_IronGrate_39
+  - first:
+      213: 4153815696280513950
+    second: Platform_IronGrate_40
+  - first:
+      213: -7724650070981258561
+    second: Platform_IronGrate_41
+  - first:
+      213: 6793413811874304188
+    second: Platform_IronGrate_42
+  - first:
+      213: -9143178043280874409
+    second: Platform_IronGrate_43
+  - first:
+      213: -8420472574020746647
+    second: Platform_IronGrate_44
+  - first:
+      213: 2746518350272083047
+    second: Platform_IronGrate_45
+  - first:
+      213: 2948686334745565080
+    second: Platform_IronGrate_46
+  - first:
+      213: -3725909528343869127
+    second: Platform_IronGrate_47
+  - first:
+      213: 2888724575958386083
+    second: Platform_IronGrate_48
+  - first:
+      213: -4229673386473604588
+    second: Platform_IronGrate_49
+  - first:
+      213: -353007479801713128
+    second: Platform_IronGrate_50
+  - first:
+      213: 1919378693781238004
+    second: Platform_IronGrate_51
+  - first:
+      213: -1762781723843671505
+    second: Platform_IronGrate_52
+  - first:
+      213: -8794003445555323387
+    second: Platform_IronGrate_53
+  - first:
+      213: 7158875356192525208
+    second: Platform_IronGrate_54
+  - first:
+      213: 7713682893171037977
+    second: Platform_IronGrate_55
+  - first:
+      213: 8756207184315468904
+    second: Platform_IronGrate_56
+  - first:
+      213: 9221110756149623670
+    second: Platform_IronGrate_57
+  - first:
+      213: -5336058238492652653
+    second: Platform_IronGrate_58
+  - first:
+      213: 455940243778003489
+    second: Platform_IronGrate_59
+  - first:
+      213: -3925141377313742394
+    second: Platform_IronGrate_60
+  - first:
+      213: 4688531658626153425
+    second: Platform_IronGrate_61
+  - first:
+      213: -3385832659065167394
+    second: Platform_IronGrate_62
+  - first:
+      213: -5870272832552431716
+    second: Platform_IronGrate_63
+  - first:
+      213: 7160675359591564949
+    second: Platform_IronGrate_64
+  - first:
+      213: -7382509011120743924
+    second: Platform_IronGrate_65
+  - first:
+      213: -5977826210721877004
+    second: Platform_IronGrate_66
+  - first:
+      213: -1688533419903518533
+    second: Platform_IronGrate_67
+  - first:
+      213: -1804588080841372349
+    second: Platform_IronGrate_68
+  - first:
+      213: -4225439535607794401
+    second: Platform_IronGrate_69
+  - first:
+      213: -5405385689892909118
+    second: Platform_IronGrate_70
+  - first:
+      213: 1748865852209890664
+    second: Platform_IronGrate_71
+  - first:
+      213: 3344444747957474092
+    second: Platform_IronGrate_72
+  - first:
+      213: 1203593214531214753
+    second: Platform_IronGrate_73
+  - first:
+      213: 5198423962586155874
+    second: Platform_IronGrate_74
+  - first:
+      213: 6009207740266660823
+    second: Platform_IronGrate_75
+  - first:
+      213: 3630397524818609718
+    second: Platform_IronGrate_76
+  - first:
+      213: -774139804956277734
+    second: Platform_IronGrate_77
+  - first:
+      213: -4402635636579970061
+    second: Platform_IronGrate_78
+  - first:
+      213: 346217372603882421
+    second: Platform_IronGrate_79
+  - first:
+      213: 3336944150361186421
+    second: Platform_IronGrate_80
+  - first:
+      213: 7422111434916499261
+    second: Platform_IronGrate_81
+  - first:
+      213: -8390182308505589576
+    second: Platform_IronGrate_82
+  - first:
+      213: 4965607864701126409
+    second: Platform_IronGrate_83
+  - first:
+      213: -122984368307727222
+    second: Platform_IronGrate_84
+  - first:
+      213: -3897397426812838939
+    second: Platform_IronGrate_85
+  - first:
+      213: 49258799346037103
+    second: Platform_IronGrate_86
+  - first:
+      213: -121978205222400164
+    second: Platform_IronGrate_87
+  - first:
+      213: -1962746936259269394
+    second: Platform_IronGrate_88
+  - first:
+      213: 1554758329896027547
+    second: Platform_IronGrate_89
+  - first:
+      213: -4326911171265396073
+    second: Platform_IronGrate_90
+  - first:
+      213: 7416583494732268092
+    second: Platform_IronGrate_91
+  - first:
+      213: -6122081593898193868
+    second: Platform_IronGrate_92
+  - first:
+      213: 3597700235598578781
+    second: Platform_IronGrate_93
+  - first:
+      213: -1341312468176395510
+    second: Platform_IronGrate_94
+  - first:
+      213: -8017643760799641435
+    second: Platform_IronGrate_95
+  - first:
+      213: 6868733861457503960
+    second: Platform_IronGrate_96
+  - first:
+      213: -101774039431391171
+    second: Platform_IronGrate_97
+  - first:
+      213: -8241812490516586618
+    second: Platform_IronGrate_98
+  - first:
+      213: -1759460741456408118
+    second: Platform_IronGrate_99
+  - first:
+      213: 4130866790610015833
+    second: Platform_IronGrate_100
+  - first:
+      213: 5772817593158626065
+    second: Platform_IronGrate_101
+  - first:
+      213: -1413836463924879391
+    second: Platform_IronGrate_102
+  - first:
+      213: -4175837488284540837
+    second: Platform_IronGrate_103
+  - first:
+      213: 5284115538128802129
+    second: Platform_IronGrate_104
+  - first:
+      213: 6470388664751131093
+    second: Platform_IronGrate_105
+  - first:
+      213: -1017278596944331145
+    second: Platform_IronGrate_106
+  - first:
+      213: 1293623802050676964
+    second: Platform_IronGrate_107
+  - first:
+      213: -2554565731280547125
+    second: Platform_IronGrate_108
+  - first:
+      213: -240767381195032396
+    second: Platform_IronGrate_109
+  - first:
+      213: -6485795300516040194
+    second: Platform_IronGrate_110
+  - first:
+      213: -9007387862406561453
+    second: Platform_IronGrate_111
+  - first:
+      213: 1821202469994170303
+    second: Platform_IronGrate_112
+  - first:
+      213: 5432583844608736656
+    second: Platform_IronGrate_113
+  - first:
+      213: 1947280141142783893
+    second: Platform_IronGrate_114
+  - first:
+      213: 941873297883159627
+    second: Platform_IronGrate_115
+  - first:
+      213: -8243808674311471410
+    second: Platform_IronGrate_116
+  - first:
+      213: 5159259980670131431
+    second: Platform_IronGrate_117
+  - first:
+      213: 8242355706511251869
+    second: Platform_IronGrate_118
+  - first:
+      213: 429692544095375942
+    second: Platform_IronGrate_119
+  - first:
+      213: 6427472541386168725
+    second: Platform_IronGrate_120
+  - first:
+      213: -4980029783992657702
+    second: Platform_IronGrate_121
+  - first:
+      213: -7876603633299657678
+    second: Platform_IronGrate_122
+  - first:
+      213: 6732244820973589758
+    second: Platform_IronGrate_123
+  - first:
+      213: 4976626330689383297
+    second: Platform_IronGrate_124
+  - first:
+      213: -6619327773580893014
+    second: Platform_IronGrate_125
+  - first:
+      213: -2950862049862230266
+    second: Platform_IronGrate_126
+  - first:
+      213: 4898483251402280393
+    second: Platform_IronGrate_127
+  - first:
+      213: -6101175035360616961
+    second: Platform_IronGrate_128
+  - first:
+      213: -6172512598849775429
+    second: Platform_IronGrate_129
+  - first:
+      213: 5775251239990996844
+    second: Platform_IronGrate_130
+  - first:
+      213: 6050947728075051944
+    second: Platform_IronGrate_131
+  - first:
+      213: 4827355698795889540
+    second: Platform_IronGrate_132
+  - first:
+      213: 810194619723721692
+    second: Platform_IronGrate_133
+  - first:
+      213: -6580579130484649033
+    second: Platform_IronGrate_134
+  - first:
+      213: 8922178561812075819
+    second: Platform_IronGrate_135
+  - first:
+      213: 7468433038344856051
+    second: Platform_IronGrate_136
+  - first:
+      213: 8435323505730429513
+    second: Platform_IronGrate_137
+  - first:
+      213: -5900387171019333149
+    second: Platform_IronGrate_138
+  - first:
+      213: -1067247667968519348
+    second: Platform_IronGrate_139
+  - first:
+      213: -2344363664211459147
+    second: Platform_IronGrate_140
+  - first:
+      213: -2134041302878877983
+    second: Platform_IronGrate_141
+  - first:
+      213: -832872611535002672
+    second: Platform_IronGrate_142
+  - first:
+      213: -7040451742160444710
+    second: Platform_IronGrate_143
+  - first:
+      213: 1978357819251862735
+    second: Platform_IronGrate_144
+  - first:
+      213: 5478186260968369240
+    second: Platform_IronGrate_145
+  - first:
+      213: -2793926225582714187
+    second: Platform_IronGrate_146
+  - first:
+      213: 4643036898269422126
+    second: Platform_IronGrate_147
+  - first:
+      213: -3514112618568098838
+    second: Platform_IronGrate_148
+  - first:
+      213: -24529083418215696
+    second: Platform_IronGrate_149
+  - first:
+      213: -5243862431547634126
+    second: Platform_IronGrate_150
+  - first:
+      213: 3227138222159506606
+    second: Platform_IronGrate_151
+  - first:
+      213: 2387897164201049944
+    second: Platform_IronGrate_152
+  - first:
+      213: 5667240750921094583
+    second: Platform_IronGrate_153
+  - first:
+      213: -7919762400914305315
+    second: Platform_IronGrate_154
+  - first:
+      213: 1139396567392667579
+    second: Platform_IronGrate_155
+  - first:
+      213: 7227697749673535713
+    second: Platform_IronGrate_156
+  - first:
+      213: -2490299466987938507
+    second: Platform_IronGrate_157
+  - first:
+      213: -7849758104147212850
+    second: Platform_IronGrate_158
+  - first:
+      213: -630063120159412563
+    second: Platform_IronGrate_159
+  - first:
+      213: -1149795139128767129
+    second: Platform_IronGrate_160
+  - first:
+      213: 1427080614087429919
+    second: Platform_IronGrate_161
+  - first:
+      213: -8297579016986344479
+    second: Platform_IronGrate_162
+  - first:
+      213: -1886426373059580891
+    second: Platform_IronGrate_163
+  - first:
+      213: -2152589235731548148
+    second: Platform_IronGrate_164
+  - first:
+      213: 2918318024443293155
+    second: Platform_IronGrate_165
+  - first:
+      213: -1162219684804514296
+    second: Platform_IronGrate_166
+  - first:
+      213: -2289831825644878814
+    second: Platform_IronGrate_167
+  - first:
+      213: -2866731889831644504
+    second: Platform_IronGrate_168
+  - first:
+      213: 4556593996897002857
+    second: Platform_IronGrate_169
+  - first:
+      213: -7531175745440203554
+    second: Platform_IronGrate_170
+  - first:
+      213: 6853234122901864587
+    second: Platform_IronGrate_171
+  - first:
+      213: -529271576610737075
+    second: Platform_IronGrate_172
+  - first:
+      213: -4357074362016079558
+    second: Platform_IronGrate_173
+  - first:
+      213: -1086250922904973920
+    second: Platform_IronGrate_174
+  - first:
+      213: 7664084495618832174
+    second: Platform_IronGrate_175
+  - first:
+      213: -5676263837776988254
+    second: Platform_IronGrate_176
+  - first:
+      213: 5024796113705857237
+    second: Platform_IronGrate_177
+  - first:
+      213: -9113880654081717495
+    second: Platform_IronGrate_178
+  - first:
+      213: 5974258987549599201
+    second: Platform_IronGrate_179
+  - first:
+      213: 6019324290681538498
+    second: Platform_IronGrate_180
+  - first:
+      213: -2285966374006303520
+    second: Platform_IronGrate_181
+  - first:
+      213: 3837673556620322530
+    second: Platform_IronGrate_182
+  - first:
+      213: 1661506322951855540
+    second: Platform_IronGrate_183
+  - first:
+      213: 2334975748602212637
+    second: Platform_IronGrate_184
+  - first:
+      213: -1442730782506067433
+    second: Platform_IronGrate_185
+  - first:
+      213: 7145487392511078008
+    second: Platform_IronGrate_186
+  - first:
+      213: -8936082890848529528
+    second: Platform_IronGrate_187
+  - first:
+      213: -328120401778971825
+    second: Platform_IronGrate_188
+  - first:
+      213: -279929644920070948
+    second: Platform_IronGrate_189
+  - first:
+      213: 7330754787568425736
+    second: Platform_IronGrate_190
+  - first:
+      213: 576965992843948175
+    second: Platform_IronGrate_191
+  - first:
+      213: -575894705834970436
+    second: Platform_IronGrate_192
+  - first:
+      213: -3832095611700043672
+    second: Platform_IronGrate_193
+  - first:
+      213: 3051125293567354918
+    second: Platform_IronGrate_194
+  - first:
+      213: 4370917958837785414
+    second: Platform_IronGrate_195
+  - first:
+      213: 1750486653652159427
+    second: Platform_IronGrate_196
+  - first:
+      213: -6474482680323501291
+    second: Platform_IronGrate_197
+  - first:
+      213: -3768025820766291000
+    second: Platform_IronGrate_198
+  - first:
+      213: -9061007140003041537
+    second: Platform_IronGrate_199
+  - first:
+      213: -1096600396761091961
+    second: Platform_IronGrate_200
+  - first:
+      213: 2249178313955309182
+    second: Platform_IronGrate_201
+  - first:
+      213: -7619723671820007289
+    second: Platform_IronGrate_202
+  - first:
+      213: -2100692562653414280
+    second: Platform_IronGrate_203
+  - first:
+      213: 3977175233317630607
+    second: Platform_IronGrate_204
+  - first:
+      213: 4779768377425331975
+    second: Platform_IronGrate_205
+  - first:
+      213: -7372619888822890827
+    second: Platform_IronGrate_206
+  - first:
+      213: 964482049684916412
+    second: Platform_IronGrate_207
+  - first:
+      213: -6362704874693519864
+    second: Platform_IronGrate_208
+  - first:
+      213: 4786291511043182118
+    second: Platform_IronGrate_209
+  - first:
+      213: -2746453971676680994
+    second: Platform_IronGrate_210
+  - first:
+      213: 4475436505747457089
+    second: Platform_IronGrate_211
+  - first:
+      213: 4376460022168405544
+    second: Platform_IronGrate_212
+  - first:
+      213: -1892866164012196086
+    second: Platform_IronGrate_213
+  - first:
+      213: -8254164434371425828
+    second: Platform_IronGrate_214
+  - first:
+      213: 664347569309182199
+    second: Platform_IronGrate_215
+  - first:
+      213: -8888987693491111456
+    second: Platform_IronGrate_216
+  - first:
+      213: -8390366642472784578
+    second: Platform_IronGrate_217
+  - first:
+      213: -7083816635477199800
+    second: Platform_IronGrate_218
+  - first:
+      213: -1915091922413189590
+    second: Platform_IronGrate_219
+  - first:
+      213: 8465960131330903599
+    second: Platform_IronGrate_220
+  - first:
+      213: -7866100962376239488
+    second: Platform_IronGrate_221
+  - first:
+      213: -4964106553442053880
+    second: Platform_IronGrate_222
+  - first:
+      213: -7890185937337844137
+    second: Platform_IronGrate_223
+  - first:
+      213: -2318852519642954950
+    second: Platform_IronGrate_224
+  - first:
+      213: 7880200008866258741
+    second: Platform_IronGrate_225
+  - first:
+      213: 599717510772019435
+    second: Platform_IronGrate_226
+  - first:
+      213: 3269370165962854143
+    second: Platform_IronGrate_227
+  - first:
+      213: 7377047943565331695
+    second: Platform_IronGrate_228
+  - first:
+      213: -3985376070704306701
+    second: Platform_IronGrate_229
+  - first:
+      213: 3898652111332478550
+    second: Platform_IronGrate_230
+  - first:
+      213: 3888721829711317490
+    second: Platform_IronGrate_231
+  - first:
+      213: 3018738752871536635
+    second: Platform_IronGrate_232
+  - first:
+      213: -2752915055869240789
+    second: Platform_IronGrate_233
+  - first:
+      213: 6886637478870450462
+    second: Platform_IronGrate_234
+  - first:
+      213: 5943606612402629957
+    second: Platform_IronGrate_235
+  - first:
+      213: 3730308986643744825
+    second: Platform_IronGrate_236
+  - first:
+      213: -2107780308274645457
+    second: Platform_IronGrate_237
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Platform_IronGrate_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 580
+        width: 66
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba00dda20afd5e80800000000000000
+      internalID: -8188113658076722509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 616
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445640e0d80ea1450800000000000000
+      internalID: 6060403145010603332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 614
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfea43f2e76db6570800000000000000
+      internalID: 8461092162391813884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_3
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 500
+        width: 135
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ed7c5779870b4e0800000000000000
+      internalID: -1967940445249479116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_4
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 634
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705a2aebcafe8bfa0800000000000000
+      internalID: -5784610196145658617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_5
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 608
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45c53eba96cf1390800000000000000
+      internalID: -7845333657937656497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_6
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 596
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f4bcd474742d910800000000000000
+      internalID: 1860627967630855985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_7
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 568
+        width: 16
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6ff33acf8797f80800000000000000
+      internalID: -8108316627637897528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_8
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 602
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b10302f8df212010800000000000000
+      internalID: 1162262787658023346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_9
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 506
+        width: 96
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c1af1283b1d4000800000000000000
+      internalID: 21703501108878401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_10
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 606
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be74c883680670f20800000000000000
+      internalID: 3388783374210189291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_11
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 581
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f52beed0d20ba590800000000000000
+      internalID: -7662027244924361229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_12
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 540
+        width: 53
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd41fe7da154d65b0800000000000000
+      internalID: -5373562798788897573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_13
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 630
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7221e50f35c1770800000000000000
+      internalID: 8582827281696827330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_14
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 598
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3850165e38fd2d0800000000000000
+      internalID: -3251735384739707951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_15
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 597
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40dd864b3b845060800000000000000
+      internalID: 6941326012387807308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_16
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 616
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e93898804dbfd150800000000000000
+      internalID: 5899642121745873383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_17
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 594
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c26d78b58529ac10800000000000000
+      internalID: 2065223160382186181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_18
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 504
+        width: 93
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15a90a712ac2dde0800000000000000
+      internalID: -1309762296481209058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_19
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 586
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9d490a449a558e0800000000000000
+      internalID: -1705270771672884809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_20
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 612
+        width: 29
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22969c65c71c8990800000000000000
+      internalID: -7382499552469282259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_21
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 568
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb7de6352a90b6d0800000000000000
+      internalID: -2976709869065897023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_22
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 500
+        width: 88
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82a2407ef3e04cb0800000000000000
+      internalID: -4881651314125004149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_23
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 514
+        width: 110
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4723eb2f29a8c60800000000000000
+      internalID: 7821225274153006246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_24
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 609
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42d6edc414014bf0800000000000000
+      internalID: -341987609303133621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_25
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 608
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6a6efae85588010800000000000000
+      internalID: 1191296172764342009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_26
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 608
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bbb9f4f0f629420800000000000000
+      internalID: 2635290843515960123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_27
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 570
+        width: 33
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da7b15d4a151d5b0800000000000000
+      internalID: -5345401514320233771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_28
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 514
+        width: 47
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7e004cbb8dc5a40800000000000000
+      internalID: 5358395957622925310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_29
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 594
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a015d85546da08e0800000000000000
+      internalID: -1726331913811717975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_30
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 576
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e6263346904b8a0800000000000000
+      internalID: -6290392453566271949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_31
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 608
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762f82305c79784a0800000000000000
+      internalID: -6591132657216064921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_32
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 500
+        width: 108
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ed1986feeea4a40800000000000000
+      internalID: 5353353819102240337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_33
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 594
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae31bd6464947f10800000000000000
+      internalID: 2266599671532175016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_34
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 580
+        width: 88
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1874efb37a0c889e0800000000000000
+      internalID: -1618832241541101695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_35
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 594
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45514a0912e9c200800000000000000
+      internalID: 200940255568811339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_36
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 626
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6358616c10e68c0800000000000000
+      internalID: -4004261068392810753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_37
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 592
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc42fe40083211d0800000000000000
+      internalID: -3381578796226163467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_38
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 606
+        width: 117
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed470e22810b3bc50800000000000000
+      internalID: 6679876290031416542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_39
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 602
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d833f6f56cbb3cd00800000000000000
+      internalID: 991842803630683021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_40
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 580
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ded3f2e5155a930800000000000000
+      internalID: 4153815696280513950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_41
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 606
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb257f8ffa78cc490800000000000000
+      internalID: -7724650070981258561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_42
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 593
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0100d6edd074e50800000000000000
+      internalID: 6793413811874304188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_43
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 600
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754a7142308ec1180800000000000000
+      internalID: -9143178043280874409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_44
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 597
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9620398bec8742b80800000000000000
+      internalID: -8420472574020746647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_45
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 616
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7643f0d43e79d1620800000000000000
+      internalID: 2746518350272083047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_46
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 602
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897de804996dbe820800000000000000
+      internalID: 2948686334745565080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_47
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 584
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93902d15609ea4cc0800000000000000
+      internalID: -3725909528343869127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_48
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 586
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5c0fb52bfc61820800000000000000
+      internalID: 2888724575958386083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_49
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 608
+        width: 27
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a315bf67e2d45c0800000000000000
+      internalID: -4229673386473604588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_50
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 506
+        width: 34
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81eec53419dd91bf0800000000000000
+      internalID: -353007479801713128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_51
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 611
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0b840b0c003aa10800000000000000
+      internalID: 1919378693781238004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_52
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 610
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a4fbd9c575987e0800000000000000
+      internalID: -1762781723843671505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_53
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 592
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e1d1a757c65f580800000000000000
+      internalID: -8794003445555323387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_54
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 596
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b4725053f695360800000000000000
+      internalID: 7158875356192525208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_55
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 509
+        width: 134
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9179775f8b18c0b60800000000000000
+      internalID: 7713682893171037977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_56
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 598
+        width: 52
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cc8d0ba0c448970800000000000000
+      internalID: 8756207184315468904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_57
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 506
+        width: 87
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bf4de8067f7ff70800000000000000
+      internalID: 9221110756149623670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_58
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 612
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b49d1cd4382f5b0800000000000000
+      internalID: -5336058238492652653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_59
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 608
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122613d6c33d35600800000000000000
+      internalID: 455940243778003489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_60
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 578
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1e600b6b81789c0800000000000000
+      internalID: -3925141377313742394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_61
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 602
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbb59ed3b2011140800000000000000
+      internalID: 4688531658626153425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_62
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 596
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1218fa22b1301d0800000000000000
+      internalID: -3385832659065167394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_63
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 594
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f0619f5f9988ea0800000000000000
+      internalID: -5870272832552431716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_64
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 612
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5960958fc44df5360800000000000000
+      internalID: 7160675359591564949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_65
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 608
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a17092b2f0c8990800000000000000
+      internalID: -7382509011120743924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_66
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 570
+        width: 33
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f337e4bbbe7a0da0800000000000000
+      internalID: -5977826210721877004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_67
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 506
+        width: 105
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb876430dcf1198e0800000000000000
+      internalID: -1688533419903518533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_68
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 610
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dcb8b93b0d4f6e0800000000000000
+      internalID: -1804588080841372349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_69
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 566
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15b43431293c55c0800000000000000
+      internalID: -4225439535607794401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_70
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 572
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf04ff9a563cf4b0800000000000000
+      internalID: -5405385689892909118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_71
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 598
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86508c80a38354810800000000000000
+      internalID: 1748865852209890664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_72
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 604
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c231de457cad96e20800000000000000
+      internalID: 3344444747957474092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_73
+      rect:
+        serializedVersion: 2
+        x: 2077
+        y: 584
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad1436d6a504b010800000000000000
+      internalID: 1203593214531214753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_74
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 604
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b83d13d03842840800000000000000
+      internalID: 5198423962586155874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_75
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 594
+        width: 59
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d34f140a9ef46350800000000000000
+      internalID: 6009207740266660823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_76
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 582
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636454c6053c16230800000000000000
+      internalID: 3630397524818609718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_77
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 594
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14471fe2f3b145f0800000000000000
+      internalID: -774139804956277734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_78
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 570
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3dc26f632b6e2c0800000000000000
+      internalID: -4402635636579970061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_79
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 584
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb9f15bdd20ec400800000000000000
+      internalID: 346217372603882421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_80
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 577
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570a89d56053f4e20800000000000000
+      internalID: 3336944150361186421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_81
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 586
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f0099a603a00760800000000000000
+      internalID: 7422111434916499261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_82
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 586
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8e1ccb4a5109b80800000000000000
+      internalID: -8390182308505589576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_83
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 596
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90785654b0269e440800000000000000
+      internalID: 4965607864701126409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_84
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 594
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84971e5e521b4ef0800000000000000
+      internalID: -122984368307727222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_85
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 578
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb9c4a80b9a9e9c0800000000000000
+      internalID: -3897397426812838939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_86
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 562
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f613515fd900fa000800000000000000
+      internalID: 49258799346037103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_87
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 562
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f0167f775ae4ef0800000000000000
+      internalID: -121978205222400164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_88
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 596
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeca7408f0ce2c4e0800000000000000
+      internalID: -1962746936259269394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_89
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 580
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95480da67c939510800000000000000
+      internalID: 1554758329896027547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_90
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 586
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7928e06f639b3f3c0800000000000000
+      internalID: -4326911171265396073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_91
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 530
+        width: 19
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c32ca8ac46ffce660800000000000000
+      internalID: 7416583494732268092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_92
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 576
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cadbdf93ff90ba0800000000000000
+      internalID: -6122081593898193868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_93
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 568
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5441378d499de130800000000000000
+      internalID: 3597700235598578781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_94
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 544
+        width: 66
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a032b81ba63b26de0800000000000000
+      internalID: -1341312468176395510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_95
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 566
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a019e59a7b9bb090800000000000000
+      internalID: -8017643760799641435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_96
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 554
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d62fdc0e05a25f50800000000000000
+      internalID: 6868733861457503960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_97
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 554
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38d554ec0d669ef0800000000000000
+      internalID: -101774039431391171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_98
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 500
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f9165f4333f9d80800000000000000
+      internalID: -8241812490516586618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_99
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 546
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1de3517c32597e0800000000000000
+      internalID: -1759460741456408118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_100
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 514
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95694c4b579c35930800000000000000
+      internalID: 4130866790610015833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_101
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 500
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b6859e30b2d1050800000000000000
+      internalID: 5772817593158626065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_102
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 514
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef53451a3b016ce0800000000000000
+      internalID: -1413836463924879391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_103
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 512
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b506a0fcde17c06c0800000000000000
+      internalID: -4175837488284540837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_104
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 510
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1511a42e513f45940800000000000000
+      internalID: 5284115538128802129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_105
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 514
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9843185307bc950800000000000000
+      internalID: 6470388664751131093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_106
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 506
+        width: 54
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e768f7186e1e1f0800000000000000
+      internalID: -1017278596944331145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_107
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 490
+        width: 10
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8883a7effd3f110800000000000000
+      internalID: 1293623802050676964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc213a7800c5c8cd0800000000000000
+      internalID: -2554565731280547125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_109
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 457
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b87e5aa75f98acf0800000000000000
+      internalID: -240767381195032396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 7
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1f7d29983ddf5a0800000000000000
+      internalID: -6485795300516040194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_111
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 184
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351871b56745ff280800000000000000
+      internalID: -9007387862406561453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_112
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 160
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb701105ff5364910800000000000000
+      internalID: 1821202469994170303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_113
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 184
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09dfd6e393a646b40800000000000000
+      internalID: 5432583844608736656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_114
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 184
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597fcf2a8f0260b10800000000000000
+      internalID: 1947280141142783893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_115
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 164
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c50cf26c4321d00800000000000000
+      internalID: 941873297883159627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_116
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 176
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece716330bb189d80800000000000000
+      internalID: -8243808674311471410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_117
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 190
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec5bb31e9f599740800000000000000
+      internalID: 5159259980670131431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_118
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 184
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99540f58dab26270800000000000000
+      internalID: 8242355706511251869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_119
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 178
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642507d971396f500800000000000000
+      internalID: 429692544095375942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_120
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 192
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59956e0e838f23950800000000000000
+      internalID: 6427472541386168725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_121
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 146
+        width: 30
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8904afb4163eab0800000000000000
+      internalID: -4980029783992657702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_122
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 186
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c6f904abea0b290800000000000000
+      internalID: -7876603633299657678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_123
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 142
+        width: 46
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef41817eefcbd6d50800000000000000
+      internalID: 6732244820973589758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_124
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 178
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ba89cc747801540800000000000000
+      internalID: 4976626330689383297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_125
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 192
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa465dbe57c6324a0800000000000000
+      internalID: -6619327773580893014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_126
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 192
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fd7c8999e6c07d0800000000000000
+      internalID: -2950862049862230266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_127
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 180
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd880a5098eaf340800000000000000
+      internalID: 4898483251402280393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_128
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 174
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd59d871a5445ba0800000000000000
+      internalID: -6101175035360616961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_129
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 176
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb89fe5ae74d65aa0800000000000000
+      internalID: -6172512598849775429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_130
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 179
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f2c487760d52050800000000000000
+      internalID: 5775251239990996844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_131
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 174
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3de5e36e849f350800000000000000
+      internalID: 6050947728075051944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_132
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 172
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483cf2f7e663ef240800000000000000
+      internalID: 4827355698795889540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_133
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 162
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdba09bc6b36e3b00800000000000000
+      internalID: 810194619723721692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_134
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 146
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b31d1f65261da4a0800000000000000
+      internalID: -6580579130484649033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_135
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 168
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b251a675122f1db70800000000000000
+      internalID: 8922178561812075819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_136
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 162
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f12657674435a760800000000000000
+      internalID: 7468433038344856051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_137
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 162
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942a094490a401570800000000000000
+      internalID: 8435323505730429513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_138
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 168
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1ee1a212d9d1ea0800000000000000
+      internalID: -5900387171019333149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_139
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 158
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c435f5786ef5031f0800000000000000
+      internalID: -1067247667968519348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_140
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 162
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3c75a1ba5277fd0800000000000000
+      internalID: -2344363664211459147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_141
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 166
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e684edddbc5262e0800000000000000
+      internalID: -2134041302878877983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_142
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 178
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3ed46c5ca0174f0800000000000000
+      internalID: -832872611535002672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_143
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 175
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad22f32417a4b4e90800000000000000
+      internalID: -7040451742160444710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_144
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 164
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccaf1f64f9847b10800000000000000
+      internalID: 1978357819251862735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_145
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 160
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ce172316d660c40800000000000000
+      internalID: 5478186260968369240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_146
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 170
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b29e7396eaf939d0800000000000000
+      internalID: -2793926225582714187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_147
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 159
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22616885716f6040800000000000000
+      internalID: 4643036898269422126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_148
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 145
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebd785213d5b3fc0800000000000000
+      internalID: -3514112618568098838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_149
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 164
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0faf038bdead8aff0800000000000000
+      internalID: -24529083418215696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_150
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 164
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e4694d6ee0a37b0800000000000000
+      internalID: -5243862431547634126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_151
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 162
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac27ec6d1919cc20800000000000000
+      internalID: 3227138222159506606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_152
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 168
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fbd58b1d3832120800000000000000
+      internalID: 2387897164201049944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_153
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 146
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b51547cf6516ae40800000000000000
+      internalID: 5667240750921094583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_154
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 156
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde020c9e0a571290800000000000000
+      internalID: -7919762400914305315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_155
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 151
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb74db92423ffcf00800000000000000
+      internalID: 1139396567392667579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_156
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 160
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e86e213fc0fd4460800000000000000
+      internalID: 7227697749673535713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_157
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 146
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dd6d534dda07dd0800000000000000
+      internalID: -2490299466987938507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_158
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 152
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5cf85189e001390800000000000000
+      internalID: -7849758104147212850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_159
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 146
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daee2d03ee09147f0800000000000000
+      internalID: -630063120159412563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_160
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 142
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d42cfa96b1b00f0800000000000000
+      internalID: -1149795139128767129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_161
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 150
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f078ce1420ec310800000000000000
+      internalID: 1427080614087429919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_162
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 132
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e34bc4b8d319dc80800000000000000
+      internalID: -8297579016986344479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_163
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 130
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ceada553112d5e0800000000000000
+      internalID: -1886426373059580891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_164
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 146
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0834e8be777022e0800000000000000
+      internalID: -2152589235731548148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_165
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 146
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edef8408c2ff7820800000000000000
+      internalID: 2918318024443293155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_166
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 120
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ea248ba57fedfe0800000000000000
+      internalID: -1162219684804514296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_167
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 116
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2248d0d2612e830e0800000000000000
+      internalID: -2289831825644878814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_168
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 114
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2fc48e8825738d0800000000000000
+      internalID: -2866731889831644504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_169
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 127
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96529ba29164c3f30800000000000000
+      internalID: 4556593996897002857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_170
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 120
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcbff7bf83eb7790800000000000000
+      internalID: -7531175745440203554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_171
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 114
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80c622ff149b1f50800000000000000
+      internalID: 6853234122901864587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_172
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 118
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44f7662e46a7a8f0800000000000000
+      internalID: -529271576610737075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_173
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 112
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31e118d3ff8883c0800000000000000
+      internalID: -4357074362016079558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_174
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad0f437a8cdce0f0800000000000000
+      internalID: -1086250922904973920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_175
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 114
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2770f12e3c4c5a60800000000000000
+      internalID: 7664084495618832174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_176
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 103
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a738e91d1cd931b0800000000000000
+      internalID: -5676263837776988254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_177
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 114
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d073326179abb540800000000000000
+      internalID: 5024796113705857237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_178
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 108
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b872025ddf48180800000000000000
+      internalID: -9113880654081717495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_179
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 101
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5241d65e4d8e250800000000000000
+      internalID: 5974258987549599201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_180
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 55
+        width: 61
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c704f5fc8fe88350800000000000000
+      internalID: 6019324290681538498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_181
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 58
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4ddd4c1bd9640e0800000000000000
+      internalID: -2285966374006303520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_182
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 92
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6a34254c7224530800000000000000
+      internalID: 3837673556620322530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_183
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 81
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd5c9b923bde0710800000000000000
+      internalID: 1661506322951855540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_184
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 98
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1136967210876020800000000000000
+      internalID: 2334975748602212637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_185
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 95
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a543a4ff36afbe0800000000000000
+      internalID: -1442730782506067433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_186
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 102
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ea7a1dceed92360800000000000000
+      internalID: 7145487392511078008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_187
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8831787c4f7acf380800000000000000
+      internalID: -8936082890848529528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_188
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 93
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4be768ab38427bf0800000000000000
+      internalID: -328120401778971825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_189
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 101
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc1078987d7d1cf0800000000000000
+      internalID: -279929644920070948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_190
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 87
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b9288a3a21cb560800000000000000
+      internalID: 7330754787568425736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_191
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 80
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80b1fa738bc10800800000000000000
+      internalID: 576965992843948175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_192
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 79
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2bda6f0d20208f0800000000000000
+      internalID: -575894705834970436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_193
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 73
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860294f2859a1dac0800000000000000
+      internalID: -3832095611700043672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_194
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 87
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628aa48f946c75a20800000000000000
+      internalID: 3051125293567354918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_195
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 87
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643d6e6b9be98ac30800000000000000
+      internalID: 4370917958837785414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_196
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 75
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbcff6465afa4810800000000000000
+      internalID: 1750486653652159427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_197
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 83
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51316e63e440626a0800000000000000
+      internalID: -6474482680323501291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_198
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 87
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbb9b8da7845bbc0800000000000000
+      internalID: -3768025820766291000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_199
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 93
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe27d07306d04280800000000000000
+      internalID: -9061007140003041537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_200
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 82
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780b08acfb718c0f0800000000000000
+      internalID: -1096600396761091961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_201
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 78
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7671d782cfa63f10800000000000000
+      internalID: 2249178313955309182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_202
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 87
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788888601bd414690800000000000000
+      internalID: -7619723671820007289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_203
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 77
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cfcb48e37d8d2e0800000000000000
+      internalID: -2100692562653414280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_204
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 78
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82f06f7dc3c13730800000000000000
+      internalID: 3977175233317630607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_205
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7070515d306255240800000000000000
+      internalID: 4779768377425331975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_206
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 71
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be4bbed5413fa990800000000000000
+      internalID: -7372619888822890827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_207
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 77
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8c5bb6057826d00800000000000000
+      internalID: 964482049684916412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_208
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 75
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8061f35a0a123b7a0800000000000000
+      internalID: -6362704874693519864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_209
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 72
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e423b35c25c6240800000000000000
+      internalID: 4786291511043182118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_210
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 65
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc20420aa2a2e9d0800000000000000
+      internalID: -2746453971676680994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_211
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 77
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14484e34ac1fb1e30800000000000000
+      internalID: 4475436505747457089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_212
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 70
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826cb03e33f4cbc30800000000000000
+      internalID: 4376460022168405544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_213
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 71
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f52bea0403bb5e0800000000000000
+      internalID: -1892866164012196086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_214
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 57
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9c0abed21537d80800000000000000
+      internalID: -8254164434371425828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_215
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 73
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8611c289c383900800000000000000
+      internalID: 664347569309182199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_216
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 68
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9b4a4e9c8f3a480800000000000000
+      internalID: -8888987693491111456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_217
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 59
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d6f142efd6f8b80800000000000000
+      internalID: -8390366642472784578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_218
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 55
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844f06c3d4a31bd90800000000000000
+      internalID: -7083816635477199800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_219
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 55
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26875c0b0a3c65e0800000000000000
+      internalID: -1915091922413189590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_220
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 45
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e099682e12d7570800000000000000
+      internalID: 8465960131330903599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_221
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086b432e9def5d290800000000000000
+      internalID: -7866100962376239488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_222
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 48
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801d5eef363fb1bb0800000000000000
+      internalID: -4964106553442053880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_223
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 59
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ef139a1bd608290800000000000000
+      internalID: -7890185937337844137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_224
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 59
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3389205be7c1dfd0800000000000000
+      internalID: -2318852519642954950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_225
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 25
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fd08f28281c5d60800000000000000
+      internalID: 7880200008866258741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_226
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 31
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0d52b06ef925800800000000000000
+      internalID: 599717510772019435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_227
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 38
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffec97518d22f5d20800000000000000
+      internalID: 3269370165962854143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_228
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 29
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feccc37f40a806660800000000000000
+      internalID: 7377047943565331695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_229
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 23
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5e351449911b8c0800000000000000
+      internalID: -3985376070704306701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_230
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 41
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e8cc6707bca1630800000000000000
+      internalID: 3898652111332478550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_231
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 15
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9004a96e387f530800000000000000
+      internalID: 3888721829711317490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_232
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 21
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf71d9ad6e6b4e920800000000000000
+      internalID: 3018738752871536635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_233
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 7
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ad61e975eabc9d0800000000000000
+      internalID: -2752915055869240789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_234
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 17
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1107f0dc40429f50800000000000000
+      internalID: 6886637478870450462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_235
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 23
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54debe039beeb7250800000000000000
+      internalID: 5943606612402629957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_236
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 26
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93809536248b4c330800000000000000
+      internalID: 3730308986643744825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platform_IronGrate_237
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 0
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26f9b42af8afb2e0800000000000000
+      internalID: -2107780308274645457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Platform_IronGrate_0: -8188113658076722509
+      Platform_IronGrate_1: 6060403145010603332
+      Platform_IronGrate_10: 3388783374210189291
+      Platform_IronGrate_100: 4130866790610015833
+      Platform_IronGrate_101: 5772817593158626065
+      Platform_IronGrate_102: -1413836463924879391
+      Platform_IronGrate_103: -4175837488284540837
+      Platform_IronGrate_104: 5284115538128802129
+      Platform_IronGrate_105: 6470388664751131093
+      Platform_IronGrate_106: -1017278596944331145
+      Platform_IronGrate_107: 1293623802050676964
+      Platform_IronGrate_108: -2554565731280547125
+      Platform_IronGrate_109: -240767381195032396
+      Platform_IronGrate_11: -7662027244924361229
+      Platform_IronGrate_110: -6485795300516040194
+      Platform_IronGrate_111: -9007387862406561453
+      Platform_IronGrate_112: 1821202469994170303
+      Platform_IronGrate_113: 5432583844608736656
+      Platform_IronGrate_114: 1947280141142783893
+      Platform_IronGrate_115: 941873297883159627
+      Platform_IronGrate_116: -8243808674311471410
+      Platform_IronGrate_117: 5159259980670131431
+      Platform_IronGrate_118: 8242355706511251869
+      Platform_IronGrate_119: 429692544095375942
+      Platform_IronGrate_12: -5373562798788897573
+      Platform_IronGrate_120: 6427472541386168725
+      Platform_IronGrate_121: -4980029783992657702
+      Platform_IronGrate_122: -7876603633299657678
+      Platform_IronGrate_123: 6732244820973589758
+      Platform_IronGrate_124: 4976626330689383297
+      Platform_IronGrate_125: -6619327773580893014
+      Platform_IronGrate_126: -2950862049862230266
+      Platform_IronGrate_127: 4898483251402280393
+      Platform_IronGrate_128: -6101175035360616961
+      Platform_IronGrate_129: -6172512598849775429
+      Platform_IronGrate_13: 8582827281696827330
+      Platform_IronGrate_130: 5775251239990996844
+      Platform_IronGrate_131: 6050947728075051944
+      Platform_IronGrate_132: 4827355698795889540
+      Platform_IronGrate_133: 810194619723721692
+      Platform_IronGrate_134: -6580579130484649033
+      Platform_IronGrate_135: 8922178561812075819
+      Platform_IronGrate_136: 7468433038344856051
+      Platform_IronGrate_137: 8435323505730429513
+      Platform_IronGrate_138: -5900387171019333149
+      Platform_IronGrate_139: -1067247667968519348
+      Platform_IronGrate_14: -3251735384739707951
+      Platform_IronGrate_140: -2344363664211459147
+      Platform_IronGrate_141: -2134041302878877983
+      Platform_IronGrate_142: -832872611535002672
+      Platform_IronGrate_143: -7040451742160444710
+      Platform_IronGrate_144: 1978357819251862735
+      Platform_IronGrate_145: 5478186260968369240
+      Platform_IronGrate_146: -2793926225582714187
+      Platform_IronGrate_147: 4643036898269422126
+      Platform_IronGrate_148: -3514112618568098838
+      Platform_IronGrate_149: -24529083418215696
+      Platform_IronGrate_15: 6941326012387807308
+      Platform_IronGrate_150: -5243862431547634126
+      Platform_IronGrate_151: 3227138222159506606
+      Platform_IronGrate_152: 2387897164201049944
+      Platform_IronGrate_153: 5667240750921094583
+      Platform_IronGrate_154: -7919762400914305315
+      Platform_IronGrate_155: 1139396567392667579
+      Platform_IronGrate_156: 7227697749673535713
+      Platform_IronGrate_157: -2490299466987938507
+      Platform_IronGrate_158: -7849758104147212850
+      Platform_IronGrate_159: -630063120159412563
+      Platform_IronGrate_16: 5899642121745873383
+      Platform_IronGrate_160: -1149795139128767129
+      Platform_IronGrate_161: 1427080614087429919
+      Platform_IronGrate_162: -8297579016986344479
+      Platform_IronGrate_163: -1886426373059580891
+      Platform_IronGrate_164: -2152589235731548148
+      Platform_IronGrate_165: 2918318024443293155
+      Platform_IronGrate_166: -1162219684804514296
+      Platform_IronGrate_167: -2289831825644878814
+      Platform_IronGrate_168: -2866731889831644504
+      Platform_IronGrate_169: 4556593996897002857
+      Platform_IronGrate_17: 2065223160382186181
+      Platform_IronGrate_170: -7531175745440203554
+      Platform_IronGrate_171: 6853234122901864587
+      Platform_IronGrate_172: -529271576610737075
+      Platform_IronGrate_173: -4357074362016079558
+      Platform_IronGrate_174: -1086250922904973920
+      Platform_IronGrate_175: 7664084495618832174
+      Platform_IronGrate_176: -5676263837776988254
+      Platform_IronGrate_177: 5024796113705857237
+      Platform_IronGrate_178: -9113880654081717495
+      Platform_IronGrate_179: 5974258987549599201
+      Platform_IronGrate_18: -1309762296481209058
+      Platform_IronGrate_180: 6019324290681538498
+      Platform_IronGrate_181: -2285966374006303520
+      Platform_IronGrate_182: 3837673556620322530
+      Platform_IronGrate_183: 1661506322951855540
+      Platform_IronGrate_184: 2334975748602212637
+      Platform_IronGrate_185: -1442730782506067433
+      Platform_IronGrate_186: 7145487392511078008
+      Platform_IronGrate_187: -8936082890848529528
+      Platform_IronGrate_188: -328120401778971825
+      Platform_IronGrate_189: -279929644920070948
+      Platform_IronGrate_19: -1705270771672884809
+      Platform_IronGrate_190: 7330754787568425736
+      Platform_IronGrate_191: 576965992843948175
+      Platform_IronGrate_192: -575894705834970436
+      Platform_IronGrate_193: -3832095611700043672
+      Platform_IronGrate_194: 3051125293567354918
+      Platform_IronGrate_195: 4370917958837785414
+      Platform_IronGrate_196: 1750486653652159427
+      Platform_IronGrate_197: -6474482680323501291
+      Platform_IronGrate_198: -3768025820766291000
+      Platform_IronGrate_199: -9061007140003041537
+      Platform_IronGrate_2: 8461092162391813884
+      Platform_IronGrate_20: -7382499552469282259
+      Platform_IronGrate_200: -1096600396761091961
+      Platform_IronGrate_201: 2249178313955309182
+      Platform_IronGrate_202: -7619723671820007289
+      Platform_IronGrate_203: -2100692562653414280
+      Platform_IronGrate_204: 3977175233317630607
+      Platform_IronGrate_205: 4779768377425331975
+      Platform_IronGrate_206: -7372619888822890827
+      Platform_IronGrate_207: 964482049684916412
+      Platform_IronGrate_208: -6362704874693519864
+      Platform_IronGrate_209: 4786291511043182118
+      Platform_IronGrate_21: -2976709869065897023
+      Platform_IronGrate_210: -2746453971676680994
+      Platform_IronGrate_211: 4475436505747457089
+      Platform_IronGrate_212: 4376460022168405544
+      Platform_IronGrate_213: -1892866164012196086
+      Platform_IronGrate_214: -8254164434371425828
+      Platform_IronGrate_215: 664347569309182199
+      Platform_IronGrate_216: -8888987693491111456
+      Platform_IronGrate_217: -8390366642472784578
+      Platform_IronGrate_218: -7083816635477199800
+      Platform_IronGrate_219: -1915091922413189590
+      Platform_IronGrate_22: -4881651314125004149
+      Platform_IronGrate_220: 8465960131330903599
+      Platform_IronGrate_221: -7866100962376239488
+      Platform_IronGrate_222: -4964106553442053880
+      Platform_IronGrate_223: -7890185937337844137
+      Platform_IronGrate_224: -2318852519642954950
+      Platform_IronGrate_225: 7880200008866258741
+      Platform_IronGrate_226: 599717510772019435
+      Platform_IronGrate_227: 3269370165962854143
+      Platform_IronGrate_228: 7377047943565331695
+      Platform_IronGrate_229: -3985376070704306701
+      Platform_IronGrate_23: 7821225274153006246
+      Platform_IronGrate_230: 3898652111332478550
+      Platform_IronGrate_231: 3888721829711317490
+      Platform_IronGrate_232: 3018738752871536635
+      Platform_IronGrate_233: -2752915055869240789
+      Platform_IronGrate_234: 6886637478870450462
+      Platform_IronGrate_235: 5943606612402629957
+      Platform_IronGrate_236: 3730308986643744825
+      Platform_IronGrate_237: -2107780308274645457
+      Platform_IronGrate_24: -341987609303133621
+      Platform_IronGrate_25: 1191296172764342009
+      Platform_IronGrate_26: 2635290843515960123
+      Platform_IronGrate_27: -5345401514320233771
+      Platform_IronGrate_28: 5358395957622925310
+      Platform_IronGrate_29: -1726331913811717975
+      Platform_IronGrate_3: -1967940445249479116
+      Platform_IronGrate_30: -6290392453566271949
+      Platform_IronGrate_31: -6591132657216064921
+      Platform_IronGrate_32: 5353353819102240337
+      Platform_IronGrate_33: 2266599671532175016
+      Platform_IronGrate_34: -1618832241541101695
+      Platform_IronGrate_35: 200940255568811339
+      Platform_IronGrate_36: -4004261068392810753
+      Platform_IronGrate_37: -3381578796226163467
+      Platform_IronGrate_38: 6679876290031416542
+      Platform_IronGrate_39: 991842803630683021
+      Platform_IronGrate_4: -5784610196145658617
+      Platform_IronGrate_40: 4153815696280513950
+      Platform_IronGrate_41: -7724650070981258561
+      Platform_IronGrate_42: 6793413811874304188
+      Platform_IronGrate_43: -9143178043280874409
+      Platform_IronGrate_44: -8420472574020746647
+      Platform_IronGrate_45: 2746518350272083047
+      Platform_IronGrate_46: 2948686334745565080
+      Platform_IronGrate_47: -3725909528343869127
+      Platform_IronGrate_48: 2888724575958386083
+      Platform_IronGrate_49: -4229673386473604588
+      Platform_IronGrate_5: -7845333657937656497
+      Platform_IronGrate_50: -353007479801713128
+      Platform_IronGrate_51: 1919378693781238004
+      Platform_IronGrate_52: -1762781723843671505
+      Platform_IronGrate_53: -8794003445555323387
+      Platform_IronGrate_54: 7158875356192525208
+      Platform_IronGrate_55: 7713682893171037977
+      Platform_IronGrate_56: 8756207184315468904
+      Platform_IronGrate_57: 9221110756149623670
+      Platform_IronGrate_58: -5336058238492652653
+      Platform_IronGrate_59: 455940243778003489
+      Platform_IronGrate_6: 1860627967630855985
+      Platform_IronGrate_60: -3925141377313742394
+      Platform_IronGrate_61: 4688531658626153425
+      Platform_IronGrate_62: -3385832659065167394
+      Platform_IronGrate_63: -5870272832552431716
+      Platform_IronGrate_64: 7160675359591564949
+      Platform_IronGrate_65: -7382509011120743924
+      Platform_IronGrate_66: -5977826210721877004
+      Platform_IronGrate_67: -1688533419903518533
+      Platform_IronGrate_68: -1804588080841372349
+      Platform_IronGrate_69: -4225439535607794401
+      Platform_IronGrate_7: -8108316627637897528
+      Platform_IronGrate_70: -5405385689892909118
+      Platform_IronGrate_71: 1748865852209890664
+      Platform_IronGrate_72: 3344444747957474092
+      Platform_IronGrate_73: 1203593214531214753
+      Platform_IronGrate_74: 5198423962586155874
+      Platform_IronGrate_75: 6009207740266660823
+      Platform_IronGrate_76: 3630397524818609718
+      Platform_IronGrate_77: -774139804956277734
+      Platform_IronGrate_78: -4402635636579970061
+      Platform_IronGrate_79: 346217372603882421
+      Platform_IronGrate_8: 1162262787658023346
+      Platform_IronGrate_80: 3336944150361186421
+      Platform_IronGrate_81: 7422111434916499261
+      Platform_IronGrate_82: -8390182308505589576
+      Platform_IronGrate_83: 4965607864701126409
+      Platform_IronGrate_84: -122984368307727222
+      Platform_IronGrate_85: -3897397426812838939
+      Platform_IronGrate_86: 49258799346037103
+      Platform_IronGrate_87: -121978205222400164
+      Platform_IronGrate_88: -1962746936259269394
+      Platform_IronGrate_89: 1554758329896027547
+      Platform_IronGrate_9: 21703501108878401
+      Platform_IronGrate_90: -4326911171265396073
+      Platform_IronGrate_91: 7416583494732268092
+      Platform_IronGrate_92: -6122081593898193868
+      Platform_IronGrate_93: 3597700235598578781
+      Platform_IronGrate_94: -1341312468176395510
+      Platform_IronGrate_95: -8017643760799641435
+      Platform_IronGrate_96: 6868733861457503960
+      Platform_IronGrate_97: -101774039431391171
+      Platform_IronGrate_98: -8241812490516586618
+      Platform_IronGrate_99: -1759460741456408118
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

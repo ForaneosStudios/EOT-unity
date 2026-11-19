@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 7870d99265a1b84449663b819c1be77c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5580517822074087802
+    second: Llorona_Death_06_0
+  - first:
+      213: 9169259928758088821
+    second: Llorona_Death_06_1
+  - first:
+      213: 5178658497047740165
+    second: Llorona_Death_06_2
+  - first:
+      213: -6871086829580720247
+    second: Llorona_Death_06_3
+  - first:
+      213: 3793851954005043451
+    second: Llorona_Death_06_4
+  - first:
+      213: -1434252399246057735
+    second: Llorona_Death_06_5
+  - first:
+      213: 3259202789619092761
+    second: Llorona_Death_06_6
+  - first:
+      213: -855431086794291531
+    second: Llorona_Death_06_7
+  - first:
+      213: -1507231250238613593
+    second: Llorona_Death_06_8
+  - first:
+      213: -7977691194495272441
+    second: Llorona_Death_06_9
+  - first:
+      213: 2437003425651238922
+    second: Llorona_Death_06_10
+  - first:
+      213: 2145053984636467989
+    second: Llorona_Death_06_11
+  - first:
+      213: 7104993267916265831
+    second: Llorona_Death_06_12
+  - first:
+      213: 7691073653792254926
+    second: Llorona_Death_06_13
+  - first:
+      213: -1813105155753322168
+    second: Llorona_Death_06_14
+  - first:
+      213: -1792525831313718493
+    second: Llorona_Death_06_15
+  - first:
+      213: 2697053897335818651
+    second: Llorona_Death_06_16
+  - first:
+      213: 6042572246306591741
+    second: Llorona_Death_06_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Llorona_Death_06_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 316
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79667f646bf17d40800000000000000
+      internalID: 5580517822074087802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 23
+        width: 301
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57479da0351cf3f70800000000000000
+      internalID: 9169259928758088821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_2
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 292
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fb691277a4ed740800000000000000
+      internalID: 5178658497047740165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_3
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 318
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987e9fddeeef4a0a0800000000000000
+      internalID: -6871086829580720247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_4
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 282
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf864e0604876a430800000000000000
+      internalID: 3793851954005043451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_5
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 296
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fedfa8ba03881ce0800000000000000
+      internalID: -1434252399246057735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_6
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 280
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d453e4ba30b3d20800000000000000
+      internalID: 3259202789619092761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_7
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 287
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6ccc575f5e024f0800000000000000
+      internalID: -855431086794291531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_8
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 262
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7d82fd92d351be0800000000000000
+      internalID: -1507231250238613593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_9
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 182
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70af850502c894190800000000000000
+      internalID: -7977691194495272441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 125
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a082a5e24b9f1d120800000000000000
+      internalID: 2437003425651238922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_11
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 139
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bfa4aeb33c4cd10800000000000000
+      internalID: 2145053984636467989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_12
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 85
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769d0b9bbb10a9260800000000000000
+      internalID: 7104993267916265831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_13
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 115
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb27a33dbe2cba60800000000000000
+      internalID: 7691073653792254926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_14
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 41
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849d4e2977e86d6e0800000000000000
+      internalID: -1813105155753322168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_15
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 31
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32385dde04baf17e0800000000000000
+      internalID: -1792525831313718493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_16
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 23
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99c8c2ea3cdd6520800000000000000
+      internalID: 2697053897335818651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Llorona_Death_06_17
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df31dbe61778bd350800000000000000
+      internalID: 6042572246306591741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Llorona_Death_06_0: 5580517822074087802
+      Llorona_Death_06_1: 9169259928758088821
+      Llorona_Death_06_10: 2437003425651238922
+      Llorona_Death_06_11: 2145053984636467989
+      Llorona_Death_06_12: 7104993267916265831
+      Llorona_Death_06_13: 7691073653792254926
+      Llorona_Death_06_14: -1813105155753322168
+      Llorona_Death_06_15: -1792525831313718493
+      Llorona_Death_06_16: 2697053897335818651
+      Llorona_Death_06_17: 6042572246306591741
+      Llorona_Death_06_2: 5178658497047740165
+      Llorona_Death_06_3: -6871086829580720247
+      Llorona_Death_06_4: 3793851954005043451
+      Llorona_Death_06_5: -1434252399246057735
+      Llorona_Death_06_6: 3259202789619092761
+      Llorona_Death_06_7: -855431086794291531
+      Llorona_Death_06_8: -1507231250238613593
+      Llorona_Death_06_9: -7977691194495272441
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

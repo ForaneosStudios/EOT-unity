@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -10,8 +11,14 @@ public class PauseMenuController : MonoBehaviour
     [SerializeField] private GameObject pausePanel;
     [SerializeField] private string menuSceneName = "Menu";
     [SerializeField] private GameObject player;
+    [SerializeField] private PlayerSoulAbsorption soulAbsorption;
+
     [Tooltip("Optional: drag Player Movement and Player Attack components here.")]
     [SerializeField] private Behaviour[] gameplayScripts = new Behaviour[0];
+
+    [Header("Pause Sound")]
+    [SerializeField] private AudioSource pauseAudio;
+    [SerializeField] private AudioClip pauseOpenSound;
 
     public bool IsPaused { get; private set; }
 
@@ -38,6 +45,11 @@ public class PauseMenuController : MonoBehaviour
             return;
         }
 
+        if (soulAbsorption == null && player != null)
+        {
+            soulAbsorption = player.GetComponentInChildren<PlayerSoulAbsorption>(true);
+        }
+
         if (gameplayScripts.Length == 0 && player != null)
         {
             var controls = new System.Collections.Generic.List<Behaviour>();
@@ -47,20 +59,28 @@ public class PauseMenuController : MonoBehaviour
                 if (typeName == "PlayerMovement" || typeName == "PlayerAttack")
                     controls.Add(script);
             }
+
             gameplayScripts = controls.ToArray();
         }
+
+        if (pauseAudio != null)
+            pauseAudio.ignoreListenerPause = true;
+
         pausePanel.SetActive(false);
     }
 
     private void Update()
     {
         if (loading) return;
+
         bool escapePressed = false;
+
 #if ENABLE_INPUT_SYSTEM
         escapePressed = Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame;
 #elif ENABLE_LEGACY_INPUT_MANAGER
         escapePressed = Input.GetKeyDown(KeyCode.Escape);
 #endif
+
         if (escapePressed)
         {
             if (IsPaused) ResumeGame();
@@ -72,6 +92,10 @@ public class PauseMenuController : MonoBehaviour
     {
         if (IsPaused || loading || pausePanel == null) return;
 
+        // The soul interaction manages the player controls until it ends.
+        if (soulAbsorption != null && soulAbsorption.IsInteractionActive)
+            return;
+
         previousTimeScale = Time.timeScale;
         previousAudioPause = AudioListener.pause;
         previousCursorVisible = Cursor.visible;
@@ -82,6 +106,7 @@ public class PauseMenuController : MonoBehaviour
         {
             Behaviour script = gameplayScripts[i];
             if (script == null || script == this) continue;
+
             previouslyEnabled[i] = script.enabled;
             script.enabled = false;
         }
@@ -92,18 +117,25 @@ public class PauseMenuController : MonoBehaviour
         AudioListener.pause = true;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
+
+        if (pauseAudio != null && pauseOpenSound != null)
+            pauseAudio.PlayOneShot(pauseOpenSound);
     }
 
     public void ResumeGame()
     {
         if (!IsPaused || loading) return;
+
         RestoreGameplay();
-        if (pausePanel != null) pausePanel.SetActive(false);
+
+        if (pausePanel != null)
+            pausePanel.SetActive(false);
     }
 
     public void ReturnToMenu()
     {
         if (loading) return;
+
         if (!Application.CanStreamedLevelBeLoaded(menuSceneName))
         {
             Debug.LogError("Enable scene " + menuSceneName + " in Build Profiles > Scene List.", this);
@@ -143,6 +175,7 @@ public class PauseMenuController : MonoBehaviour
                     gameplayScripts[i].enabled = previouslyEnabled[i];
             }
         }
+
         IsPaused = false;
     }
 
@@ -151,9 +184,9 @@ public class PauseMenuController : MonoBehaviour
         if (IsPaused)
         {
             RestoreGameplay();
-            if (pausePanel != null) pausePanel.SetActive(false);
+
+            if (pausePanel != null)
+                pausePanel.SetActive(false);
         }
     }
 }
-
-

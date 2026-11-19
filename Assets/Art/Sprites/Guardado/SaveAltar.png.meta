@@ -1,0 +1,1055 @@
+fileFormatVersion: 2
+guid: c06e30a8c9bc799438c54eaf73a541b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3479544533844533959
+    second: SaveAltar_0
+  - first:
+      213: 3822620433869415864
+    second: SaveAltar_1
+  - first:
+      213: -326201627414085494
+    second: SaveAltar_2
+  - first:
+      213: 4383493663834092662
+    second: SaveAltar_3
+  - first:
+      213: 7823934232568291066
+    second: SaveAltar_4
+  - first:
+      213: 186220041555929026
+    second: SaveAltar_5
+  - first:
+      213: 7141846799689067917
+    second: SaveAltar_6
+  - first:
+      213: -3569401866001828741
+    second: SaveAltar_7
+  - first:
+      213: 5702395334595683846
+    second: SaveAltar_8
+  - first:
+      213: 71905647549084812
+    second: SaveAltar_9
+  - first:
+      213: 1263242771551855350
+    second: SaveAltar_10
+  - first:
+      213: 7275777219227584661
+    second: SaveAltar_11
+  - first:
+      213: -1416510375675821526
+    second: SaveAltar_12
+  - first:
+      213: 7542523522792526453
+    second: SaveAltar_13
+  - first:
+      213: -2811157526338030272
+    second: SaveAltar_14
+  - first:
+      213: 3857868231844679374
+    second: SaveAltar_15
+  - first:
+      213: 2876979471786268261
+    second: SaveAltar_16
+  - first:
+      213: -2374790244196723531
+    second: SaveAltar_17
+  - first:
+      213: 8078721149919743282
+    second: SaveAltar_18
+  - first:
+      213: -8902505306894258352
+    second: SaveAltar_19
+  - first:
+      213: 2524401444846314270
+    second: SaveAltar_20
+  - first:
+      213: 1061788076615172163
+    second: SaveAltar_21
+  - first:
+      213: 5411755627442569661
+    second: SaveAltar_22
+  - first:
+      213: -2495432103709491997
+    second: SaveAltar_23
+  - first:
+      213: 7409304666741158572
+    second: SaveAltar_24
+  - first:
+      213: -9053793429083431294
+    second: SaveAltar_25
+  - first:
+      213: -2460286040089766093
+    second: SaveAltar_26
+  - first:
+      213: -4652458565830384415
+    second: SaveAltar_27
+  - first:
+      213: 5171885017923809595
+    second: SaveAltar_28
+  - first:
+      213: -6952035145898523920
+    second: SaveAltar_29
+  - first:
+      213: 3097986814462050458
+    second: SaveAltar_30
+  - first:
+      213: -977105140777485413
+    second: SaveAltar_31
+  - first:
+      213: 8776792663491847846
+    second: SaveAltar_32
+  - first:
+      213: 8849807691952315828
+    second: SaveAltar_33
+  - first:
+      213: -8591738349641833978
+    second: SaveAltar_34
+  - first:
+      213: -5527398347747895403
+    second: SaveAltar_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SaveAltar_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2a4ff6153d94030800000000000000
+      internalID: 3479544533844533959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_1
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1142
+        width: 143
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5afef080dac0530800000000000000
+      internalID: 3822620433869415864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_2
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1237
+        width: 50
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8044d02959197bf0800000000000000
+      internalID: -326201627414085494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_3
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 1221
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674b104334c45dc30800000000000000
+      internalID: 4383493663834092662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_4
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 1207
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe50464bb2349c60800000000000000
+      internalID: 7823934232568291066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1134
+        width: 76
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7eff22426959200800000000000000
+      internalID: 186220041555929026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_6
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1205
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d2abf33dfec1360800000000000000
+      internalID: 7141846799689067917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_7
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1227
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7438541aefe67ec0800000000000000
+      internalID: -3569401866001828741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_8
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1221
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606ab6f185af22f40800000000000000
+      internalID: 5702395334595683846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_9
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1213
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84f1833ec57ff000800000000000000
+      internalID: 71905647549084812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_10
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1213
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2ad679b90f78110800000000000000
+      internalID: 1263242771551855350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 987
+        width: 51
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59880f805d0c8f460800000000000000
+      internalID: 7275777219227584661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_12
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1084
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22003d715b875ce0800000000000000
+      internalID: -1416510375675821526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 889
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57293169e2d6ca860800000000000000
+      internalID: 7542523522792526453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_14
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 909
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045b4fabf13ccf8d0800000000000000
+      internalID: -2811157526338030272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_15
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 843
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ececd5d87b6e98530800000000000000
+      internalID: 3857868231844679374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_16
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 731
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56659e136951de720800000000000000
+      internalID: 2876979471786268261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 584
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b45796eadc0b0fd0800000000000000
+      internalID: -2374790244196723531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_18
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 486
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dc66c35126d1070800000000000000
+      internalID: 8078721149919743282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_19
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 395
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fa9834792f37480800000000000000
+      internalID: -8902505306894258352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_20
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 387
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e132c8e3db9780320800000000000000
+      internalID: 2524401444846314270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 359
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340846d41aa3cbe00800000000000000
+      internalID: 1061788076615172163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_22
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 337
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db18fe8021b6a1b40800000000000000
+      internalID: 5411755627442569661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_23
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 281
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec3a4919b17e5dd0800000000000000
+      internalID: -2495432103709491997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_24
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 278
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca230c5965323d660800000000000000
+      internalID: 7409304666741158572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_25
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 249
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e57b568d67a5280800000000000000
+      internalID: -9053793429083431294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_26
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 228
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337d896b1ee4bddd0800000000000000
+      internalID: -2460286040089766093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_27
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 211
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4e47b85952f6fb0800000000000000
+      internalID: -4652458565830384415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_28
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 194
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b317380a50a36c740800000000000000
+      internalID: 5171885017923809595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_29
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 117
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f200b64ed8658f90800000000000000
+      internalID: -6952035145898523920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_30
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 108
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90cada08924efa20800000000000000
+      internalID: 3097986814462050458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_31
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 102
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bffb72d00a072f0800000000000000
+      internalID: -977105140777485413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_32
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 54
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6afae0d6e6dc970800000000000000
+      internalID: 8776792663491847846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_33
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 67
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd56512535d0da70800000000000000
+      internalID: 8849807691952315828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_34
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6026f72fd7304c880800000000000000
+      internalID: -8591738349641833978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SaveAltar_35
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597d766fc7cba43b0800000000000000
+      internalID: -5527398347747895403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SaveAltar_0: 3479544533844533959
+      SaveAltar_1: 3822620433869415864
+      SaveAltar_10: 1263242771551855350
+      SaveAltar_11: 7275777219227584661
+      SaveAltar_12: -1416510375675821526
+      SaveAltar_13: 7542523522792526453
+      SaveAltar_14: -2811157526338030272
+      SaveAltar_15: 3857868231844679374
+      SaveAltar_16: 2876979471786268261
+      SaveAltar_17: -2374790244196723531
+      SaveAltar_18: 8078721149919743282
+      SaveAltar_19: -8902505306894258352
+      SaveAltar_2: -326201627414085494
+      SaveAltar_20: 2524401444846314270
+      SaveAltar_21: 1061788076615172163
+      SaveAltar_22: 5411755627442569661
+      SaveAltar_23: -2495432103709491997
+      SaveAltar_24: 7409304666741158572
+      SaveAltar_25: -9053793429083431294
+      SaveAltar_26: -2460286040089766093
+      SaveAltar_27: -4652458565830384415
+      SaveAltar_28: 5171885017923809595
+      SaveAltar_29: -6952035145898523920
+      SaveAltar_3: 4383493663834092662
+      SaveAltar_30: 3097986814462050458
+      SaveAltar_31: -977105140777485413
+      SaveAltar_32: 8776792663491847846
+      SaveAltar_33: 8849807691952315828
+      SaveAltar_34: -8591738349641833978
+      SaveAltar_35: -5527398347747895403
+      SaveAltar_4: 7823934232568291066
+      SaveAltar_5: 186220041555929026
+      SaveAltar_6: 7141846799689067917
+      SaveAltar_7: -3569401866001828741
+      SaveAltar_8: 5702395334595683846
+      SaveAltar_9: 71905647549084812
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

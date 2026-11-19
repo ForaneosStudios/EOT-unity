@@ -1,0 +1,462 @@
+[
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_01.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_01.png",
+    "sha256": "bfddc5ef7b8952664f86254f1fafc8af9c30581af1fa25423662563209b301fe"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_02.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_02.png",
+    "sha256": "25df584ee4a7ef609540ce3888149048cfe2acda1209219d49f4889b98a0be9f"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_03.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_03.png",
+    "sha256": "6f706ea1bd45996bb48fbddce1c2f576a846deeca46e52009b9764127bc348c7"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_04.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_04.png",
+    "sha256": "6b855fe26ff0317e48431c3e7c794aac197f265fc7d43ce1c49ded57b0cdb6fe"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_05.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_05.png",
+    "sha256": "36eb0edb63a933397e29559a96edc9d5d0ba4e2299f080a18a0dce0f960ac8b1"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_06.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_06.png",
+    "sha256": "67e188ddc5bd65f32089884173364be62408cb28ca85c4c2bdd3306912ed8f7a"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_07.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_07.png",
+    "sha256": "42741c0de2afeef4d971c022dbe7926e5f16364586f5432746665f7403a6868a"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_08.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_08.png",
+    "sha256": "54b3511b145605f055beab9e74a24d1ba02010b18da09aa9f69d97340eed917f"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_09.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_09.png",
+    "sha256": "9e1af214a7d0a0ca17482a0b72bbc880175db6665b74bddb25be360af6ae940f"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_10.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_10.png",
+    "sha256": "872db6f0bd8f9bab7cc6c281b15bcabe66389e83dc34ea99b8a6ed6dc87c09fe"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_11.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_11.png",
+    "sha256": "d66ddb1fc72d78d190104d5dc9e7b35ac7c1457e062f5d8759463e1dbe3bd1ad"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_12.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_12.png",
+    "sha256": "420332aac3a90f125cbef285a40dfa43202b5b89bb6c6838cd876e6339d63437"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_13.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_13.png",
+    "sha256": "1bb0a21645f8822a2901fe7069a10b80bf1ee8f9aec303988de0947945e9cc0c"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_14.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_14.png",
+    "sha256": "c04b539d0437e5bde14a7e3d674a4ede8624af3a2934b01bb01caa4f2ea1b3bf"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_15.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_15.png",
+    "sha256": "a69d0609d07be47528125f9aa3904960756a3e574f6743f2205922339815f002"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_16.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_16.png",
+    "sha256": "c19870c3aab2fdcee342224e5925dacbcfa5d665fa26ed8c6ed97bedcb6d8070"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_17.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_17.png",
+    "sha256": "558324faf62c90e1c9fb6c50a16e5462736f23a1af0154ca315a3caf0d059a69"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_18.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_18.png",
+    "sha256": "c4fd7881c77fe1cd00deb21fd99386350429be147c3383bb1361703b774735b8"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_19.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_19.png",
+    "sha256": "e7a14ff8c7bf64a61ce70e8b57dbe08a384ea77f1c0cd341b09bcbe859eb9de0"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_20.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_20.png",
+    "sha256": "b9f9c2945b3d21cae69f9dab50906d133d25839bc462b8099bde3aa6f4c9434c"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_21.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_21.png",
+    "sha256": "a0992df91fc1b928e229a082421029d2dcb92f48dfcd6b8118b3e00ffe322fa8"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_22.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_22.png",
+    "sha256": "26805ede298a1fb0236eb6a7b84d1aca0f0c1b330b079485c2a7e4553b8f3e12"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_23.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_23.png",
+    "sha256": "aca02e03734c30850d7aeedde571f960d0cd72cdf67a0c3ecba7b95da9faa7f7"
+  },
+  {
+    "file": "Sprites/Walk/FinalBoss_Walk_24.png",
+    "source": "FinalBossKit/Sequences/01_HeavyWalk24/Walk/FinalBoss_Walk_24.png",
+    "sha256": "01937c226ab5b60575212e27b47ec115628e35ad631c0af7d3cc3f474bd1204d"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_01.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_01.png",
+    "sha256": "25953405ba6d84918dcd44cdb80d12bcedc3f35b6a2836aa4683bbbe09b41064"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_02.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_02.png",
+    "sha256": "6d52d60b34601d6b3d5fca2137346d9e01f0a5da8f2ab883963590ced112df3b"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_03.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_03.png",
+    "sha256": "5cb0750c9e5a99492cc0ce0390d6a86a3765ed05b0cff3d2d8ba512ec0ce9449"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_04.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_04.png",
+    "sha256": "9ad742678f5dd0bebd23be667ad083de0cef132dc181ab720985552e2fb08fa5"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_05.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_05.png",
+    "sha256": "4c0f9ce9ca241bacb2f75ebb99245f68f05c01de6b3d160290c65284dd330ebd"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_06.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_06.png",
+    "sha256": "8d8bb4ebb864154fca4edd58ac41009e882081c45370ff50a7d51fb1ddad16e4"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_07.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_07.png",
+    "sha256": "0de9cbd41a9953f23bff13bd6169f7b3fa2548e35c3513c313ba3cda6765573b"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_08.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_08.png",
+    "sha256": "310c9ef03db65be4036d69bd63e393065a175bc34723afb1e1b1cb9f2c489b88"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_09.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_09.png",
+    "sha256": "e4028ae1c802182f33c7b27dda5784bc20b30e2c562b87f12f1b1b5391f4323b"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_10.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_10.png",
+    "sha256": "884891da0a32ae0122183db8b3384f05fb0418838fdd43917779ba4bc6795b54"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_11.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_11.png",
+    "sha256": "99af98e50185347bc04f489be464e7cba1a16728b08cd7e8f48128993fab3e4e"
+  },
+  {
+    "file": "Sprites/Claw/FinalBoss_GiantClaw_12.png",
+    "source": "FinalBossKit/Sequences/05_GiantClaw/Combined/FinalBoss_GiantClaw_12.png",
+    "sha256": "77641fe8baf3529b54f739aea2bfdddefdc862a293db133411d4b56960b564ee"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_01.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_01.png",
+    "sha256": "10860b0a8cdadedf49349988841c2c88f3490f49a2d46896ddf1be97caf26c1e"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_02.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_02.png",
+    "sha256": "94aa2b69c38383066b55f189399c60fe5d6e0f78c43d9736ff2f52af77ecd643"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_03.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_03.png",
+    "sha256": "c50c7a1b2626c67faa91b204daf44d8aa10431b1c10c0a6d989a5bd7ca678196"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_04.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_04.png",
+    "sha256": "262596ad77cdc8e6e1dbd14fd7a67550b8be6db267cf3f21682bc4ec8c0ac4e7"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_05.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_05.png",
+    "sha256": "e5183e04ad09e5016bb7efbaffbbb392aedf69ed089ef5adc7d5ef6a3c56d66a"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_06.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_06.png",
+    "sha256": "1a6d89f20131a79453080e619814fb8fb33ae22c79787f5fd8c4d49c5ca65d83"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_07.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_07.png",
+    "sha256": "6cd929d4400d36713910dce08fa1a1375acb02e82f606b3784de426a8f787283"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_08.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_08.png",
+    "sha256": "de10e8ca9060c86ef908a8e15a494b92e019d7d5844678b863a0f31e4ff78321"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_09.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_09.png",
+    "sha256": "7b51d9a36289bacfdf0980ae4c8595d868b6efd3cba961f7c944ec478e2132cc"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_10.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_10.png",
+    "sha256": "15462f8043a7e890f67e7156a768ca8350a1c9b184b81856e021c9659c3849b2"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_11.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_11.png",
+    "sha256": "30e847c24a3c700ff9607eb3b783fd4c5debbe959615e35dafc705edfd1e5f82"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_12.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_12.png",
+    "sha256": "2107c61c3f767e02e51f4cfecad790e59554069c4763ec7c304623cc7b40147e"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_13.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_13.png",
+    "sha256": "cad426cbb312b711bf971dba4a8a0dcbc2f74e0d1b3d8151700fa1f4eae66339"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_14.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_14.png",
+    "sha256": "9cab2c6073feb37791410dacbee62e6fb27d666ce350864227787e79c5d2216f"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_15.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_15.png",
+    "sha256": "fb7d9d7b5c8ae34af51f4a18abf54e744318323be45fa78de8a9f7722badaec7"
+  },
+  {
+    "file": "Sprites/Jump/FinalBoss_HighBellySlam_16.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/Attack/FinalBoss_HighBellySlam_16.png",
+    "sha256": "7661479f658067112b787f13ee9578913bfabe64b0ece2c259862f01fb196145"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_01.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_01.png",
+    "sha256": "f135ee506bc53c43b8b30534591f382300c85515ab06bed0f07cadda7082d83b"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_02.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_02.png",
+    "sha256": "c611c7295c09ac42890052134aa614f083b99d39d0d29203adf39f1646bbd02f"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_03.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_03.png",
+    "sha256": "9b48470032ce70d0af96b84fb00ad561a0ec7bd881220d7a346f2c9481ad313e"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_04.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_04.png",
+    "sha256": "1d2feb6d9da30f81925ebac8b813930326ed9f41fd8c929ceb10bede6f32b186"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_05.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_05.png",
+    "sha256": "291499fc54c568a114f41510753f2696a72986b94999c24dfa5e26ed5284c650"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_06.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_06.png",
+    "sha256": "c0dfb967cef1cc001420437fb0530110b714488eda1dd6b6de2ee5ab778e1ef6"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_07.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_07.png",
+    "sha256": "617b2072d78bd265609b47f8a5da024e3b3f2c19d5fafda3bed87c9d9babcf32"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_08.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_08.png",
+    "sha256": "0167d961ca31291c8dd5cf62d3e2d5adb90fe6cb5c3ce7c0333a59515b86d5f7"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_09.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_09.png",
+    "sha256": "8a37889ee45f1d517bf7b139c1312ef8296144051719493a8b504db195dc84ff"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_10.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_10.png",
+    "sha256": "53574f3a6b40acbda27035a8032203b32f5796419f61461181ace34d2d16c3db"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_11.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_11.png",
+    "sha256": "4908eb9e31691486816cdf18ce7cefebe435ea97dbdd40fda8dcbc83a413be8a"
+  },
+  {
+    "file": "Sprites/Acid/FinalBoss_AcidVolley_12.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Attack/FinalBoss_AcidVolley_12.png",
+    "sha256": "b42503db82e14aa609f35430c4123e9a0617a081120ed084816a61ca9a83beae"
+  },
+  {
+    "file": "Sprites/Projectile/AcidBall_01.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Projectile/AcidBall_01.png",
+    "sha256": "71d936afaff2ccdea60b6da4436d2be837ba5de1a5e4961a3acef97da06275cf"
+  },
+  {
+    "file": "Sprites/Projectile/AcidBall_02.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Projectile/AcidBall_02.png",
+    "sha256": "c0efce40d9cab7d36c33afd59a02f9d079447553546f3237e3031b13a062ff6e"
+  },
+  {
+    "file": "Sprites/Projectile/AcidBall_03.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Projectile/AcidBall_03.png",
+    "sha256": "e208279e5811812c5433e50fe88201b4979b6e5ab73f933d8810210ab0d81e7e"
+  },
+  {
+    "file": "Sprites/Projectile/AcidBall_04.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Projectile/AcidBall_04.png",
+    "sha256": "bf4460772adef2acd2fc8041d2af3b57a0503f8c79389493ec89529451f91b67"
+  },
+  {
+    "file": "Sprites/Projectile/AcidBall_05.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Projectile/AcidBall_05.png",
+    "sha256": "c3f70afcd27fd33ae26be80ced292dd2aa283ee6e2f0bae2e2537b6882cd9f22"
+  },
+  {
+    "file": "Sprites/Projectile/AcidBall_06.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Projectile/AcidBall_06.png",
+    "sha256": "a3f90d0767be87681dd1f26260f6b868117ffdb7126d892af3b5a96648d821ee"
+  },
+  {
+    "file": "Sprites/Projectile/AcidBall_07.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Projectile/AcidBall_07.png",
+    "sha256": "0198f29b8ec1e36615553f72cced4b32e488989a54a52504768eceda49723c49"
+  },
+  {
+    "file": "Sprites/Projectile/AcidBall_08.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Projectile/AcidBall_08.png",
+    "sha256": "8ee1ae45506869ad88b09dd8a749fb0cdcfa78c0835cb83ebd0b95a6346c262a"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_01.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_01.png",
+    "sha256": "b311220c52ad27ac517a4fbcead0b1db04bc72843ceb3a1ab875bb65c1a178b3"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_02.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_02.png",
+    "sha256": "82f32fd39c9a195a992ba9cad21851519b002df31ce8f8ec324008e1773bdea1"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_03.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_03.png",
+    "sha256": "27543a7cda6a5aca67cb81baff2b16571413f4a45b41bd32a72951b9deac267c"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_04.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_04.png",
+    "sha256": "5fbca825318f28d9b4ca96076e2bb724cdcbe2984a0c20cdea2873bb119b49c8"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_05.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_05.png",
+    "sha256": "b15c025bd469d0e4f194627ce8ce53829f752d49d7527e6d87606f884ea49c26"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_06.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_06.png",
+    "sha256": "f44ba90c28720112dfd21ea2b171b1fd3fffbf721a9fe0a0dad5c82a3fddd8e0"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_07.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_07.png",
+    "sha256": "280c53367c2dcfa1c65fb3d6300f226c6a49b32ae045eaa3abad0ad8761b0970"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_08.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_08.png",
+    "sha256": "3545d780deeab0319a99147b6e63ee8f873a26bb5fddddddc8f1f424a668e415"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_09.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_09.png",
+    "sha256": "a8303360da8e2034ab551ef22a754b8388508584c7991afebd5021befbce72e1"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_10.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_10.png",
+    "sha256": "aacfd6b60109e73ae54057c15a429c8f6ce1d0fe73f36277f59c3e8fb0951097"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_11.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_11.png",
+    "sha256": "530752b2f94ee3ced6b53e8a5e952681327ba25abb491184b8300c6464136bae"
+  },
+  {
+    "file": "Sprites/AcidImpact/AcidImpact_12.png",
+    "source": "FinalBossKit/Sequences/06_AcidVolleyV2/Impact/AcidImpact_12.png",
+    "sha256": "85ae1795f7e9687e9cf96dc3691bc665e04a630c2ab5f8bbea8f942cc0135c00"
+  },
+  {
+    "file": "Sprites/SlamImpact/FinalBoss_Impact_01.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/ImpactFX/FinalBoss_Impact_01.png",
+    "sha256": "7e6b554ecac9c9ad1d90495cd4e195ef93380963d1a3cb17ca4ca8c9952d9ea1"
+  },
+  {
+    "file": "Sprites/SlamImpact/FinalBoss_Impact_02.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/ImpactFX/FinalBoss_Impact_02.png",
+    "sha256": "57f28ad2fb36839d4913ba645b060421c7c66fc1cf4541b7ba7074896dfebcd4"
+  },
+  {
+    "file": "Sprites/SlamImpact/FinalBoss_Impact_03.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/ImpactFX/FinalBoss_Impact_03.png",
+    "sha256": "d222026f8ec726b1a2d8b28c06fb8907c9e600f3346d4d4d536fe520de2767f2"
+  },
+  {
+    "file": "Sprites/SlamImpact/FinalBoss_Impact_04.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/ImpactFX/FinalBoss_Impact_04.png",
+    "sha256": "2bca45c48bcd7418b60725e04b0bb387a03c8eeca6e796a03b33c0ebc99ba596"
+  },
+  {
+    "file": "Sprites/SlamImpact/FinalBoss_Impact_05.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/ImpactFX/FinalBoss_Impact_05.png",
+    "sha256": "b4386b8febd9bb9da2d20d23b1b032f8c89da0d8efb73313220177a7679d270d"
+  },
+  {
+    "file": "Sprites/SlamImpact/FinalBoss_Impact_06.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/ImpactFX/FinalBoss_Impact_06.png",
+    "sha256": "1d71f17bee949137c1e9b5d4a597c682571f9e87cfe1c6bab5593921f0fa95c0"
+  },
+  {
+    "file": "Sprites/SlamImpact/FinalBoss_Impact_07.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/ImpactFX/FinalBoss_Impact_07.png",
+    "sha256": "9b823c9f975a2fbaa8e539dd52e26d9dbacbb2f25c2075e8c642968fedc63c0d"
+  },
+  {
+    "file": "Sprites/SlamImpact/FinalBoss_Impact_08.png",
+    "source": "FinalBossKit/Sequences/03_HighBellySlam/ImpactFX/FinalBoss_Impact_08.png",
+    "sha256": "65ba6fe62296f9c67723b40cfcfb9a2d09b15af0ecb51b42121416a0ae0118ef"
+  }
+]

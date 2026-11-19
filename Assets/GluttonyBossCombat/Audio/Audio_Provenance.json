@@ -1,0 +1,70 @@
+{
+  "origin": "Original procedural sound design; no sampled recordings, speech or external music. Stylized effects, not recorded creature voices.",
+  "seed": 19112026,
+  "files": [
+    {
+      "name": "HeavyStep_01",
+      "duration_seconds": 0.48,
+      "peak_dbfs": -2.047458174191171,
+      "rms_dbfs": -16.299262196354057,
+      "channels": 1,
+      "sample_rate": 44100
+    },
+    {
+      "name": "HeavyStep_02",
+      "duration_seconds": 0.48,
+      "peak_dbfs": -2.047458174191171,
+      "rms_dbfs": -15.931108328747909,
+      "channels": 1,
+      "sample_rate": 44100
+    },
+    {
+      "name": "Claw_Swing",
+      "duration_seconds": 0.75,
+      "peak_dbfs": -2.047458174191171,
+      "rms_dbfs": -15.203815075885254,
+      "channels": 1,
+      "sample_rate": 44100
+    },
+    {
+      "name": "Jump_Launch",
+      "duration_seconds": 0.62,
+      "peak_dbfs": -2.047458174191171,
+      "rms_dbfs": -15.70812809155856,
+      "channels": 1,
+      "sample_rate": 44100
+    },
+    {
+      "name": "Slam_Impact",
+      "duration_seconds": 1.35,
+      "peak_dbfs": -2.047458174191171,
+      "rms_dbfs": -14.918180222478526,
+      "channels": 1,
+      "sample_rate": 44100
+    },
+    {
+      "name": "Acid_Spit",
+      "duration_seconds": 0.64,
+      "peak_dbfs": -2.047458174191171,
+      "rms_dbfs": -14.151286375130123,
+      "channels": 1,
+      "sample_rate": 44100
+    },
+    {
+      "name": "Acid_Impact",
+      "duration_seconds": 0.83,
+      "peak_dbfs": -2.047458174191171,
+      "rms_dbfs": -18.763172333643915,
+      "channels": 1,
+      "sample_rate": 44100
+    },
+    {
+      "name": "Boss_Hurt",
+      "duration_seconds": 0.52,
+      "peak_dbfs": -2.047458174191171,
+      "rms_dbfs": -9.414022597529,
+      "channels": 1,
+      "sample_rate": 44100
+    }
+  ]
+}

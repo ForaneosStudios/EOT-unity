@@ -11,6 +11,7 @@ public class CinematicIntroController : MonoBehaviour
 {
     [SerializeField] private VideoClip introClip;
     [SerializeField] private Canvas menuCanvas;
+    [SerializeField] private IntroSkipPrompt introSkipPrompt;
     [SerializeField] private string nextSceneName = "Chapter01";
 
     [Header("Transition to Chapter01")]
@@ -398,6 +399,13 @@ public class CinematicIntroController : MonoBehaviour
         }
         if (!busy || introPlayer == null) yield break;
         if (loadingGroup != null) loadingGroup.gameObject.SetActive(false);
+        if (introSkipPrompt == null || !introSkipPrompt.isActiveAndEnabled)
+            introSkipPrompt = GetComponent<IntroSkipPrompt>();
+        if (introSkipPrompt == null)
+            introSkipPrompt = gameObject.AddComponent<IntroSkipPrompt>();
+
+        introSkipPrompt.enabled = true;
+        introSkipPrompt.BeginIntro(overlay.transform, SkipIntro, loadingFont);
         introPlayer.Play();
     }
 
@@ -432,18 +440,31 @@ public class CinematicIntroController : MonoBehaviour
             StartCoroutine(FadeVideoAndLoadChapter());
     }
 
+    public void SkipIntro()
+    {
+        if (!busy || transitionStarted || introPlayer == null || !introPlayer.isPlaying)
+            return;
+
+        videoFinished = true;
+        StartCoroutine(FadeVideoAndLoadChapter());
+    }
+
     private IEnumerator FadeVideoAndLoadChapter()
     {
         transitionStarted = true;
+        introSkipPrompt?.EndIntro();
 
-        // Fade over the last moment of the video.
+        // Keep the picture visible while fading, including when skipped.
         yield return FadeSceneImageTo(1f, fadeToBlackDuration);
 
-        // Do not switch scenes before the video actually ends.
+        // Wait for natural completion unless the player requested a skip.
         while (!videoFinished)
             yield return null;
 
         loadingScene = true;
+        if (introPlayer != null && introPlayer.isPlaying)
+            introPlayer.Stop();
+
         if (blackHoldDuration > 0f)
             yield return new WaitForSecondsRealtime(blackHoldDuration);
 
@@ -512,6 +533,7 @@ public class CinematicIntroController : MonoBehaviour
 
     private void Cleanup()
     {
+        introSkipPrompt?.EndIntro();
         sceneFadeGroup = null;
         loadingGroup = null;
         loadingText = null;
