@@ -21,7 +21,9 @@ namespace Echoes.GluttonyArena
         void Awake() { if (arenaCamera != null) arenaCamera.enabled = false; }
         public void Activate()
         {
-            if (engaged || arenaCamera == null) return;
+            if (arenaCamera == null) return;
+            // Retry in the same room: snap the active camera to the respawned player.
+            if (engaged) { velocity = Vector3.zero; Fit(true); return; }
             if (previousCamera == null) previousCamera = Camera.main;
             if (previousCamera == arenaCamera) previousCamera = null;
             if (previousCamera != null) { previousEnabled = previousCamera.enabled; previousCamera.enabled = false; }

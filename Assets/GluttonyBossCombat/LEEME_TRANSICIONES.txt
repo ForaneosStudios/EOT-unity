@@ -1,0 +1,120 @@
+GLUTTONY — TRANSICIONES DEL JEFE Y ENTRADA CON VIDEO / CARGA
+
+INSTALACION RECOMENDADA (SIN CREAR OTRA ARENA)
+1. Sal de Play Mode y guarda la escena.
+2. Descomprime Gluttony_All_Transitions.zip FUERA del proyecto.
+3. Copia el CONTENIDO de las carpetas GluttonyBossArena y GluttonyBossCombat
+   sobre Assets/GluttonyBossArena y Assets/GluttonyBossCombat. Reemplaza archivos.
+   Importa AMBAS carpetas antes de esperar la compilacion o ejecutar los Tools.
+   NO borres tus carpetas, la escena, prefabs, Generated ni referencias.
+   Si usas los dos ZIP individuales, contienen exactamente esas mismas carpetas.
+4. Espera la compilacion. Selecciona Boss_Gluttony en Hierarchy y ejecuta:
+   Tools > Gluttony Boss > Update Original Run Idle And Second Melee.
+   Esto deja los clips y eventos de la ultima version conectados. Conserva vida
+   y velocidades. Si ya tenias esa version, puede ejecutarse otra vez.
+5. Selecciona GluttonyBossArena en Hierarchy y ejecuta:
+   Tools > Gluttony Boss Arena > Configure Transitions And Entrance.
+6. Guarda con Ctrl+S y prueba en Play Mode. No uses CREATE ARENA para actualizar.
+
+Los dos paquetes son necesarios: el combate implementa la presentacion que
+la arena utiliza para dirigir la salida y el aterrizaje. Si solo copias el
+combate actualizado sobre una arena vieja, faltara IArenaBossPresentation.
+No se reemplazan los scripts globales PlayerAttack, PlayerMovement, Health
+ni PlayerRespawn de tu proyecto.
+
+COMPORTAMIENTO
+- Al llegar a un umbral, el jefe prepara el salto y sube fuera de la vista.
+  Solo entonces se oculta y comienza la oleada. No se desactiva de golpe.
+- Al terminar la oleada, se limpian los enemigos, se muestra una marca en
+  Boss Return Point y el jefe cae desde arriba con su animacion de aterrizaje,
+  efecto y sonido de impacto. Despues recupera su IA normal.
+- Animate First Arrival tambien usa la caida para la primera entrada y al
+  reiniciar el encuentro tras reaparecer. Se puede desactivar en el controller.
+- Las animaciones reutilizan JumpStart / JumpRise / JumpFall / Land del jefe;
+  se conservan la carrera original, el reposo con manos en la barriga y panzazo.
+- Morir, vencer al jefe o reiniciar cancela los movimientos de fase y restaura
+  el estado de la fisica. Se conserva ResetHealth y el reinicio de oleadas.
+
+PUERTA: ORDEN DE LA TRANSICION
+E > cancelar ataque/dash > bloquear controles y eventos de animacion > fundido
+> video completo > pantalla de carga mientras se coloca al jugador y la camara
+> actualizar checkpoint de la sala > revelar la sala > devolver movimiento
+> jefe cae desde arriba > combate.
+El trigger interior no puede iniciar la pelea durante el video/carga.
+La lista Controls To Disable agrega componentes al bloqueo automatico, no lo
+sustituye. Se cancelan coroutines e Invoke de los controles para que un combo
+pendiente no vuelva a bloquear el movimiento despues del video.
+Tras devolver movimiento, ataque/dash esperan a que sueltes los botones antes
+de habilitarse. Puedes caminar; no hace falta seguir presionando para salir.
+
+CONFIGURACION QUE DEBE ESTAR ASIGNADA
+Puerta > Arena Entrance Portal 2D:
+ Player: Rigidbody2D del protagonista.
+ Destination: ArenaSpawnPoint dentro de la sala, sobre el piso.
+ Arena: el GluttonyBossArena existente.
+ Intro Video: el IntroJefe que ya tienes (se conserva).
+ Transition Lock: el Tool lo agrega al Player y conecta automaticamente.
+El Box Collider 2D de la puerta debe ser Is Trigger. El Tool lo configura.
+Si hay un DoorPassage viejo en la misma puerta o centrado exactamente junto al
+trigger generado, el Tool lo desactiva para evitar dos manejadores de E.
+Si tienes otro sistema de puerta en un objeto distinto, desactivalo en esa
+entrada o conectalo al mismo flujo. No dejes dos sistemas respondiendo a E.
+
+PANTALLA DE CARGA
+Reproduce la distribucion del CinematicIntroController de referencia: fondo,
+fuente TMP, CARGANDO, barra roja con marco y consejos.
+El Tool busca CinematicIntroController cargado o sus referencias serializadas
+en las escenas del proyecto y copia recursos solo donde falten. No abre ni
+ejecuta Menu. Conserva recursos que ya hayas asignado en la puerta.
+Los PNG y fuente de tu pantalla de carga NO venian en el ZIP de arena. Si el
+Tool no los encuentra, hay un fondo negro/barra roja funcional de respaldo.
+Para usar exactamente tu arte, arrastra los MISMOS recursos del menu a:
+ Loading Background, Loading Font, Loading Fill Sprite, Loading Bar Frame Sprite.
+Minimum Loading Time: 2.5 s por defecto. Se usa tiempo real aunque haya pausa.
+La arena esta en la misma escena: la barra indica espera/preparacion de la sala,
+no un porcentaje real de descarga o de LoadSceneAsync. No necesitas otra escena
+ni modificar Build Profiles para esta entrada.
+
+REPOSO DEL PROTAGONISTA AL SALIR DEL VIDEO
+Player > Arena Player Transition Lock > Neutral State:
+El Tool busca el estado Idle en la primera capa del Animator y guarda su ruta.
+Si avisa que no lo encontro, escribe su ruta completa, por ejemplo
+Base Layer.Player_Idle, usando el nombre REAL de tu Animator. No cambies ni
+reconstruyas el Animator del protagonista con el instalador del jefe.
+Si tienes un script de arma con otro nombre que no detecta el bloqueo, agregalo
+a Controls To Disable en la puerta. El bloqueo sigue incluyendo los normales.
+
+AJUSTES DE SALIDA / REGRESO
+GluttonyBossArena > Arena Boss Transition 2D:
+ Takeoff Windup .34 s; Ascent Seconds .65 s; Exit Height 18 unidades.
+ Fall Seconds .8 s; Return Height 18; Landing Seconds .74 s.
+ Show Landing Warning: muestra la marca antes de caer.
+ Return Slam Deals Damage: activo; usa damage, slamRadius y slamHeight del jefe
+ y golpea al jugador como maximo una vez al impactar. Desactivalo si prefieres
+ un regreso puramente visual. Puedes evitarlo alejandote o estando por encima
+ de la zona baja de impacto.
+La altura se eleva si hace falta para salir de una camara ortografica mas alta.
+La caida usa Boss Return Point; no sigue al jugador despues de marcar el punto.
+No cambies Arena Origin ni muevas la arena para aplicar esta actualizacion.
+
+PRUEBAS EN TU UNITY
+- Entrar pulsando ataque repetidamente y manteniendolo durante el video.
+  Durante video/carga no debe atacar. Al final debes poder caminar; al soltar
+  y volver a pulsar, el ataque debe funcionar otra vez.
+- Entrar durante un dash/primer golpe/combo. Comprobar Idle, gravedad y movimiento.
+- Probar sin Intro Video, y con un video que falle al preparar: debe continuar.
+- Comprobar video > carga > sala > caida del jefe, sin combate previo.
+- Alcanzar cada umbral y ver salida, oleada y regreso con impacto.
+- Morir durante salida, oleada y regreso; reaparecer con checkpoint de sala,
+  jefe con toda la vida y ambas oleadas disponibles de nuevo.
+- Usar Reset Encounter durante una transicion y verificar que no siga corriendo
+  la animacion anterior. Para Trigger Wave Now, espera a que termine la entrada.
+- Confirmar que el segundo cuerpo a cuerpo, acido y victoria siguen funcionando.
+
+VALIDACION DISPONIBLE
+Tools > Gluttony Boss Arena > Validate Selected Arena.
+Tools > Gluttony Boss > Validate Selected Boss.
+Se revisaron sintaxis C#, contratos de eventos/metodos, conservacion de assets,
+valores de fases previos y contenido de ZIP. No hay Unity Editor en este entorno:
+no se ejecuto compilacion de Unity ni Play Mode. Las pruebas de arriba deben
+realizarse en tu escena con tus scripts actuales del protagonista.

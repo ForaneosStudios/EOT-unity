@@ -14,6 +14,8 @@ namespace Echoes.GluttonyArena.Editor
             EditorGUILayout.Space();
             if (arena.bossHealth is ArenaDemoHealth)
                 EditorGUILayout.HelpBox("TEST BOSS ONLY: phase/lever preview, no boss combat AI. Assign your actual boss when ready.", MessageType.Warning);
+            if (GUILayout.Button("Configure Departure / Return / Entrance"))
+            { Selection.activeGameObject = arena.gameObject; ArenaTransitionsInstaller.ConfigureSelected(); }
             if (GUILayout.Button("Validate Arena References")) Validate(arena);
             using (new EditorGUI.DisabledScope(!Application.isPlaying))
             {
@@ -67,6 +69,10 @@ namespace Echoes.GluttonyArena.Editor
                 if (ai == null || ArenaReflection.Read<Component>(ai, "wavePrefab", null) == null)
                 { Debug.LogWarning("Arena V4: extra Llorona needs its configured LloronaPatrol and Wave Prefab for aimed shots.", arena); warnings++; }
             }
+            if (arena.bossTransition == null)
+            { Debug.LogWarning("Arena: run Configure Transitions And Entrance to expose the jump/return settings.", arena); warnings++; }
+            if (!(ArenaReflection.Named(arena.bossRoot, "GluttonyBoss2D") is IArenaBossPresentation) && !(arena.bossHealth is ArenaDemoHealth))
+            { Debug.LogWarning("Arena: import the matching combat package for the animated departure and return poses.", arena); warnings++; }
             int ground = LayerMask.NameToLayer("Ground");
             if (arena.player != null && ground >= 0 && Physics2D.GetIgnoreLayerCollision(arena.player.gameObject.layer, ground))
             { Debug.LogError("Arena: Player/Ground collision is disabled in Physics 2D Layer Collision Matrix.", arena); errors++; }

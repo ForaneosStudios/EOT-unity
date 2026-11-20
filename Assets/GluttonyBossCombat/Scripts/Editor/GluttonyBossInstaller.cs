@@ -40,7 +40,12 @@ namespace Echoes.GluttonyBossCombat.Editor
             jumpHeight = EditorGUILayout.Slider("Jump Height (World Units)", jumpHeight, 3, 9);
             volume = EditorGUILayout.Slider("Boss Sound Volume", volume, 0, 1);
             EditorGUILayout.Space();
-            EditorGUILayout.HelpBox("Includes claw, walk, faster-walk run, high jump and aimed acid. Normal attacks deal 1 damage. Your current waves, lever, red souls, cinematics, victory screen and HUD remain connected through the existing arena.", MessageType.None);
+            EditorGUILayout.HelpBox("Includes claw, belly bash, hands-on-belly idle, walk, original run, high jump and aimed acid. Normal attacks deal 1 damage. Your current waves, lever, red souls, cinematics, victory screen and HUD remain connected through the existing arena.", MessageType.None);
+            if (GUILayout.Button("UPDATE RUN / IDLE / SECOND MELEE (KEEP SETTINGS)", GUILayout.Height(32)))
+            {
+                if (arena != null) Selection.activeGameObject = arena.gameObject;
+                GluttonyLocomotionBuilder.UpdateFeatures();
+            }
             using (new EditorGUI.DisabledScope(EditorApplication.isPlayingOrWillChangePlaymode || arena == null))
                 if (GUILayout.Button("INSTALL / UPDATE BOSS", GUILayout.Height(45))) Install();
             EditorGUILayout.EndScrollView();
@@ -53,7 +58,7 @@ namespace Echoes.GluttonyBossCombat.Editor
             if (healthType == null || healthType.GetMethod("TakeDamage", new[] { typeof(int) }) == null || healthType.GetProperty("CurrentHealth") == null || healthType.GetProperty("MaxHealth") == null)
             { Fail("Your existing global Health script must expose CurrentHealth, MaxHealth and TakeDamage(int). No replacement Health script is included."); return; }
             if (LayerMask.NameToLayer("Enemy") < 0 || LayerMask.GetMask("Ground") == 0) { Fail("Create / keep Enemy and Ground layers, as used by your existing enemies and arena."); return; }
-            string[] required = {"Sprites/Walk", "Sprites/Claw", "Sprites/Jump", "Sprites/Acid", "Sprites/Projectile", "Sprites/AcidImpact", "Sprites/SlamImpact", "Audio"};
+            string[] required = {"Sprites/IdleBelly", "Sprites/BellyBash", "Sprites/Walk", "Sprites/Claw", "Sprites/Jump", "Sprites/Acid", "Sprites/Projectile", "Sprites/AcidImpact", "Sprites/SlamImpact", "Audio"};
             foreach (string relative in required)
                 if (!Directory.Exists(Root + "/" + relative) || Directory.GetFiles(Root + "/" + relative).Length == 0)
                 { Fail("Missing assets: " + Root + "/" + relative + ". Copy the entire GluttonyBossCombat folder, including Sprites and Audio."); return; }
@@ -134,7 +139,7 @@ namespace Echoes.GluttonyBossCombat.Editor
                 var importer = AssetImporter.GetAtPath(asset) as TextureImporter;
                 if (importer == null) { AssetDatabase.ImportAsset(asset); importer = AssetImporter.GetAtPath(asset) as TextureImporter; }
                 if (importer == null) throw new InvalidOperationException("Cannot import " + asset);
-                bool body = asset.Contains("/Walk/") || asset.Contains("/Claw/") || asset.Contains("/Jump/") || asset.Contains("/Acid/");
+                bool body = asset.Contains("/IdleBelly/") || asset.Contains("/BellyBash/") || asset.Contains("/Idle/") || asset.Contains("/Run/") || asset.Contains("/RunHop/") || asset.Contains("/Walk/") || asset.Contains("/Claw/") || asset.Contains("/Jump/") || asset.Contains("/Acid/");
                 importer.textureType = TextureImporterType.Sprite; importer.spriteImportMode = SpriteImportMode.Single;
                 importer.spritePixelsPerUnit = 128; importer.alphaIsTransparency = true;
                 importer.filterMode = FilterMode.Bilinear; importer.mipmapEnabled = false;
@@ -160,8 +165,8 @@ namespace Echoes.GluttonyBossCombat.Editor
             var rb = root.AddComponent<Rigidbody2D>(); rb.bodyType = RigidbodyType2D.Dynamic; rb.gravityScale = 4;
             rb.constraints = RigidbodyConstraints2D.FreezeRotation; rb.interpolation = RigidbodyInterpolation2D.Interpolate; rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous; rb.mass = 30;
             var col = root.AddComponent<CapsuleCollider2D>(); col.size = new Vector2(2.65f, 4.7f); col.offset = new Vector2(0.1f, 2.35f);
-            var visualGO = new GameObject("Visual"); visualGO.layer = root.layer; visualGO.transform.SetParent(root.transform, false); visualGO.transform.localScale = Vector3.one * 1.75f;
-            var sprite = visualGO.AddComponent<SpriteRenderer>(); sprite.sprite = Frames("Walk")[0]; sprite.sharedMaterial = effects; sprite.sortingOrder = 12;
+            var visualGO = new GameObject("Visual"); visualGO.layer = root.layer; visualGO.transform.SetParent(root.transform, false); visualGO.transform.localScale = Vector3.one * GluttonyLocomotionBuilder.BodyScale;
+            var sprite = visualGO.AddComponent<SpriteRenderer>(); sprite.sprite = GluttonyLocomotionBuilder.IdleFrames()[0]; sprite.sharedMaterial = effects; sprite.sortingOrder = 12;
             var animator = visualGO.AddComponent<Animator>(); animator.runtimeAnimatorController = controller; animator.cullingMode = AnimatorCullingMode.AlwaysAnimate; animator.applyRootMotion = false;
             var source = root.AddComponent<AudioSource>(); source.playOnAwake = false; source.spatialBlend = 0;
             var health = (MonoBehaviour)root.AddComponent(healthType); ConfigureHealth(health, maximumHealth, sprite);
@@ -170,6 +175,7 @@ namespace Echoes.GluttonyBossCombat.Editor
             brain.acidFrames = Frames("Projectile"); brain.acidImpactFrames = Frames("AcidImpact"); brain.slamFrames = Frames("SlamImpact");
             brain.footsteps = new[] { Audio("HeavyStep_01"), Audio("HeavyStep_02") };
             brain.clawWhoosh = Audio("Claw_Swing"); brain.jumpLaunch = Audio("Jump_Launch"); brain.slamImpact = Audio("Slam_Impact");
+            brain.bellyWindupSound = brain.clawWhoosh; brain.bellyImpactSound = brain.slamImpact;
             brain.acidSpit = Audio("Acid_Spit"); brain.acidImpact = Audio("Acid_Impact"); brain.hurtSound = Audio("Boss_Hurt");
             visualGO.AddComponent<GluttonyAnimationRelay>().boss = brain;
             return root;
@@ -192,9 +198,10 @@ namespace Echoes.GluttonyBossCombat.Editor
             Sprite[] walk = Frames("Walk"), claw = Frames("Claw"), jump = Frames("Jump"), acid = Frames("Acid");
             float[] walkTimes = { .07f,.06f,.08f,.07f,.06f,.06f,.05f,.04f,.05f,.04f,.05f,.05f,.07f,.06f,.08f,.07f,.06f,.06f,.05f,.04f,.05f,.04f,.05f,.05f };
             float[] clawTimes = { .1f,.1f,.1f,.12f,.12f,.06f,.06f,.06f,.1f,.1f,.1f,.3f };
-            clips["Idle"] = Clip("Idle", new[] { walk[0] }, new[] { 1f }, true, 1.75f);
+            clips["Idle"] = GluttonyLocomotionBuilder.BuildIdle();
             clips["Walk"] = Clip("Walk", walk, walkTimes, true, 1.75f, Event(.01f, "BossFootstep"), Event(.69f, "BossFootstep"));
-            clips["Run"] = Clip("Run", walk, walkTimes.Select(x => x / 1.55f).ToArray(), true, 1.75f, Event(.01f, "BossFootstep"), Event(.69f / 1.55f, "BossFootstep"));
+            clips["Run"] = GluttonyLocomotionBuilder.BuildRun();
+            clips["BellyBash"] = GluttonyLocomotionBuilder.BuildBellyBash();
             clips["Claw"] = Clip("Claw", claw, clawTimes, false, 1.75f * 365f / 253f, Event(.54f, "BossClawOpen"), Event(.72f, "BossClawClose"), Event(1.28f, "BossActionEnd"));
             clips["Acid"] = Clip("Acid", acid, Enumerable.Repeat(1f / 12, acid.Length).ToArray(), false, 1.75f * 365f / 342f, Event(0.42f, "BossAcidRelease"), Event(.98f, "BossActionEnd"));
             float scale = 1.75f * 365f / 273f;
@@ -205,7 +212,7 @@ namespace Echoes.GluttonyBossCombat.Editor
             return clips;
         }
         static AnimationEvent Event(float time, string method) => new AnimationEvent { time = time, functionName = method };
-        static AnimationClip Clip(string name, Sprite[] frames, float[] durations, bool loop, float scale, params AnimationEvent[] events)
+        internal static AnimationClip Clip(string name, Sprite[] frames, float[] durations, bool loop, float scale, params AnimationEvent[] events)
         {
             if (frames.Length == 0 || frames.Length != durations.Length || frames.Any(x => x == null)) throw new InvalidOperationException("Invalid sprite sequence: " + name);
             string path = Generated + "/" + name + ".anim";
@@ -229,7 +236,7 @@ namespace Echoes.GluttonyBossCombat.Editor
             foreach (ChildAnimatorState state in sm.states) sm.RemoveState(state.state);
             foreach (AnimatorStateTransition transition in sm.anyStateTransitions) sm.RemoveAnyStateTransition(transition);
             controller.parameters = new[] { new AnimatorControllerParameter { name = "Mode", type = AnimatorControllerParameterType.Int, defaultInt = 0 } };
-            string[] names = {"Idle", "Walk", "Run", "Claw", "Acid", "JumpStart", "JumpRise", "JumpFall", "Land"};
+            string[] names = {"Idle", "Walk", "Run", "Claw", "Acid", "JumpStart", "JumpRise", "JumpFall", "Land", "BellyBash"};
             for (int i = 0; i < names.Length; i++)
             {
                 AnimatorState state = sm.AddState(names[i], new Vector3(300 + i % 3 * 220, 100 + i / 3 * 130)); state.motion = clips[names[i]];
@@ -238,6 +245,7 @@ namespace Echoes.GluttonyBossCombat.Editor
                 transition.hasExitTime = false; transition.duration = 0; transition.hasFixedDuration = true;
                 transition.AddCondition(AnimatorConditionMode.Equals, i, "Mode");
             }
+            GluttonyLocomotionBuilder.ConfigureRunController(controller);
             EditorUtility.SetDirty(controller); EditorUtility.SetDirty(sm); return controller;
         }
     }

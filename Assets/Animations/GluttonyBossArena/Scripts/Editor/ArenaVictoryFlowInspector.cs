@@ -15,7 +15,7 @@ namespace Echoes.GluttonyArena.Editor
             DrawDefaultInspector();
             var flow = (ArenaVictoryFlow)target;
             EditorGUILayout.Space();
-            EditorGUILayout.HelpBox("Boss defeat -> your Defeat Video -> Victory screen -> Return to menu. Assign the movie and the actual menu scene below.", MessageType.Info);
+            EditorGUILayout.HelpBox("Boss defeat -> Defeat Video -> fade to black -> run statistics -> Return to menu. Assign the movie and menu scene below.", MessageType.Info);
             SceneAsset current = null;
             if (!string.IsNullOrEmpty(flow.menuSceneName))
             {

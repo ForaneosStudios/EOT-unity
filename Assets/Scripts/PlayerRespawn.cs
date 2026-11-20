@@ -314,6 +314,7 @@ public class PlayerRespawn : MonoBehaviour
                 control.enabled = true;
         }
         disabledControls.Clear();
+        Echoes.RunStatistics.DemoRunTracker.NotifyRespawn(this);
         OnRespawned?.Invoke();
     }
 }

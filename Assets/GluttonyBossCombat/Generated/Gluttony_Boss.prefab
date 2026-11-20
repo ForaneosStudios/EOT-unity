@@ -339,7 +339,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6ce0f36f35deaf44697b2a7cfc8a9e4b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  maxHealth: 70
+  maxHealth: 100
   invulnerabilityDuration: 0.18
   blinkInterval: 0.1
   blinkRenderers:
@@ -368,26 +368,27 @@ MonoBehaviour:
   groundLayers:
     serializedVersion: 2
     m_Bits: 64
-  walkSpeed: 2.1
-  runSpeed: 4.3
-  runBeyond: 9
+  walkSpeed: 3.5
+  runSpeed: 6
+  runBeyond: 6
+  blockWalkingThrough: 1
   leftLimit: -18.5
   rightLimit: 18.5
   clawRange: 4.1
   clawOffset: {x: 2.3, y: 1.7}
   clawSize: {x: 3.6, y: 3.2}
   damage: 1
-  recovery: 0.8
+  recovery: 0.35
   jumpHeight: 7
   jumpCooldown: 8
   maximumJumpTravel: 10
   slamRadius: 4.2
   slamHeight: 0.85
-  acidCooldown: 5.5
+  acidCooldown: 4.5
   acidRange: 23
-  acidAimSeconds: 1.05
-  acidLockSeconds: 0.3
-  acidSpeed: 11
+  acidAimSeconds: 0.45
+  acidLockSeconds: 0.18
+  acidSpeed: 16
   acidMuzzleOffset: {x: 1.05, y: 3.5}
   acidFrames:
   - {fileID: 21300000, guid: 9aecd2981655fc746b37ce5e4e5443a5, type: 3}

@@ -71,6 +71,7 @@ public class CinematicIntroController : MonoBehaviour
             return;
         }
 
+        Echoes.RunStatistics.DemoRunTracker.BeginNewRun();
         busy = true;
         videoPrepared = false;
         loadingScene = false;
@@ -529,6 +530,7 @@ public class CinematicIntroController : MonoBehaviour
         }
         pausedPlayers.Clear();
         busy = false;
+        Echoes.RunStatistics.DemoRunTracker.AbandonCurrentRun("intro_failed");
     }
 
     private void Cleanup()

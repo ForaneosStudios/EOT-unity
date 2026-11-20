@@ -1,0 +1,22 @@
+{
+  "source_zip_sha256": "e06923737762d50598476cf4c2f929d3b5a0986340dffd9e0239b02d4f6d4f98",
+  "modified_original_files": [
+    "Run_Preview.gif",
+    "Scripts/Editor/GluttonyBossInstaller.cs",
+    "Scripts/Editor/GluttonyBossValidation.cs",
+    "Scripts/Editor/GluttonyLocomotionBuilder.cs",
+    "Scripts/GluttonyAnimationRelay.cs",
+    "Scripts/GluttonyBoss2D.cs"
+  ],
+  "new_sprite_counts": {
+    "IdleBelly": 8,
+    "BellyBash": 12
+  },
+  "attack_seconds": 1.2,
+  "active_window_seconds": [
+    0.56,
+    0.72
+  ],
+  "checks": "syntax, animation event receiver contracts, state names, timing, RGBA sprites, original art/audio preservation",
+  "unity_play_mode_tested": false
+}

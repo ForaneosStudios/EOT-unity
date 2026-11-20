@@ -44,7 +44,9 @@ namespace Echoes.GluttonyArena
         }
         void OnGUI()
         {
-            if (arena == null || arena.Phase == BossArenaController2D.ArenaPhase.Waiting) return;
+            if (arena == null ||
+                (arena.Phase != BossArenaController2D.ArenaPhase.BossFight &&
+                 arena.Phase != BossArenaController2D.ArenaPhase.Wave)) return;
             PrepareStyles(); DrawBossHealth();
             if (arena.Phase == BossArenaController2D.ArenaPhase.Wave)
             {

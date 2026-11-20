@@ -143,9 +143,11 @@ public class Health : MonoBehaviour
 
     private void Die()
     {
+        if (IsDead) return;
         IsDead = true;
         invulnerabilityTimer = 0f;
         SetRenderersVisible(true);
+        Echoes.RunStatistics.DemoRunTracker.NotifyHealthDeath(this);
         OnDeath?.Invoke();
     }
 

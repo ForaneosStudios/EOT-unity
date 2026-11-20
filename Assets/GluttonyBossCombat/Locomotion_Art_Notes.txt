@@ -1,0 +1,17 @@
+Art generation: image_gen, edit mode with transparent background.
+Reference: Sprites/Acid/FinalBoss_AcidVolley_12.png from the uploaded ZIP.
+Idle specification: 8 chronological full-body frames, 4 columns x 2 rows;
+exact same left-facing hooded glutton boss, pale belly, burgundy cape,
+shoulder yoke and burning censers. Both feet remain planted; subtle breathing,
+shoulder movement and belly expansion; no text, ground, grid or background.
+Run specification: 12 chronological full-body frames, 4 columns x 3 rows;
+same identity and texture, forward lean, wide alternating leg strides,
+contact/compression/push-off/flight/extension poses, opposite arm movement,
+heavy belly bounce, cape and censers trailing. No jump attack or belly flop.
+Processing: equal-cell slicing, one uniform scale per sequence, transparent
+512x512 canvas, aligned ground anchor; 8-pixel lift on flight poses. No runtime
+root movement is baked into the sprites. Original attacks were not repainted.
+
+V2 overrides the earlier Run specification: 8 grounded poses in RunV2.
+Single sequence scale, row ground baseline; no artificial flight offset.
+Exact V2 prompt: RunV2_Generation_Prompt.txt

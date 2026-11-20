@@ -548,6 +548,7 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         if (healingSoul)
         {
             playerHealth.Heal(soul.HealAmount);
+            Echoes.RunStatistics.DemoRunTracker.NotifySoulAbsorbed(soul, true, 0);
 
             Destroy(soul.gameObject);
             RestoreControls();
@@ -558,6 +559,7 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         if (unlocksDoubleJump)
         {
             bool justUnlocked = movement.UnlockDoubleJump();
+            Echoes.RunStatistics.DemoRunTracker.NotifySoulAbsorbed(soul, true, 0);
 
             Destroy(soul.gameObject);
             RestoreControls();
@@ -579,6 +581,7 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
             playerHealth.Heal(soul.HealAmount);
 
         int points = soul.SoulPoints;
+        Echoes.RunStatistics.DemoRunTracker.NotifySoulAbsorbed(soul, gainedAbility, points);
 
         Destroy(soul.gameObject);
 

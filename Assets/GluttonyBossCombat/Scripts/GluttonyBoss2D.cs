@@ -5,7 +5,7 @@ using Echoes.GluttonyArena;
 namespace Echoes.GluttonyBossCombat
 {
     [RequireComponent(typeof(Rigidbody2D), typeof(CapsuleCollider2D))]
-    public sealed class GluttonyBoss2D : MonoBehaviour
+    public sealed class GluttonyBoss2D : MonoBehaviour, IArenaBossPresentation
     {
         [Header("Scene / Existing Health")]
         public BossArenaController2D arena;
@@ -20,6 +20,8 @@ namespace Echoes.GluttonyBossCombat
         [Min(0.1f)] public float walkSpeed = 3.5f;
         [Min(0.1f)] public float runSpeed = 6;
         [Min(1)] public float runBeyond = 6;
+        [HideInInspector]
+        [Min(0.1f)] public float runAnimationReferenceSpeed = 5f;
         [Tooltip("Solid against Player when grounded. Dash and the airborne slam still allow passing.")]
         public bool blockWalkingThrough = true;
         public float leftLimit = -18.5f, rightLimit = 18.5f;
@@ -29,6 +31,15 @@ namespace Echoes.GluttonyBossCombat
         public Vector2 clawSize = new Vector2(3.6f, 3.2f);
         [Min(1)] public int damage = 1;
         [Min(0)] public float recovery = 0.35f;
+        [Header("Second Melee - Belly Bash")]
+        public bool enableBellyBash = true;
+        [Min(0.5f)] public float bellyRange = 3.8f;
+        public Vector2 bellyOffset = new Vector2(1.8f, 1.8f);
+        public Vector2 bellySize = new Vector2(3.6f, 3.2f);
+        [Min(1)] public int bellyDamage = 1;
+        [Min(0.1f)] public float bellyCooldown = 4.5f;
+        [Min(0)] public float bellyRecovery = 0.6f;
+        public AudioClip bellyWindupSound, bellyImpactSound;
         [Header("High Jump / Landing")]
         [Min(1)] public float jumpHeight = 7;
         [Min(1)] public float jumpCooldown = 8;
@@ -48,7 +59,7 @@ namespace Echoes.GluttonyBossCombat
         public AudioClip clawWhoosh, jumpLaunch, slamImpact, acidSpit, acidImpact, hurtSound;
         [Range(0, 1)] public float volume = 0.75f;
 
-        enum Action { None, Claw, Acid, JumpWindup, Airborne, Landing }
+        enum Action { None, Claw, Acid, JumpWindup, Airborne, Landing, BellyBash }
         Action action;
         Rigidbody2D body;
         CapsuleCollider2D capsule;
@@ -62,6 +73,9 @@ namespace Echoes.GluttonyBossCombat
         float lastHP, nextHurtSound;
         Vector2 lockedAim;
         int footstepIndex;
+        bool bellyOpen, bellyAttempted, preferBellyNext;
+        bool externalArenaTransition;
+        float nextBelly;
         public bool Fighting => arena != null && arena.Phase == BossArenaController2D.ArenaPhase.BossFight &&
             player != null && reader.Read(out _, out _, out bool dead) && !dead;
 
@@ -79,6 +93,8 @@ namespace Echoes.GluttonyBossCombat
             if (body == null) body = GetComponent<Rigidbody2D>();
             if (capsule == null) capsule = GetComponent<CapsuleCollider2D>();
             reader.Bind(health);
+            externalArenaTransition = false;
+            bellyOpen = false; bellyAttempted = false; preferBellyNext = false; nextBelly = Time.time + 1;
             action = Action.None; clawOpen = false; launched = false; wasAirborne = false; wasFighting = false;
             nextAction = Time.time + 1; nextAcid = Time.time + 2.8f; nextJump = Time.time + 5;
             if (reader.Read(out float hp, out _, out _)) lastHP = hp;
@@ -92,7 +108,7 @@ namespace Echoes.GluttonyBossCombat
         void OnDisable()
         {
             if (arena != null && arena.platformSet != null) arena.platformSet.onActivated.RemoveListener(IgnoreArenaDecks);
-            HideWarnings(); clawOpen = false; action = Action.None;
+            HideWarnings(); clawOpen = false; bellyOpen = false; action = Action.None;
             if (body != null && body.simulated) body.linearVelocity = Vector2.zero;
             foreach (GluttonyAcid2D shot in projectiles) if (shot != null) Destroy(shot.gameObject);
             projectiles.Clear();
@@ -101,6 +117,7 @@ namespace Echoes.GluttonyBossCombat
         }
         void Update()
         {
+            if (externalArenaTransition) return;
             if (!Fighting)
             {
                 if (wasFighting) { CancelAction(); wasFighting = false; }
@@ -130,12 +147,18 @@ namespace Echoes.GluttonyBossCombat
             if (Time.time >= nextAction && OnGround())
             {
                 if (Time.time >= nextJump && distance <= 16) BeginJump();
-                else if (distance <= clawRange) BeginClaw();
+                else if (distance <= Mathf.Max(clawRange, enableBellyBash ? bellyRange : 0))
+                {
+                    bool bellyReady = enableBellyBash && distance <= bellyRange && Time.time >= nextBelly;
+                    if (bellyReady && (preferBellyNext || distance > clawRange)) BeginBellyBash();
+                    else if (distance <= clawRange) BeginClaw();
+                }
                 else if (distance <= acidRange && Time.time >= nextAcid) BeginAcid();
             }
         }
         void FixedUpdate()
         {
+            if (externalArenaTransition) return;
             // A heavy falling rigidbody must not land on the player's head and never reach the floor.
             if (action == Action.Airborne && Fighting) IgnorePlayerDuringJump();
             else
@@ -155,9 +178,20 @@ namespace Echoes.GluttonyBossCombat
                 float vx = facing * speed;
                 if (body.position.x <= leftLimit && vx < 0 || body.position.x >= rightLimit && vx > 0) vx = 0;
                 body.linearVelocity = new Vector2(vx, body.linearVelocity.y);
-                SetMode(speed == 0 ? 0 : speed >= runSpeed ? 2 : 1);
+                SetMode(Mathf.Abs(vx) < 0.01f ? 0 : speed >= runSpeed ? 2 : 1);
             }
             else if (action != Action.Airborne) body.linearVelocity = new Vector2(0, body.linearVelocity.y);
+            if (bellyOpen && !bellyAttempted && action == Action.BellyBash)
+            {
+                Vector2 center = body.position + new Vector2(bellyOffset.x * facing, bellyOffset.y);
+                foreach (Collider2D col in Physics2D.OverlapBoxAll(center, bellySize, 0))
+                    if (GluttonyDamage.IsPlayerBody(col, player))
+                    {
+                        bellyAttempted = true;
+                        GluttonyDamage.Apply(player, bellyDamage);
+                        break;
+                    }
+            }
             if (clawOpen && !clawAttempted)
             {
                 Vector2 center = body.position + new Vector2(clawOffset.x * facing, clawOffset.y);
@@ -168,8 +202,29 @@ namespace Echoes.GluttonyBossCombat
         void BeginClaw()
         {
             action = Action.Claw; actionDeadline = Time.time + 3; clawAttempted = false; clawOpen = false;
+            bellyOpen = false; preferBellyNext = true;
             SetMode(3);
         }
+        void BeginBellyBash()
+        {
+            action = Action.BellyBash; actionDeadline = Time.time + 3;
+            bellyOpen = false; bellyAttempted = false; clawOpen = false;
+            preferBellyNext = false; nextBelly = Time.time + bellyCooldown;
+            body.linearVelocity = new Vector2(0, body.linearVelocity.y);
+            SetMode(9);
+        }
+        public void AnimationBellyWindup()
+        {
+            if (Fighting && action == Action.BellyBash)
+                Sound(bellyWindupSound != null ? bellyWindupSound : clawWhoosh, 0.7f);
+        }
+        public void AnimationBellyOpen()
+        {
+            if (!Fighting || action != Action.BellyBash) return;
+            bellyOpen = true;
+            Sound(bellyImpactSound != null ? bellyImpactSound : slamImpact, 0.65f);
+        }
+        public void AnimationBellyClose() { bellyOpen = false; }
         void BeginJump()
         {
             action = Action.JumpWindup; actionStarted = Time.time; actionDeadline = Time.time + 2;
@@ -233,16 +288,17 @@ namespace Echoes.GluttonyBossCombat
         }
         public void AnimationActionEnd()
         {
-            if (action == Action.Claw || action == Action.Acid || action == Action.Landing) FinishAction();
+            if (action == Action.Claw || action == Action.Acid || action == Action.Landing || action == Action.BellyBash) FinishAction();
         }
         void FinishAction()
         {
-            action = Action.None; clawOpen = false; HideWarnings(); animator.speed = 1;
-            nextAction = Time.time + recovery; SetMode(0);
+            float delay = action == Action.BellyBash ? bellyRecovery : recovery;
+            action = Action.None; clawOpen = false; bellyOpen = false; HideWarnings(); animator.speed = 1;
+            nextAction = Time.time + delay; SetMode(0);
         }
         void CancelAction()
         {
-            action = Action.None; clawOpen = false; HideWarnings();
+            action = Action.None; clawOpen = false; bellyOpen = false; HideWarnings();
             if (animator != null) { animator.speed = 1; animator.SetInteger("Mode", 0); }
             foreach (GluttonyAcid2D shot in projectiles) if (shot != null) Destroy(shot.gameObject);
             projectiles.Clear();
@@ -259,6 +315,30 @@ namespace Echoes.GluttonyBossCombat
             return false;
         }
         void SetMode(int mode) { if (animator != null) animator.SetInteger("Mode", mode); }
+        public void BeginArenaTransition()
+        {
+            CancelAction(); externalArenaTransition = true;
+            RestoreJumpCollisions(true);
+            if (animator != null) animator.speed = 1;
+        }
+        public void PlayArenaPose(int mode) { SetMode(mode); }
+        public void ArenaDepartureSound() { Sound(jumpLaunch); }
+        public void ArenaReturnImpact(bool applyDamage)
+        {
+            Sound(slamImpact);
+            GluttonyFrameFX.Spawn(slamFrames, body.position + Vector2.up * .1f, 12, new Vector3(2.4f, 1.5f, 1), visual, effectsMaterial);
+            if (!applyDamage || player == null) return;
+            Vector2 center = body.position + Vector2.up * slamHeight * .5f;
+            foreach (Collider2D col in Physics2D.OverlapBoxAll(center, new Vector2(slamRadius * 2, slamHeight), 0))
+                if (GluttonyDamage.IsPlayerBody(col, player)) { GluttonyDamage.Apply(player, damage); break; }
+        }
+        public void EndArenaTransition()
+        {
+            externalArenaTransition = false; action = Action.None;
+            clawOpen = false; bellyOpen = false; wasFighting = false;
+            nextAction = Time.time + Mathf.Max(.35f, recovery);
+            if (animator != null) { animator.speed = 1; SetMode(0); }
+        }
         public void Sound(AudioClip clip, float multiplier = 1) { if (clip != null && audioSource != null) audioSource.PlayOneShot(clip, volume * multiplier); }
         LineRenderer MakeLine(string label, Color color, float width)
         {
@@ -361,6 +441,7 @@ namespace Echoes.GluttonyBossCombat
         void OnDrawGizmosSelected()
         {
             Gizmos.color = Color.red; Gizmos.DrawWireCube(transform.position + new Vector3(clawOffset.x * facing, clawOffset.y), clawSize);
+            Gizmos.color = Color.cyan; Gizmos.DrawWireCube(transform.position + new Vector3(bellyOffset.x * facing, bellyOffset.y), bellySize);
             Gizmos.color = Color.yellow; Gizmos.DrawWireCube(transform.position + Vector3.up * slamHeight * 0.5f, new Vector3(slamRadius * 2, slamHeight));
         }
     }

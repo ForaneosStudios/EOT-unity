@@ -40,9 +40,18 @@ namespace Echoes.GluttonyBossCombat.Editor
                         if (animationEvent.time > clip.length + 0.001f || typeof(GluttonyAnimationRelay).GetMethod(animationEvent.functionName, Type.EmptyTypes) == null)
                             problems.Add("Invalid event in " + clip.name + ": " + animationEvent.functionName);
                 }
-                foreach (string required in new[] {"Idle","Walk","Run","Claw","Acid","JumpStart","JumpRise","JumpFall","Land"})
+                foreach (string required in new[] {"Idle","Walk","Run","Claw","Acid","JumpStart","JumpRise","JumpFall","Land","BellyBash"})
                     if (!names.Contains(required)) problems.Add("Missing Animator state: " + required);
-                if (controller.layers[0].stateMachine.anyStateTransitions.Length != 9) problems.Add("Expected nine Mode transitions.");
+                string[] modes = {"Idle","Walk","Run","Claw","Acid","JumpStart","JumpRise","JumpFall","Land","BellyBash"};
+                for (int mode = 0; mode < modes.Length; mode++)
+                {
+                    bool found = false;
+                    foreach (var transition in controller.layers[0].stateMachine.anyStateTransitions)
+                        if (transition.destinationState != null && transition.destinationState.name == modes[mode])
+                            foreach (var condition in transition.conditions)
+                                if (condition.parameter == "Mode" && condition.mode == AnimatorConditionMode.Equals && Mathf.Approximately(condition.threshold, mode)) found = true;
+                    if (!found) problems.Add("Missing Mode " + mode + " transition to " + modes[mode]);
+                }
             }
             string result = problems.Count == 0 ? "References and generated animation assets passed these editor checks. Still test combat, waves, audio and victory in Play Mode." : string.Join("\n", problems);
             if (problems.Count == 0) Debug.Log("Gluttony Boss validation: " + result, boss); else Debug.LogError("Gluttony Boss validation:\n" + result, boss);

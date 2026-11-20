@@ -23,6 +23,12 @@ namespace Echoes.GluttonyArena
         public Font titleFont;
         public AudioSource[] battleAudioToPause;
         [Min(0)] public float fadeSeconds = 0.55f;
+        [Header("Final Transition And Statistics")]
+        [Min(0)] public float postMovieFadeSeconds = .45f;
+        [Min(0)] public float postMovieBlackSeconds = .65f;
+        [Min(0)] public float resultsRevealSeconds = .6f;
+        public bool showRunStatistics = true;
+        CanvasGroup transitionBlack;
         public bool IsRunning => running;
         bool running, loadingMenu, videoFailed, oldSimulation, oldCursorVisible, oldHudEnabled;
         float oldTimeScale;
@@ -63,8 +69,13 @@ namespace Echoes.GluttonyArena
             }
             else Debug.LogWarning("Arena Victory: assign Defeat Video to play your cinematic before the victory screen. Showing the screen without a movie for now.", this);
             // This is reached after loopPointReached (or a logged playback failure), never while a valid movie is still playing.
-            ShowVictory();
-            yield return Fade(victoryGroup, 0, 1);
+            // Keep the last movie frame visible until the black overlay fully covers it.
+            yield return FadeTransition(1, postMovieFadeSeconds);
+            if (video != null) video.Stop();
+            movieImage.gameObject.SetActive(false);
+            if (postMovieBlackSeconds > 0) yield return new WaitForSecondsRealtime(postMovieBlackSeconds);
+            ShowVictory(); victoryGroup.alpha = 1;
+            yield return FadeTransition(0, resultsRevealSeconds);
             menuButton.interactable = true;
             if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(menuButton.gameObject);
         }
@@ -72,8 +83,9 @@ namespace Echoes.GluttonyArena
         {
             videoFailed = false;
             texture = new RenderTexture(1920, 1080, 0); texture.Create(); movieImage.texture = texture;
+            RenderTexture previous = RenderTexture.active; RenderTexture.active = texture; GL.Clear(true, true, Color.black); RenderTexture.active = previous;
             video = gameObject.AddComponent<VideoPlayer>(); video.playOnAwake = false; video.isLooping = false;
-            video.clip = defeatVideo; video.renderMode = VideoRenderMode.RenderTexture; video.targetTexture = texture;
+            video.waitForFirstFrame = true; video.clip = defeatVideo; video.renderMode = VideoRenderMode.RenderTexture; video.targetTexture = texture;
             video.audioOutputMode = VideoAudioOutputMode.Direct;
             video.controlledAudioTrackCount = (ushort)(defeatVideo.audioTrackCount > 0 ? 1 : 0);
             if (video.controlledAudioTrackCount > 0) { video.EnableAudioTrack(0, true); video.SetDirectAudioVolume(0, 1); }
@@ -92,8 +104,7 @@ namespace Echoes.GluttonyArena
                 video.loopPointReached -= end;
             }
             else Debug.LogWarning("Arena Victory: movie could not prepare; showing victory instead of leaving the game locked.", this);
-            if (video != null) video.Stop();
-            movieImage.gameObject.SetActive(false);
+            // Sequence fades this last frame to black before stopping the player.
         }
         void OnVideoError(VideoPlayer source, string message) { videoFailed = true; Debug.LogWarning("Arena defeat movie: " + message, this); }
         void ShowVictory()
@@ -122,10 +133,12 @@ namespace Echoes.GluttonyArena
             Image background = MakeImage("Background", victoryPanel.transform); Stretch(background.rectTransform);
             background.sprite = victoryBackground; background.color = victoryBackground != null ? Color.white : new Color(0.045f, 0.035f, 0.03f);
             Image shade = MakeImage("Shade", victoryPanel.transform); Stretch(shade.rectTransform); shade.color = new Color(0, 0, 0, 0.25f); shade.raycastTarget = false;
-            MakeText("Title", victoryPanel.transform, new Vector2(0, 175), new Vector2(1300, 125), 72, "VICTORIA", new Color(0.96f, 0.85f, 0.61f));
-            MakeText("Subtitle", victoryPanel.transform, new Vector2(0, 72), new Vector2(1400, 65), 29, "EL PECADO DE LA GULA HA SIDO VENCIDO", new Color(0.80f, 0.74f, 0.62f));
+            MakeText("Title", victoryPanel.transform, new Vector2(0, showRunStatistics ? 410 : 175), new Vector2(1300, 125), 72, "VICTORIA", new Color(0.96f, 0.85f, 0.61f));
+            MakeText("Subtitle", victoryPanel.transform, new Vector2(0, showRunStatistics ? 323 : 72), new Vector2(1400, 65), 29, "EL PECADO DE LA GULA HA SIDO VENCIDO", new Color(0.80f, 0.74f, 0.62f));
+            if (showRunStatistics) Echoes.RunStatistics.DemoResultsPanel.Create(victoryPanel.transform,
+                Echoes.RunStatistics.DemoRunTracker.CurrentSnapshot(), titleFont);
             Image button = MakeImage("ReturnToMenu", victoryPanel.transform);
-            Center(button.rectTransform, new Vector2(0, -115), new Vector2(650, 110));
+            Center(button.rectTransform, new Vector2(0, showRunStatistics ? -350 : -115), new Vector2(650, 110));
             button.sprite = buttonFrame; button.color = buttonFrame != null ? Color.white : new Color(0.08f, 0.055f, 0.03f);
             menuButton = button.gameObject.AddComponent<Button>(); menuButton.targetGraphic = button;
             ColorBlock colors = menuButton.colors;
@@ -133,8 +146,19 @@ namespace Echoes.GluttonyArena
             colors.selectedColor = colors.highlightedColor; colors.pressedColor = new Color(0.75f, 0.65f, 0.50f); colors.disabledColor = new Color(0.35f, 0.30f, 0.25f);
             menuButton.colors = colors; menuButton.interactable = false; menuButton.onClick.AddListener(ReturnToMenu);
             Text label = MakeText("Label", button.transform, new Vector2(0, -7), new Vector2(600, 60), 26, "VOLVER AL MENÚ", new Color(0.95f, 0.86f, 0.68f)); label.raycastTarget = false;
-            status = MakeText("Status", victoryPanel.transform, new Vector2(0, -235), new Vector2(1250, 90), 23, "", new Color(0.90f, 0.70f, 0.52f));
+            status = MakeText("Status", victoryPanel.transform, new Vector2(0, showRunStatistics ? -465 : -235), new Vector2(1250, 90), 23, "", new Color(0.90f, 0.70f, 0.52f));
             victoryPanel.SetActive(false);
+            Image fadeImage = MakeImage("FinalBlackTransition", canvasRoot.transform); Stretch(fadeImage.rectTransform); fadeImage.color = Color.black;
+            transitionBlack = fadeImage.gameObject.AddComponent<CanvasGroup>(); transitionBlack.alpha = 0; transitionBlack.blocksRaycasts = false;
+        }
+        IEnumerator FadeTransition(float target, float seconds)
+        {
+            if (transitionBlack == null) yield break;
+            transitionBlack.blocksRaycasts = true;
+            float from = transitionBlack.alpha, elapsed = 0;
+            while (elapsed < seconds)
+            { elapsed += Time.unscaledDeltaTime; transitionBlack.alpha = Mathf.Lerp(from, target, Mathf.Clamp01(elapsed / seconds)); yield return null; }
+            transitionBlack.alpha = target; transitionBlack.blocksRaycasts = target > 0;
         }
         Image MakeImage(string name, Transform parent)
         {
@@ -202,16 +226,24 @@ namespace Echoes.GluttonyArena
                 Debug.LogError("Arena Victory: assign Menu Scene Name and enable that scene in the Build Profiles scene list.", this); return;
             }
             loadingMenu = true; menuButton.interactable = false; status.text = "Cargando menú...";
+            StartCoroutine(LoadMenuAfterFade(buildIndex));
+        }
+        IEnumerator LoadMenuAfterFade(int buildIndex)
+        {
+            yield return FadeTransition(1, fadeSeconds);
             Time.timeScale = 1;
+            AsyncOperation operation = null;
             try
             {
-                AsyncOperation operation = buildIndex >= 0 ? SceneManager.LoadSceneAsync(buildIndex, LoadSceneMode.Single) :
+                operation = buildIndex >= 0 ? SceneManager.LoadSceneAsync(buildIndex, LoadSceneMode.Single) :
                     SceneManager.LoadSceneAsync(menuSceneName, LoadSceneMode.Single);
-                if (operation == null)
-                { loadingMenu = false; Time.timeScale = 0; menuButton.interactable = true; status.text = "No se pudo abrir el menú."; }
             }
-            catch (System.Exception e)
-            { loadingMenu = false; Time.timeScale = 0; menuButton.interactable = true; status.text = "No se pudo abrir el menú."; Debug.LogException(e, this); }
+            catch (System.Exception e) { Debug.LogException(e, this); }
+            if (operation == null)
+            {
+                loadingMenu = false; Time.timeScale = 0; menuButton.interactable = true; status.text = "No se pudo abrir el menú.";
+                yield return FadeTransition(0, fadeSeconds);
+            }
         }
         [ContextMenu("Debug/Preview Victory Flow")]
         public void DebugPreview()

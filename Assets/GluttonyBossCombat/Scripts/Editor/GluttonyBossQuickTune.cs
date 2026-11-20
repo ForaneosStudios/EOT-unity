@@ -21,9 +21,9 @@ namespace Echoes.GluttonyBossCombat.Editor
                 if (arena != null && arena.bossRoot != null) boss = arena.bossRoot.GetComponent<GluttonyBoss2D>();
             }
             if (boss == null || EditorUtility.IsPersistent(boss)) { Message("Select Boss_Gluttony or the existing GluttonyBossArena in Hierarchy."); return; }
-            const string spritePath = "Assets/GluttonyBossCombat/Sprites/Acid/FinalBoss_AcidVolley_12.png";
-            Sprite planted = AssetDatabase.LoadAssetAtPath<Sprite>(spritePath);
-            if (planted == null) { Message("Missing original sprite: " + spritePath + ". Keep your existing Sprites folder."); return; }
+            Sprite planted;
+            try { GluttonyLocomotionBuilder.ImportFrames(); planted = GluttonyLocomotionBuilder.IdleFrames()[0]; }
+            catch (Exception exception) { Message(exception.Message); return; }
             var runtimeController = boss.animator != null ? boss.animator.runtimeAnimatorController : null;
             if (runtimeController == null) { Message("The installed boss has no Animator Controller."); return; }
             AnimationClip idle = null;
@@ -33,15 +33,11 @@ namespace Echoes.GluttonyBossCombat.Editor
             boss.walkSpeed = 3.5f; boss.runSpeed = 6; boss.runBeyond = 6; boss.recovery = 0.35f;
             boss.acidAimSeconds = 0.45f; boss.acidLockSeconds = 0.18f; boss.acidSpeed = 16; boss.acidCooldown = 4.5f;
             boss.blockWalkingThrough = true;
-            Undo.RecordObject(idle, "Planted Gluttony idle pose");
-            idle.ClearCurves();
-            AnimationUtility.SetObjectReferenceCurve(idle, EditorCurveBinding.PPtrCurve("", typeof(SpriteRenderer), "m_Sprite"),
-                new[] { new ObjectReferenceKeyframe {time = 0, value = planted}, new ObjectReferenceKeyframe {time = 1, value = planted} });
-            float scale = 1.75f * 365f / 342f;
-            foreach (string axis in new[] {"x", "y"}) AnimationUtility.SetEditorCurve(idle,
-                EditorCurveBinding.FloatCurve("", typeof(Transform), "m_LocalScale." + axis), AnimationCurve.Constant(0, 1, scale));
-            var settings = AnimationUtility.GetAnimationClipSettings(idle); settings.loopTime = true; AnimationUtility.SetAnimationClipSettings(idle, settings);
-            AnimationUtility.SetAnimationEvents(idle, Array.Empty<AnimationEvent>());
+            idle = GluttonyLocomotionBuilder.BuildIdle();
+            GluttonyLocomotionBuilder.BuildRun();
+            if (runtimeController is UnityEditor.Animations.AnimatorController generatedController)
+                GluttonyLocomotionBuilder.ConfigureRunController(generatedController);
+            float scale = GluttonyLocomotionBuilder.BodyScale;
             var capsule = boss.GetComponent<CapsuleCollider2D>();
             if (capsule != null)
             {
@@ -68,7 +64,7 @@ namespace Echoes.GluttonyBossCombat.Editor
             EditorUtility.SetDirty(boss); EditorUtility.SetDirty(idle);
             if (PrefabUtility.IsPartOfPrefabInstance(boss)) PrefabUtility.RecordPrefabInstancePropertyModifications(boss);
             EditorSceneManager.MarkSceneDirty(boss.gameObject.scene); AssetDatabase.SaveAssets(); Selection.activeGameObject = boss.gameObject;
-            Message("Applied faster movement, shorter acid aim, planted Idle and grounded solid body. Health, jump height, waves and videos were not modified. Save with Ctrl+S and test walking, dash, acid and landing in Play Mode.");
+            Message("Applied faster movement, shorter acid aim, breathing Idle and grounded solid body. Health, jump height, waves and videos were not modified. Save with Ctrl+S and test walking, dash, acid and landing in Play Mode.");
         }
         static void Message(string message) => EditorUtility.DisplayDialog("Gluttony Boss Tuning", message, "OK");
     }
