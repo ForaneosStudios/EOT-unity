@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PlayerLoopSeam
+  m_Controller: {fileID: 9100000, guid: d0a52be893085db42b2990fedf367604, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 04bf23378d4a79540a4aba4431af3e1f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4af9953b906bbd640bb77e97c6ac7ad2, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f5bf44d2b2aabbd479159d2ecee6244d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b5a45cd2bd139124d8fcd091854e1727, type: 2}

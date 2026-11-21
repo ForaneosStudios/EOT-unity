@@ -79,6 +79,10 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
     private bool stateEntered;
     private int activeState;
     private float startedAt;
+    private int observedHealth;
+
+    [Header("Damage Cancellation")]
+    [SerializeField] private string cancelReturnState = "Base Layer.MVP_Idle";
 
     private void Awake()
     {
@@ -108,6 +112,13 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
 
     private void OnEnable()
     {
+        if (playerHealth != null)
+        {
+            observedHealth = playerHealth.CurrentHealth;
+            playerHealth.OnHealthChanged += HandleHealthChanged;
+            playerHealth.OnDeath += HandlePlayerDeath;
+        }
+
         if (confirmButton != null)
             confirmButton.onClick.AddListener(ConfirmAbsorption);
 
@@ -117,6 +128,12 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
 
     private void OnDisable()
     {
+        if (playerHealth != null)
+        {
+            playerHealth.OnHealthChanged -= HandleHealthChanged;
+            playerHealth.OnDeath -= HandlePlayerDeath;
+        }
+
         if (confirmButton != null)
             confirmButton.onClick.RemoveListener(ConfirmAbsorption);
 
@@ -130,6 +147,79 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         ClearUnlockMessage();
         SetPromptVisible(false);
         SetHintVisible(false);
+    }
+
+    private void HandleHealthChanged(int current, int maximum)
+    {
+        bool lostHealth = current < observedHealth;
+        observedHealth = current;
+        if (lostHealth && IsInteractionActive)
+            CancelInteractionFromDamage(current > 0);
+    }
+
+    private void HandlePlayerDeath()
+    {
+        if (IsInteractionActive)
+            CancelInteractionFromDamage(false);
+    }
+
+    private void CancelInteractionFromDamage(bool survived)
+    {
+        bool wasAbsorbing = absorbing;
+        bool ownedAnimation = wasAbsorbing && animator != null &&
+            (!stateEntered || animator.GetCurrentAnimatorStateInfo(0).fullPathHash == activeState ||
+             (animator.IsInTransition(0) && animator.GetNextAnimatorStateInfo(0).fullPathHash == activeState));
+
+        if (wasAbsorbing) StopAbsorptionSounds();
+        // Clear this first: a late FinishAbsorption event cannot award the soul.
+        absorbing = false;
+        promptSoul = null;
+        nearby = null;
+        if (pending != null) pending.Release();
+        pending = null;
+        stateEntered = false;
+        rolledHeal = false;
+        rolledAbilityName = string.Empty;
+        rolledAbilityUses = 0;
+        SetPromptVisible(false);
+        ClearUnlockMessage();
+        SetHintVisible(false);
+
+        // Health emits OnHealthChanged before setting IsDead on a lethal hit.
+        // Never enable controls or play Idle when current health has reached zero.
+        if (!survived || playerHealth == null || playerHealth.IsDead) return;
+        if (ownedAnimation && animator.isActiveAndEnabled &&
+            !string.IsNullOrWhiteSpace(cancelReturnState))
+        {
+            int idle = Animator.StringToHash(cancelReturnState);
+            if (animator.HasState(0, idle)) animator.Play(idle, 0, 0f);
+        }
+        RestoreControlsWhenReady();
+    }
+
+    private void StopAbsorptionSounds()
+    {
+        if (animator == null) return;
+        var sounds = new System.Collections.Generic.HashSet<AudioClip>();
+        if (animator.GetCurrentAnimatorStateInfo(0).fullPathHash == activeState)
+            AddEventSounds(animator.GetCurrentAnimatorClipInfo(0), sounds);
+        if (animator.IsInTransition(0) && animator.GetNextAnimatorStateInfo(0).fullPathHash == activeState)
+            AddEventSounds(animator.GetNextAnimatorClipInfo(0), sounds);
+        if (sounds.Count == 0) return;
+        // The installed PlayerSfx pool uses clip + Play on dedicated child voices.
+        // Stop only absorption event clips, preserving hit sounds and other SFX.
+        foreach (AudioSource source in GetComponentsInChildren<AudioSource>(true))
+            if (source.clip != null && sounds.Contains(source.clip)) source.Stop();
+    }
+
+    private static void AddEventSounds(AnimatorClipInfo[] clips,
+        System.Collections.Generic.HashSet<AudioClip> sounds)
+    {
+        foreach (var clip in clips)
+            if (clip.clip != null)
+                foreach (AnimationEvent e in clip.clip.events)
+                    if (e.functionName == "PlayClip" && e.objectReferenceParameter is AudioClip sound)
+                        sounds.Add(sound);
     }
 
     private void Update()
@@ -627,6 +717,7 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
     {
         if (playerHealth != null &&
             !playerHealth.IsDead &&
+            playerHealth.CurrentHealth > 0 &&
             (paralysis == null || !paralysis.IsParalyzed))
         {
             RestoreControls();

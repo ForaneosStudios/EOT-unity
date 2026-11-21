@@ -4,96 +4,86 @@ using UnityEngine;
 public class PlayerSfx : MonoBehaviour
 {
     [SerializeField] private AudioSource source;
-
-    [Header("Duplicate Protection")]
-    [SerializeField, Min(0f)]
-    private float sameClipMinimumInterval = 0.12f;
-
-    private readonly Dictionary<AudioClip, float> nextAllowed =
-        new Dictionary<AudioClip, float>();
-
-    private bool warnedMissingSource;
+    [SerializeField, Min(0f)] private float sameClipMinimumInterval = 0.12f;
+    [SerializeField, Range(2, 12)] private int maximumVoices = 6;
+    private readonly Dictionary<AudioClip, float> nextAllowed = new Dictionary<AudioClip, float>();
+    private AudioSource[] voices;
+    private float[] started;
 
     private void Awake()
     {
+        if (source == null) source = GetComponent<AudioSource>();
         if (source == null)
-            source = GetComponent<AudioSource>();
+        {
+            GameObject channel = new GameObject("PlayerSfxChannel");
+            channel.transform.SetParent(transform, false);
+            source = channel.AddComponent<AudioSource>();
+            source.playOnAwake = false;
+            source.spatialBlend = 0f;
+        }
+        voices = new AudioSource[Mathf.Clamp(maximumVoices, 2, 12)];
+        started = new float[voices.Length];
+        voices[0] = source;
+        for (int i = 1; i < voices.Length; i++)
+        {
+            GameObject channel = new GameObject("PlayerSfxVoice" + i);
+            channel.transform.SetParent(source.transform, false);
+            voices[i] = channel.AddComponent<AudioSource>();
+        }
     }
 
+    // Animation Events retain the same public signature and clip references.
     public void PlayClip(AudioClip clip)
     {
-        if (clip == null)
+        if (clip == null || !isActiveAndEnabled || source == null || !source.isActiveAndEnabled)
             return;
-
-        if (source == null)
-        {
-            if (!warnedMissingSource)
-            {
-                Debug.LogWarning(
-                    "PlayerSfx: asigna Source en el Inspector.",
-                    this
-                );
-
-                warnedMissingSource = true;
-            }
-
-            return;
-        }
-
-        if (!source.isActiveAndEnabled)
-            return;
-
         float now = Time.unscaledTime;
-
-        // Limitar únicamente repeticiones del MISMO clip.
-        // Un sonido distinto puede reproducirse simultáneamente.
-        if (nextAllowed.TryGetValue(clip, out float nextTime) &&
-            now < nextTime)
+        if (nextAllowed.TryGetValue(clip, out float nextTime) && now < nextTime) return;
+        nextAllowed[clip] = now + sameClipMinimumInterval;
+        int selected = -1;
+        for (int i = 0; i < voices.Length; i++)
+            if (!voices[i].isPlaying) { selected = i; break; }
+        if (selected < 0)
         {
-            return;
+            selected = 0;
+            for (int i = 1; i < voices.Length; i++)
+                if (started[i] < started[selected]) selected = i;
         }
-
-        nextAllowed[clip] =
-            now + sameClipMinimumInterval;
-
-        source.PlayOneShot(clip);
-    }
-
-    [ContextMenu("Debug/Log Audio State")]
-    private void LogAudioState()
-    {
-        if (source == null)
+        AudioSource voice = voices[selected];
+        voice.Stop();
+        if (voice != source)
         {
-            Debug.LogWarning(
-                "PlayerSfx: Source no está asignado.",
-                this
-            );
-            return;
+            voice.outputAudioMixerGroup = source.outputAudioMixerGroup;
+            voice.volume = source.volume;
+            voice.pitch = source.pitch;
+            voice.mute = source.mute;
+            voice.priority = source.priority;
+            voice.spatialBlend = source.spatialBlend;
+            voice.ignoreListenerPause = source.ignoreListenerPause;
+            voice.ignoreListenerVolume = source.ignoreListenerVolume;
+            voice.rolloffMode = source.rolloffMode;
+            voice.minDistance = source.minDistance;
+            voice.maxDistance = source.maxDistance;
         }
-
-        string mixer = source.outputAudioMixerGroup != null
-            ? source.outputAudioMixerGroup.name
-            : "None";
-
-        Debug.Log(
-            "[PlayerSfx] " +
-            "ObjectActive=" + source.gameObject.activeInHierarchy +
-            " | SourceEnabled=" + source.enabled +
-            " | Mute=" + source.mute +
-            " | Volume=" + source.volume +
-            " | IsPlaying=" + source.isPlaying +
-            " | IsVirtual=" + source.isVirtual +
-            " | Priority=" + source.priority +
-            " | SpatialBlend=" + source.spatialBlend +
-            " | ListenerPause=" + AudioListener.pause +
-            " | ListenerVolume=" + AudioListener.volume +
-            " | Mixer=" + mixer,
-            this
-        );
+        voice.playOnAwake = false;
+        voice.loop = false;
+        voice.clip = clip;
+        started[selected] = now;
+        voice.Play();
     }
 
     private void OnDisable()
     {
         nextAllowed.Clear();
+        if (voices != null)
+            foreach (AudioSource voice in voices)
+                if (voice != null) voice.Stop();
+    }
+
+    private void OnDestroy()
+    {
+        if (voices == null) return;
+        for (int i = 1; i < voices.Length; i++)
+            if (voices[i] != null) Destroy(voices[i].gameObject);
     }
 }

@@ -135,10 +135,12 @@ public class PlayerAttack : MonoBehaviour
         new HashSet<BreakableDoor>();
 
     private PlayerUpgrades upgrades;
+    private Health health;
 
     private void Initialize()
     {
         upgrades = GetComponentInParent<PlayerUpgrades>();
+        health = GetComponentInParent<Health>();
 
         if (movement == null)
             movement = GetComponent<PlayerMovement>();
@@ -197,7 +199,10 @@ public class PlayerAttack : MonoBehaviour
         secondTriggerSent = false;
 
         if (animator != null)
+        {
+            animator.ResetTrigger(Attack1Trigger);
             animator.ResetTrigger(Attack2Trigger);
+        }
 
         if (attackVisual != null)
             attackVisual.SetActive(false);
@@ -211,6 +216,14 @@ public class PlayerAttack : MonoBehaviour
     private void Update()
     {
         if (controls == null) return;
+        if (Time.timeScale <= 0f) return;
+        if ((health != null && health.IsDead) || (movement != null && !movement.enabled)
+            || (knockable != null && knockable.IsStunned))
+        {
+            attackBufferedUntil = -1f;
+            if (currentStage != AttackStage.None) FinishCombo();
+            return;
+        }
 
         if (cooldownTimer > 0f)
         {
@@ -259,7 +272,8 @@ public class PlayerAttack : MonoBehaviour
     private void OnAttackPerformed(
         InputAction.CallbackContext context)
     {
-        if (movement == null || animator == null)
+        if (movement == null || animator == null || !movement.enabled
+            || Time.timeScale <= 0f || (health != null && health.IsDead))
             return;
 
         if (knockable != null && knockable.IsStunned)
@@ -362,7 +376,7 @@ public class PlayerAttack : MonoBehaviour
             // final del primer movimiento.
             if (secondQueued &&
                 !secondTriggerSent &&
-                progress >= comboTransitionTime &&
+                progress >= Mathf.Max(comboTransitionTime, attack1HitTime) &&
                 progress < 1f)
             {
                 animator.SetTrigger(Attack2Trigger);
@@ -547,7 +561,8 @@ public class PlayerAttack : MonoBehaviour
 
         animator.ResetTrigger(Attack2Trigger);
 
-        cooldownTimer = cooldown;
+        animator.ResetTrigger(Attack1Trigger);
+        cooldownTimer = Mathf.Max(0f, cooldown);
 
         // Keep a recent press valid through the recovery that just started.
         if (Time.time <= attackBufferedUntil)
