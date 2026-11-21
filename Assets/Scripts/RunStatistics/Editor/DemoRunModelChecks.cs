@@ -38,6 +38,18 @@ namespace Echoes.RunStatistics.Editor
             d=m.Snapshot();Require(d.status=="abandoned"&&!d.demoCompleted&&!d.firstFloorCompleted&&d.enemiesDefeated==1&&d.elapsedSeconds==50,"abandon / ignored props / timer freeze");
             m.Begin("reset","start","Chapter01");Require(m.Snapshot().enemiesDefeated==0&&m.Snapshot().soulsAbsorbed==0&&m.Snapshot().attempts==1,"new game resets counters");
             m.SetElapsed(double.NaN);m.SetElapsed(double.PositiveInfinity);m.SetElapsed(-3);Require(m.Snapshot().elapsedSeconds==0,"invalid durations rejected");
+            Require(RunStatisticsUploader.NextProgress(96,100,true,8,false)==100,"cumulative progress is clamped to the goal");
+            Require(RunStatisticsUploader.NextProgress(7,10,true,5,false)==10&&RunStatisticsUploader.NextProgress(3,10,true,4,false)==7,"cumulative uses the achievement's own goal");
+            Require(RunStatisticsUploader.NextProgress(40,0,true,0,false)==-1&&RunStatisticsUploader.NextProgress(100,100,true,5,true)==-1,"nothing to send when the run adds nothing or the goal is reached");
+            Require(RunStatisticsUploader.NextProgress(0,0,false,1,true)==100&&RunStatisticsUploader.NextProgress(0,0,false,1,false)==-1,"one-off achievement completes only when unlocked in the run");
+            Require(RunStatisticsUploader.NextProgress(0,500,true,999,false)==100,"never above 100 (backend limit)");
+            Require(System.Text.RegularExpressions.Regex.IsMatch(RunStatisticsUploader.IdempotencyKey("0123456789abcdef0123456789abcdef","defeat_100_enemies"),"^[A-Za-z0-9._:-]{8,128}$"),"idempotency key matches the backend pattern");
+            Require(RunStatisticsUploader.IdempotencyKey(new string('a',200),"x").Length==128&&RunStatisticsUploader.IdempotencyKey("r u/n","s").IndexOf(' ')<0,"idempotency key is trimmed and sanitized");
+            Require(!RunStatisticsUploader.IsFinal(UnityEngine.Networking.UnityWebRequest.Result.ConnectionError,0)&&!RunStatisticsUploader.IsFinal(UnityEngine.Networking.UnityWebRequest.Result.ProtocolError,409)
+                &&!RunStatisticsUploader.IsFinal(UnityEngine.Networking.UnityWebRequest.Result.ProtocolError,503)&&!RunStatisticsUploader.IsFinal(UnityEngine.Networking.UnityWebRequest.Result.ProtocolError,401)
+                &&RunStatisticsUploader.IsFinal(UnityEngine.Networking.UnityWebRequest.Result.ProtocolError,400),"offline / in-progress / server errors retry; bad requests are dropped");
+            string payload=Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes("{\"aud\":\"authenticated\",\"sub\":\"5f0c2b1e-1111-4a2b-9c3d-abcdefabcdef\"}")).TrimEnd('=').Replace('+','-').Replace('/','_');
+            Require(RunStatisticsUploader.TokenSub("h."+payload+".s")=="5f0c2b1e-1111-4a2b-9c3d-abcdefabcdef"&&RunStatisticsUploader.TokenSub("not-a-jwt")==null,"run owner read from the token's sub");
         }
         static void Require(bool condition,string message){if(!condition)throw new InvalidOperationException("Run statistics check failed: "+message);}
     }

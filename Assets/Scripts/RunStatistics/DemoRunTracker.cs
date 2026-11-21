@@ -1,5 +1,4 @@
 using System;
-using System.Diagnostics;
 using System.IO;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -8,17 +7,20 @@ namespace Echoes.RunStatistics
     [DefaultExecutionOrder(-10000), DisallowMultipleComponent]
     public sealed class DemoRunTracker : MonoBehaviour
     {
-        const string ConfigPath = "DemoRunStatisticsConfig";
+        internal const string ConfigPath = "DemoRunStatisticsConfig";
         static DemoRunTracker instance;
         public static event Action<DemoRunSnapshot> RunCompleted;
+        // Fires when a run stops for any reason (completed or abandoned); check status/endReason.
+        public static event Action<DemoRunSnapshot> RunEnded;
         public string LastExportPath { get; private set; }
         public bool IsRunning => model.IsRunning;
         readonly DemoRunModel model = new DemoRunModel();
-        readonly Stopwatch clock = new Stopwatch();
+        // Gameplay time only: frames with Time.timeScale == 0 (pause, death menu, loading, upgrades) are not counted.
+        double gameSeconds;
         DemoRunSettings settings;
         bool enteredGameplay, ownsSettings;
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void ResetStatics() { instance = null; RunCompleted = null; }
+        static void ResetStatics() { instance = null; RunCompleted = null; RunEnded = null; }
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
         static void Bootstrap() { Ensure(); }
         static DemoRunTracker Ensure()
@@ -45,7 +47,7 @@ namespace Echoes.RunStatistics
                 if (tracker.model.IsRunning) tracker.EndAbandoned("new_game_selected");
                 tracker.model.Begin(Guid.NewGuid().ToString("N"), Utc(), SceneManager.GetActiveScene().name);
                 tracker.enteredGameplay = tracker.InGameplay(SceneManager.GetActiveScene().name);
-                tracker.LastExportPath = null; tracker.clock.Restart();
+                tracker.LastExportPath = null; tracker.gameSeconds = 0;
             }
             catch (Exception e) { UnityEngine.Debug.LogWarning("Run statistics could not start: " + e.Message); }
         }
@@ -60,8 +62,13 @@ namespace Echoes.RunStatistics
         }
         bool InGameplay(string scene) => Contains(settings.gameplayScenes, scene);
         static bool Contains(string[] values, string value) => values != null && Array.Exists(values, s => s == value);
-        void Update() { SyncClock(); }
-        void SyncClock() { if (model.IsRunning) model.SetElapsed(clock.Elapsed.TotalSeconds); }
+        void Update()
+        {
+            // ponytail: frame capped at maximumDeltaTime so an alt-tab or hitch doesn't add its wall-clock gap.
+            if (model.IsRunning && Time.timeScale > 0f) gameSeconds += Math.Min(Time.unscaledDeltaTime, Time.maximumDeltaTime);
+            SyncClock();
+        }
+        void SyncClock() { if (model.IsRunning) model.SetElapsed(gameSeconds); }
         static DemoRunTracker ActiveFor(Component source)
         {
             var tracker = Ensure();
@@ -80,11 +87,8 @@ namespace Echoes.RunStatistics
                 if (!tracker.model.RecordDeath(kind, Utc())) return;
                 if (wasRunning && !tracker.model.IsRunning)
                 {
-                    tracker.clock.Stop();
                     if (tracker.settings.exportOnCompletion) tracker.Export();
-                    var handlers = RunCompleted;
-                    if (handlers != null) foreach (Action<DemoRunSnapshot> handler in handlers.GetInvocationList())
-                    { try { handler(tracker.model.Snapshot()); } catch (Exception e) { UnityEngine.Debug.LogException(e); } }
+                    tracker.Raise(RunCompleted); tracker.Raise(RunEnded);
                 }
             }
             catch (Exception e) { UnityEngine.Debug.LogWarning("Run statistics could not record this death: " + e.Message); }
@@ -147,7 +151,13 @@ namespace Echoes.RunStatistics
             catch (Exception e) { UnityEngine.Debug.LogWarning("Run statistics export failed: " + e.Message); return null; }
         }
         void EndAbandoned(string reason)
-        { SyncClock(); model.Abandon(Utc(), reason); clock.Stop(); if (settings.exportOnAbandon) Export(); }
+        { SyncClock(); model.Abandon(Utc(), reason); if (settings.exportOnAbandon) Export(); Raise(RunEnded); }
+        void Raise(Action<DemoRunSnapshot> handlers)
+        {
+            if (handlers == null) return;
+            foreach (Action<DemoRunSnapshot> handler in handlers.GetInvocationList())
+            { try { handler(model.Snapshot()); } catch (Exception e) { UnityEngine.Debug.LogException(e); } }
+        }
         void OnApplicationQuit() { if (model.IsRunning) EndAbandoned("application_quit"); }
         void OnDestroy()
         {
