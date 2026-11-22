@@ -34,6 +34,8 @@ namespace Echoes.RunStatistics
         public string supabaseUrl = "https://doiaokokvbkiqfrqgmha.supabase.co";
         [Tooltip("Publishable key (the PWA's VITE_SUPABASE_PUBLISHABLE_KEY). Public by design. Never a secret / service_role key.")]
         public string supabasePublishableKey = "sb_publishable_ydRvRMJoIAoKI8XT5K7i4Q_OSGWF8Ba";
+        [Tooltip("Web portal (PWA). The game opens its sign-up and password recovery pages.")]
+        public string portalUrl = "https://eot-pwa.vercel.app";
         // Production ids (Supabase achievements table, 2026-11-21). The last two are hidden, so they're matched by achId only.
         public AchievementLink[] achievementLinks = {
             new AchievementLink("escape_underground_prison", "7614a17f-7f28-4cf7-a9a9-2b4e5ddf0c6f", "Ascenso del espectro carmesí", false),

@@ -6,24 +6,21 @@ using Echoes.RunStatistics;
 using UnityEngine;
 using UnityEngine.Networking;
 
-// Sign-in / sign-up with the same accounts as the web portal (Supabase Auth + EOT-backend profile).
-// Logic only, no UI. Every call answers exactly once through `done` (on the main thread):
-//   GameAuth.SignIn(email, password, done)
-//   GameAuth.Register(username, email, password, confirmation, done)   username and email must be unique
-//   GameAuth.CheckUsername(username, done)                             live check, e.g. when leaving the field
-//   GameAuth.RequestPasswordReset(email, done)                         emails the portal's reset link
+// Game sign-in with the player's web-portal account (Supabase Auth + EOT-backend profile). Logic only, no UI.
+// Sign-up and password recovery live in the PWA; the game only opens those pages.
+//   GameAuth.SignIn(email, password, done)   done gets a Result exactly once, on the main thread
 //   GameAuth.SignOut()
-//   GameAuth.ValidateUsername / ValidateEmail / ValidatePassword       instant field errors (null = valid)
+//   GameAuth.OpenRegisterPage() / GameAuth.OpenForgotPasswordPage()
+//   GameAuth.ValidateEmail(email)            instant field error (null = valid)
 // State: SignedIn, Username, Email, Busy; Changed fires whenever any of them changes.
 // The access token goes to PlayerSession and is refreshed before it expires. The session is kept in PlayerPrefs,
 // so the player stays signed in between launches, offline too (finished runs queue until there is a connection).
-// Rules mirror the PWA (registerPage.jsx, passwordRules.js); Supabase and the backend enforce them again.
 public sealed class GameAuth : MonoBehaviour
 {
     public sealed class Result
     {
         public bool ok;
-        public string field;   // "username" | "email" | "password" | "confirmation" | null = the whole form
+        public string field;   // "email" | "password" | null = the whole form
         public string message; // Spanish, ready to show
         public static Result Ok(string message = null) => new Result {ok = true, message = message};
         public static Result Fail(string field, string message) => new Result {field = field, message = message};
@@ -35,11 +32,10 @@ public sealed class GameAuth : MonoBehaviour
     public static string Email { get; private set; }
     public static event Action Changed;
 
-    public const string PasswordHelp = "Mínimo 8 caracteres, con una mayúscula y un número.";
-    const string Offline = "Sin conexión. Necesitas internet para continuar.";
+    const string Offline = "Sin conexión. Necesitas internet para iniciar sesión.";
     const string AccessKey = "eot.auth.access", RefreshKey = "eot.auth.refresh", UserKey = "eot.auth.username", EmailKey = "eot.auth.email";
     static readonly Regex EmailPattern = new Regex(@"^[^\s@]+@[^\s@]+\.[^\s@]+$");
-    static readonly Regex UsernamePattern = new Regex("^[a-zA-Z0-9_]+$");
+    static readonly Regex UsernamePattern = new Regex("^[a-zA-Z0-9_]{4,50}$"); // backend CreateProfileRequest
     static GameAuth instance;
 
     DemoRunSettings settings;
@@ -47,15 +43,12 @@ public sealed class GameAuth : MonoBehaviour
 
     [Serializable] sealed class Metadata { public string username; }
     [Serializable] sealed class Credentials { public string email, password; }
-    [Serializable] sealed class SignUpBody { public string email, password; public Metadata data; }
     [Serializable] sealed class RefreshBody { public string refresh_token; }
-    [Serializable] sealed class EmailBody { public string email; }
     [Serializable] sealed class ProfileBody { public string username; }
     [Serializable] sealed class AuthUser { public string email; public Metadata user_metadata; }
     [Serializable] sealed class TokenResponse { public string access_token, refresh_token; public int expires_in; public AuthUser user; }
     [Serializable] sealed class AuthError { public string error_code, error; }
     [Serializable] sealed class Profile { public string username; }
-    [Serializable] sealed class Availability { public bool available; }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     static void ResetStatics() { instance = null; Busy = false; Username = Email = null; Changed = null; }
@@ -84,28 +77,11 @@ public sealed class GameAuth : MonoBehaviour
 
     // ---------- Public API ----------
 
-    public static string ValidateUsername(string username)
-    {
-        username = (username ?? "").Trim();
-        if (username.Length == 0) return "El nombre de usuario es obligatorio.";
-        if (username.Length < 4) return "Debe tener al menos 4 caracteres.";
-        if (username.Length > 50) return "No puede superar 50 caracteres.";
-        return UsernamePattern.IsMatch(username) ? null : "Solo letras, números y guion bajo.";
-    }
-
     public static string ValidateEmail(string email)
     {
         email = (email ?? "").Trim();
         if (email.Length == 0) return "El correo electrónico es obligatorio.";
         return EmailPattern.IsMatch(email) ? null : "Introduce un correo válido.";
-    }
-
-    public static string ValidatePassword(string password)
-    {
-        if (string.IsNullOrEmpty(password)) return "La contraseña es obligatoria.";
-        if (password.Length < 8) return "Debe tener al menos 8 caracteres.";
-        if (password.Length > 72) return "No puede superar 72 caracteres.";
-        return Regex.IsMatch(password, "[A-Z]") && Regex.IsMatch(password, "[0-9]") ? null : "Incluye al menos una mayúscula y un número.";
     }
 
     public static void SignIn(string email, string password, Action<Result> done)
@@ -114,39 +90,9 @@ public sealed class GameAuth : MonoBehaviour
         string error = ValidateEmail(email);
         if (error != null) { Answer(done, Result.Fail("email", error)); return; }
         if (string.IsNullOrEmpty(password)) { Answer(done, Result.Fail("password", "La contraseña es obligatoria.")); return; }
-        Run(done, i => i.SignInRoutine(email, password, done));
-    }
-
-    public static void Register(string username, string email, string password, string confirmation, Action<Result> done)
-    {
-        username = (username ?? "").Trim();
-        email = (email ?? "").Trim();
-        Result invalid = ValidateUsername(username) is string u ? Result.Fail("username", u)
-            : ValidateEmail(email) is string e ? Result.Fail("email", e)
-            : ValidatePassword(password) is string p ? Result.Fail("password", p)
-            : string.IsNullOrEmpty(confirmation) ? Result.Fail("confirmation", "Confirma tu contraseña.")
-            : confirmation != password ? Result.Fail("confirmation", "Las contraseñas no coinciden.")
-            : null;
-        if (invalid != null) { Answer(done, invalid); return; }
-        Run(done, i => i.RegisterRoutine(username, email, password, done));
-    }
-
-    // Doesn't set Busy: it can run while the player is still typing.
-    public static void CheckUsername(string username, Action<Result> done)
-    {
-        username = (username ?? "").Trim();
-        string error = ValidateUsername(username);
-        if (error != null) { Answer(done, Result.Fail("username", error)); return; }
         if (instance == null) { Answer(done, Result.Fail(null, "El sistema de sesión no está listo.")); return; }
-        instance.StartCoroutine(instance.CheckUsernameRoutine(username, done));
-    }
-
-    public static void RequestPasswordReset(string email, Action<Result> done)
-    {
-        email = (email ?? "").Trim();
-        string error = ValidateEmail(email);
-        if (error != null) { Answer(done, Result.Fail("email", error)); return; }
-        Run(done, i => i.PasswordResetRoutine(email, done));
+        if (Busy) { Answer(done, Result.Fail(null, "Espera a que termine el inicio de sesión.")); return; }
+        instance.StartCoroutine(instance.SignInRoutine(email, password, done));
     }
 
     public static void SignOut()
@@ -159,86 +105,37 @@ public sealed class GameAuth : MonoBehaviour
             instance.StartCoroutine(Send(instance.AuthRequest(auth + "/logout?scope=local", "{}", token)));
     }
 
+    public static void OpenRegisterPage() => OpenPortal("/register");
+    public static void OpenForgotPasswordPage() => OpenPortal("/auth/forgot-password");
+
     // ---------- Flows ----------
 
-    static void Run(Action<Result> done, Func<GameAuth, IEnumerator> routine)
+    static void OpenPortal(string path)
     {
-        if (instance == null) { Answer(done, Result.Fail(null, "El sistema de sesión no está listo.")); return; }
-        if (Busy) { Answer(done, Result.Fail(null, "Espera a que termine la operación anterior.")); return; }
-        instance.StartCoroutine(instance.Guarded(routine(instance)));
-    }
-
-    IEnumerator Guarded(IEnumerator routine)
-    {
-        Busy = true; Changed?.Invoke();
-        try { yield return routine; }
-        finally { Busy = false; Changed?.Invoke(); }
+        string url = instance != null ? (instance.settings.portalUrl ?? "").Trim().TrimEnd('/') : "";
+        if (Uri.TryCreate(url, UriKind.Absolute, out _)) Application.OpenURL(url + path);
+        else Debug.LogWarning("GameAuth: portalUrl is not set in DemoRunStatisticsConfig.");
     }
 
     IEnumerator SignInRoutine(string email, string password, Action<Result> done)
     {
         if (!AuthBase(out string auth)) { Answer(done, NotConfigured()); yield break; }
-        using (var req = AuthRequest(auth + "/token?grant_type=password", JsonUtility.ToJson(new Credentials {email = email, password = password}), null))
+        Busy = true; Changed?.Invoke();
+        try
         {
-            yield return req.SendWebRequest();
-            if (req.result != UnityWebRequest.Result.Success) { Answer(done, AuthFailure(req)); yield break; }
-            yield return Apply(req.downloadHandler.text, done);
-        }
-    }
-
-    IEnumerator RegisterRoutine(string username, string email, string password, Action<Result> done)
-    {
-        if (!AuthBase(out string auth)) { Answer(done, NotConfigured()); yield break; }
-        Result available = null;
-        yield return CheckUsernameRoutine(username, r => available = r);
-        if (!available.ok) { Answer(done, available); yield break; }
-
-        // Supabase rejects a registered email; the username travels as metadata and becomes the profile below.
-        var body = new SignUpBody {email = email, password = password, data = new Metadata {username = username}};
-        using (var req = AuthRequest(auth + "/signup", JsonUtility.ToJson(body), null))
-        {
-            yield return req.SendWebRequest();
-            if (req.result != UnityWebRequest.Result.Success) { Answer(done, AuthFailure(req)); yield break; }
-            TokenResponse t = Parse<TokenResponse>(req.downloadHandler.text);
-            if (string.IsNullOrEmpty(t?.access_token))
+            using (var req = AuthRequest(auth + "/token?grant_type=password", JsonUtility.ToJson(new Credentials {email = email, password = password}), null))
             {
-                // Email confirmation is on: the profile is created on the first sign-in after confirming.
-                Answer(done, Result.Ok("Te enviamos un correo para confirmar tu cuenta. Confírmala y luego inicia sesión."));
-                yield break;
+                yield return req.SendWebRequest();
+                if (req.result != UnityWebRequest.Result.Success) { Answer(done, SignInFailure(req)); yield break; }
+                yield return Apply(req.downloadHandler.text, done);
             }
-            yield return Apply(req.downloadHandler.text, done);
         }
+        finally { Busy = false; Changed?.Invoke(); }
     }
 
-    IEnumerator CheckUsernameRoutine(string username, Action<Result> done)
-    {
-        if (!ApiBase(out string api)) { Answer(done, NotConfigured()); yield break; }
-        using (var req = UnityWebRequest.Get(api + "/users/availability?username=" + UnityWebRequest.EscapeURL(username)))
-        {
-            req.timeout = 60; // Render free-tier cold start
-            yield return req.SendWebRequest();
-            if (req.result != UnityWebRequest.Result.Success) { Answer(done, Result.Fail(null, ServerMessage(req))); yield break; }
-            Availability a = Parse<Availability>(req.downloadHandler.text);
-            Answer(done, a == null ? Result.Fail(null, "Respuesta inesperada del servidor.")
-                : a.available ? Result.Ok() : Result.Fail("username", "Este nombre de usuario ya está en uso."));
-        }
-    }
-
-    IEnumerator PasswordResetRoutine(string email, Action<Result> done)
-    {
-        if (!ApiBase(out string api)) { Answer(done, NotConfigured()); yield break; }
-        using (var req = BackendRequest("POST", api + "/auth/password-reset/request", JsonUtility.ToJson(new EmailBody {email = email}), null))
-        {
-            yield return req.SendWebRequest();
-            // Same answer whether or not the email exists, like the portal.
-            Answer(done, req.result == UnityWebRequest.Result.Success
-                ? Result.Ok("Si el correo está registrado, te enviamos un enlace para restablecer tu contraseña.")
-                : Result.Fail(null, ServerMessage(req)));
-        }
-    }
-
-    // Stores the new session and makes sure the backend profile exists (created from the sign-up username, like
-    // the portal's loadProfile). done == null for background refreshes.
+    // Stores the new session and makes sure the backend profile exists. Accounts made in the PWA already have one;
+    // if not (e.g. email confirmed later) it's created from the sign-up username, like the PWA's loadProfile.
+    // done == null for background refreshes.
     IEnumerator Apply(string json, Action<Result> done)
     {
         TokenResponse t = Parse<TokenResponse>(json);
@@ -264,10 +161,10 @@ public sealed class GameAuth : MonoBehaviour
                 else if (me.responseCode == 403)
                 {
                     string wanted = t.user?.user_metadata?.username?.Trim();
-                    if (ValidateUsername(wanted) != null)
+                    if (string.IsNullOrEmpty(wanted) || !UsernamePattern.IsMatch(wanted))
                     {
                         Clear();
-                        Answer(done, Result.Fail(null, "La cuenta no tiene un nombre de usuario válido para crear su perfil. Contacta a soporte."));
+                        Answer(done, Result.Fail(null, "Tu cuenta aún no tiene perfil. Inicia sesión una vez en el portal web y vuelve a intentarlo."));
                         yield break;
                     }
                     using (var create = BackendRequest("POST", api + "/users/me/profile", JsonUtility.ToJson(new ProfileBody {username = wanted}), t.access_token))
@@ -277,7 +174,7 @@ public sealed class GameAuth : MonoBehaviour
                         else if (create.responseCode == 409)
                         {
                             Clear();
-                            Answer(done, Result.Fail("username", "El nombre de usuario o el correo ya pertenecen a otra cuenta."));
+                            Answer(done, Result.Fail(null, "Tu nombre de usuario o correo ya pertenece a otra cuenta. Revísalo en el portal web."));
                             yield break;
                         }
                         // Offline / server down: stay signed in, the next sign-in or refresh retries the profile.
@@ -337,29 +234,20 @@ public sealed class GameAuth : MonoBehaviour
     public static bool IsSessionRejected(long code, string errorCode) =>
         code == 401 || code == 403 || code == 400 && errorCode != "over_request_rate_limit";
 
-    public static Result AuthFailure(long code, string errorCode)
+    public static Result SignInFailure(long code, string errorCode)
     {
         if (code == 0) return Result.Fail(null, Offline);
         switch (errorCode)
         {
             case "invalid_credentials": case "invalid_grant": return Result.Fail(null, "Correo o contraseña incorrectos.");
             case "email_not_confirmed": return Result.Fail("email", "Confirma tu correo desde el enlace que te enviamos antes de iniciar sesión.");
-            case "user_already_exists": case "email_exists": return Result.Fail("email", "Este correo ya está registrado.");
-            case "weak_password": return Result.Fail("password", PasswordHelp);
-            case "email_address_invalid": return Result.Fail("email", "Introduce un correo válido.");
-            case "over_request_rate_limit": case "over_email_send_rate_limit": return Result.Fail(null, "Demasiados intentos. Espera un momento.");
-            case "signup_disabled": return Result.Fail(null, "El registro está deshabilitado por ahora.");
+            case "over_request_rate_limit": return Result.Fail(null, "Demasiados intentos. Espera un momento.");
         }
-        return Result.Fail(null, code >= 500 ? "El servidor de sesión no responde. Inténtalo más tarde." : "No se pudo completar la operación.");
+        return Result.Fail(null, code >= 500 ? "El servidor de sesión no responde. Inténtalo más tarde." : "No se pudo iniciar sesión.");
     }
 
-    static Result AuthFailure(UnityWebRequest req) =>
-        AuthFailure(req.result == UnityWebRequest.Result.ConnectionError ? 0 : req.responseCode, ErrorCode(req));
-
-    static string ServerMessage(UnityWebRequest req) =>
-        req.result == UnityWebRequest.Result.ConnectionError ? Offline
-        : req.responseCode == 429 ? "Demasiados intentos. Espera un momento."
-        : "El servidor no responde. Inténtalo más tarde.";
+    static Result SignInFailure(UnityWebRequest req) =>
+        SignInFailure(req.result == UnityWebRequest.Result.ConnectionError ? 0 : req.responseCode, ErrorCode(req));
 
     static Result NotConfigured() => Result.Fail(null, "Falta configurar el servidor en DemoRunStatisticsConfig.");
 
