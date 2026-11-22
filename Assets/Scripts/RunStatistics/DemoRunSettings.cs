@@ -28,6 +28,12 @@ namespace Echoes.RunStatistics
         [Header("Upload to EOT-backend")]
         [Tooltip("Base URL including /api/v1. Empty = runs stay queued locally.")]
         public string apiBaseUrl = "https://eot-backend.onrender.com/api/v1";
+
+        [Header("Login (Supabase Auth, same project as the web portal)")]
+        [Tooltip("Project URL, e.g. https://xxxx.supabase.co (the PWA's VITE_SUPABASE_URL).")]
+        public string supabaseUrl = "https://doiaokokvbkiqfrqgmha.supabase.co";
+        [Tooltip("Publishable key (the PWA's VITE_SUPABASE_PUBLISHABLE_KEY). Public by design. Never a secret / service_role key.")]
+        public string supabasePublishableKey = "sb_publishable_ydRvRMJoIAoKI8XT5K7i4Q_OSGWF8Ba";
         // Production ids (Supabase achievements table, 2026-11-21). The last two are hidden, so they're matched by achId only.
         public AchievementLink[] achievementLinks = {
             new AchievementLink("escape_underground_prison", "7614a17f-7f28-4cf7-a9a9-2b4e5ddf0c6f", "Ascenso del espectro carmesí", false),
