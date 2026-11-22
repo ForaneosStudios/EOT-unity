@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6495790933180038756
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6799504146070269543}
+  - component: {fileID: 3204597362750036647}
+  - component: {fileID: 2719631851521401668}
+  m_Layer: 0
+  m_Name: Llorona_Wave
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6799504146070269543
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6495790933180038756}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3204597362750036647
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6495790933180038756}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 10ed12e06cd8a83448b0aa7f857d3f07, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 2.56, y: 2.56}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!114 &2719631851521401668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6495790933180038756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec389edb1634165468bfb634d81258b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonicWave
+  frames:
+  - {fileID: 21300000, guid: 10ed12e06cd8a83448b0aa7f857d3f07, type: 3}
+  - {fileID: 21300000, guid: d4387c2821fbe294c93b67100e561b25, type: 3}
+  - {fileID: 21300000, guid: 12c3dd054a8e86b4982741c2ca93c873, type: 3}
+  - {fileID: 21300000, guid: fbf9a500f2ac21245918a03c663921c0, type: 3}
+  - {fileID: 21300000, guid: 3dcd48680da589f41b6fb4b40c2bc3ea, type: 3}
+  - {fileID: 21300000, guid: 95f673aaa2e929548b6614b03efcc9a7, type: 3}
+  - {fileID: 21300000, guid: fb387123c676e0d4c8f06e24bcabd0f4, type: 3}
+  - {fileID: 21300000, guid: 2db3f8aac50083c4ca0b0e800e23e6e7, type: 3}
+  - {fileID: 21300000, guid: fbeb313a7eefce542aa4af1cbc2279e6, type: 3}
+  - {fileID: 21300000, guid: 9bd27a87e28f00841b7df062357351ad, type: 3}
+  - {fileID: 21300000, guid: cb3c8e7d59405f1419cdb81c20c1d3fb, type: 3}
+  - {fileID: 21300000, guid: 95aed7658dddc1f41a54c1f18e989595, type: 3}
+  - {fileID: 21300000, guid: 41ad60289945cd8469983fcb05034e89, type: 3}
+  - {fileID: 21300000, guid: 42803129c9393614c9b47e30f56b0852, type: 3}
+  - {fileID: 21300000, guid: 06262cfad6b8fc64fa568ced41bb4a62, type: 3}
+  - {fileID: 21300000, guid: beab72c3776459c439338ccf939337cc, type: 3}
+  framesPerSecond: 20
+  waveMaterial: {fileID: 2100000, guid: d144183da105a0240aad9cd097ff4cbf, type: 2}
+  speed: 5
+  lifetime: 1.8
+  hitRadius: 0.4
+  playerLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 1088
+  damage: 1
+  dodgeDuringDash: 1
+  paralysisChance: 0.35
+  paralysisDuration: 0.65

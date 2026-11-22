@@ -177,6 +177,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  cancelReturnState: Base Layer.MVP_Idle
 --- !u!114 &912971109333343592
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -228,6 +229,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSfx
   source: {fileID: 0}
   sameClipMinimumInterval: 0.12
+  maximumVoices: 6
 --- !u!1 &896840260864766858
 GameObject:
   m_ObjectHideFlags: 0
@@ -742,8 +744,10 @@ MonoBehaviour:
     m_Bits: 1024
   attackOffset: {x: 1.393358, y: 0.9118676}
   attackRadius: 0.8
-  attack2Offset: {x: 0.7914548, y: 0.9050634}
+  attack2Offset: {x: 1.393358, y: 0.9118676}
   attack2Radius: 1
+  matchFirstAttackReach: 1
+  attack2ActiveWindow: 0.14
   horizontalForce: 6
   verticalForce: 4
   attackVisual: {fileID: 0}

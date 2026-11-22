@@ -10,10 +10,13 @@ public sealed class RuptureEcho : MonoBehaviour
     private const float FarthestEdge = 0.45f;
     private const float GroundLine = 0.25f;
 
+    [Header("Effect Visibility")]
+    [SerializeField] private Material effectMaterial;
+
     [SerializeField] private Sprite[] frames;
     [SerializeField] private LayerMask enemyLayers;
-    [SerializeField, Min(0.05f)] private float duration = 0.54f;
-    [SerializeField, Min(0.1f)] private float reachPerSide = 3.5f;
+    [SerializeField, Min(0.05f)] private float duration = 0.85f;
+    [SerializeField, Min(0.1f)] private float reachPerSide = 5f;
     [SerializeField, Min(0.01f)] private float hitRadius = 0.4f;
     [SerializeField, Min(0f)] private float hitCenterHeight = 0.35f;
     [SerializeField, Min(1)] private int damage = 1;
@@ -61,6 +64,7 @@ public sealed class RuptureEcho : MonoBehaviour
         transform.position = groundOrigin - new Vector3(localOrigin.x * scale.x, localOrigin.y * scale.y, 0f);
 
         visual.sprite = first;
+        PlayerAbilityVisual2D.Prepare(visual, source, effectMaterial);
         active = true;
         foreach (Collider2D collider in Physics2D.OverlapCircleAll(hitOrigin, hitRadius, enemyLayers))
             Hit(collider, collider.bounds.center.x < hitOrigin.x ? -1 : 1);
@@ -102,8 +106,10 @@ public sealed class RuptureEcho : MonoBehaviour
     private void Hit(Collider2D collider, int direction)
     {
         Health target = collider.GetComponentInParent<Health>();
-        if (target == null || target == owner || target.IsDead || !hitTargets.Add(target)) return;
-        if (target.TakeDamage(damage) && !target.IsDead && knockbackForce > 0f)
+        if (target == null || target == owner || target.IsDead || hitTargets.Contains(target)) return;
+        if (!target.TakeDamage(damage)) return;
+        hitTargets.Add(target);
+        if (!target.IsDead && knockbackForce > 0f)
             target.GetComponent<Knockable>()?.Knockback(direction, knockbackForce, 0f);
     }
 }

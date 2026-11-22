@@ -492,15 +492,18 @@ MonoBehaviour:
   patrolPauseDuration: 1
   player: {fileID: 0}
   chaseSpeed: 3
-  detectionRange: 5
-  loseRange: 7
-  verticalTolerance: 1.5
+  detectionRange: 8
+  loseRange: 10
+  verticalTolerance: 8
   stopDistance: 1
   wavePrefab: {fileID: 2719631851521401668, guid: 4b7047c4149799f489fa39e18264b634, type: 3}
   waveSpawn: {fileID: 8881320291246105833}
-  attackRange: 4
+  attackRange: 8
   attackCooldown: 2.5
-  waveReleaseTime: 0.35
+  waveReleaseTime: 0.55
+  aimAtPlayer: 1
+  showAimIndicator: 1
+  aimWarningSeconds: 0.6
   hitAlertDuration: 3
   groundLayer:
     serializedVersion: 2

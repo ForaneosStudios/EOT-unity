@@ -59,7 +59,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: ffed05909bf208a4189bd4cc949b28ae, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -105,6 +105,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1f3229379c46b64aa117ef8eba73838, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RuptureEcho
+  effectMaterial: {fileID: 2100000, guid: ffed05909bf208a4189bd4cc949b28ae, type: 2}
   frames:
   - {fileID: 21300000, guid: 2d85949668973274c821b74d8a8a844b, type: 3}
   - {fileID: 21300000, guid: 0879aef392cf2684ab9147ece820939c, type: 3}
@@ -115,8 +116,8 @@ MonoBehaviour:
   enemyLayers:
     serializedVersion: 2
     m_Bits: 1280
-  duration: 0.54
-  reachPerSide: 3.5
+  duration: 0.85
+  reachPerSide: 5
   hitRadius: 0.4
   hitCenterHeight: 0.35
   damage: 2

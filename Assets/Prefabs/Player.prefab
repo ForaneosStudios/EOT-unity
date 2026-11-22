@@ -211,7 +211,9 @@ MonoBehaviour:
   moveSpeed: 8
   acceleration: 80
   deceleration: 100
+  runSpeed: 8
   jumpForce: 14
+  doubleJumpForce: 12
   jumpCutMultiplier: 0.5
   coyoteTime: 0.1
   jumpBufferTime: 0.1
@@ -223,6 +225,9 @@ MonoBehaviour:
     m_Bits: 64
   visual: {fileID: 9007597253114831248}
   knockable: {fileID: 2916071255008379439}
+  animator: {fileID: 0}
+  playerAttack: {fileID: 0}
+  debugJump: 1
 --- !u!114 &5149163662477509916
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -239,6 +244,8 @@ MonoBehaviour:
   invulnerabilityDuration: 0.8
   blinkInterval: 0.1
   blinkRenderers: []
+  damageAudioSource: {fileID: 0}
+  damageSound: {fileID: 0}
 --- !u!114 &2916071255008379439
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -266,17 +273,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
   damage: 1
   cooldown: 0.35
-  attackOffset: {x: 0.8, y: 0.9}
-  attackRadius: 0.6
+  attackInputBuffer: 0.25
   enemyLayers:
     serializedVersion: 2
     m_Bits: 256
+  breakableLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  attackOffset: {x: 0.8, y: 0.9}
+  attackRadius: 0.6
+  attack2Offset: {x: 0.8, y: 0.9}
+  attack2Radius: 0.6
+  matchFirstAttackReach: 1
+  attack2ActiveWindow: 0.14
   horizontalForce: 6
   verticalForce: 4
   attackVisual: {fileID: 5307453515110728920}
   visualDuration: 0.15
   movement: {fileID: 2123853446184797687}
   knockable: {fileID: 2916071255008379439}
+  animator: {fileID: 0}
+  attack1HitTime: 0.5
+  attack2HitTime: 0.5
+  comboTransitionTime: 0.75
+  comboInputLimit: 0.9
 --- !u!114 &8569682730013114674
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -295,6 +315,15 @@ MonoBehaviour:
   disableWhileDead:
   - {fileID: 2123853446184797687}
   - {fileID: 3265534562564610396}
+  playerAnimator: {fileID: 0}
+  deathState: Base Layer.Player_Death
+  idleState: Base Layer.MVP_Idle
+  deathAnimationTimeout: 5
+  deathMenu: {fileID: 0}
+  restartButton: {fileID: 0}
+  exitButton: {fileID: 0}
+  menuSceneName: Menu
+  deathMenuAudio: {fileID: 0}
 --- !u!1 &4264496797319337734
 GameObject:
   m_ObjectHideFlags: 0

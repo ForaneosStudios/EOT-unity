@@ -24,6 +24,9 @@ public class PlayerAttack : MonoBehaviour
         new Vector2(0.8f, 0.9f);
     [SerializeField, Min(0f)] private float attack2Radius = 0.6f;
 
+    [SerializeField] private bool matchFirstAttackReach = true;
+    [SerializeField, Range(0f, .3f)] private float attack2ActiveWindow = .14f;
+
     [Header("Knockback")]
     [SerializeField] private float horizontalForce = 6f;
     [SerializeField] private float verticalForce = 4f;
@@ -447,15 +450,19 @@ public class PlayerAttack : MonoBehaviour
 
             float progress = state.normalizedTime;
 
-            // Segundo golpe independiente.
-            // Puede volver a dañar al mismo
-            // enemigo que recibio el primero.
-            if (!secondHitApplied &&
-                progress >= attack2HitTime)
+            // A short contact window, with one successful hit per target/swing.
+            if (progress >= attack2HitTime && (!secondHitApplied || progress <= attack2HitTime + attack2ActiveWindow))
             {
-                secondHitApplied = true;
-                ApplyDamage(attack2Offset, attack2Radius);
-                ShowVisual();
+                if (!secondHitApplied)
+                {
+                    secondHitApplied = true;
+                    hitTargets.Clear(); hitDoors.Clear();
+                    ShowVisual();
+                }
+                Vector2 offset = matchFirstAttackReach
+                    ? new Vector2(Mathf.Max(Mathf.Abs(attackOffset.x), Mathf.Abs(attack2Offset.x)), attackOffset.y) : attack2Offset;
+                float radius = matchFirstAttackReach ? Mathf.Max(attackRadius, attack2Radius) : attack2Radius;
+                ApplyDamage(offset, radius, true);
             }
 
             if (progress >= 1f)
@@ -477,7 +484,7 @@ public class PlayerAttack : MonoBehaviour
     // DAÑO Y EMPUJE
     // =====================================
 
-    private void ApplyDamage(Vector2 offset, float radius)
+    private void ApplyDamage(Vector2 offset, float radius, bool keepSwingTargets = false)
     {
         int direction = movement.FacingDirection;
 
@@ -491,7 +498,7 @@ public class PlayerAttack : MonoBehaviour
 
         // Evita duplicar daño por varios
         // colliders del mismo enemigo.
-        hitTargets.Clear();
+        if (!keepSwingTargets) hitTargets.Clear();
         int hitDamage = damage + (upgrades != null ? upgrades.AttackBonus : 0);
 
         foreach (Collider2D hit in hits)
@@ -500,15 +507,17 @@ public class PlayerAttack : MonoBehaviour
                 hit.GetComponentInParent<Health>();
 
             if (targetHealth == null ||
-                !hitTargets.Add(targetHealth))
+                hitTargets.Contains(targetHealth))
             {
                 continue;
             }
 
             if (!targetHealth.TakeDamage(hitDamage))
                 continue;
+            hitTargets.Add(targetHealth);
 
             hit.GetComponentInParent<EnemyPatrol>()?.AlertFromHit(transform);
+            hit.GetComponentInParent<LloronaPatrol>()?.AlertFromHit(transform);
 
             Knockable targetKnockable =
                 targetHealth.GetComponent<Knockable>();
@@ -533,7 +542,7 @@ public class PlayerAttack : MonoBehaviour
                 breakableLayers
             );
 
-            hitDoors.Clear();
+            if (!keepSwingTargets) hitDoors.Clear();
             foreach (Collider2D hit in doorHits)
             {
                 BreakableDoor door = hit.GetComponentInParent<BreakableDoor>();
@@ -626,8 +635,8 @@ public class PlayerAttack : MonoBehaviour
 
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(
-            GetAttackCenter(direction, attack2Offset),
-            attack2Radius
+            GetAttackCenter(direction, matchFirstAttackReach ? new Vector2(Mathf.Max(Mathf.Abs(attackOffset.x), Mathf.Abs(attack2Offset.x)), attackOffset.y) : attack2Offset),
+            matchFirstAttackReach ? Mathf.Max(attackRadius, attack2Radius) : attack2Radius
         );
     }
 }

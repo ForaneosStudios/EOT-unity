@@ -19,6 +19,18 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
     [SerializeField] private string absorbState = "Base Layer.Player_AbsorbSoul";
     [SerializeField] private string failedAbsorbState;
 
+    [Header("Absorption Timing")]
+    [Tooltip("Target duration in seconds for the absorption animation only.")]
+    [SerializeField, Min(0.2f)] private float absorptionDuration = 1.2f;
+
+    [Header("Ability Uses")]
+    [SerializeField, Min(0)] private int failedAbsorptionUseLoss = 3;
+
+    private const string AbsorptionSpeedParameter = "SoulAbsorptionSpeed";
+    private float savedAnimatorSpeed;
+    private bool ownsAnimatorSpeed;
+    private bool absorptionSpeedAdjusted;
+
     [Header("UI")]
     [SerializeField] private GameObject promptPanel;
     [SerializeField] private TMP_Text promptText;
@@ -171,6 +183,7 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
              (animator.IsInTransition(0) && animator.GetNextAnimatorStateInfo(0).fullPathHash == activeState));
 
         if (wasAbsorbing) StopAbsorptionSounds();
+        RestoreAbsorptionSpeed();
         // Clear this first: a late FinishAbsorption event cannot award the soul.
         absorbing = false;
         promptSoul = null;
@@ -309,9 +322,8 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         }
         else
         {
-            promptText.text = RemainingUses > 0
-                ? $"¿Absorber el alma?\nPerderás {EquippedAbility} y sus {RemainingUses} usos aunque falle el intento."
-                : "¿Absorber el alma?";
+            promptText.text =
+                "¿Absorber esta alma?\nPodrías obtener su poder… o perder parte del tuyo.";
         }
 
         SetPromptVisible(true);
@@ -544,6 +556,19 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         startedAt = Time.time;
 
         SetPromptVisible(false);
+        ownsAnimatorSpeed = false;
+        foreach (AnimatorControllerParameter parameter in animator.parameters)
+        {
+            if (parameter.name == AbsorptionSpeedParameter &&
+                parameter.type == AnimatorControllerParameterType.Float)
+            {
+                savedAnimatorSpeed = animator.GetFloat(AbsorptionSpeedParameter);
+                animator.SetFloat(AbsorptionSpeedParameter, 1f);
+                ownsAnimatorSpeed = true;
+                break;
+            }
+        }
+        absorptionSpeedAdjusted = false;
         animator.Play(activeState, 0, 0f);
     }
 
@@ -572,7 +597,9 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         if (pending == null ||
             playerHealth == null ||
             playerHealth.IsDead ||
-            (paralysis != null && paralysis.IsParalyzed))
+            animator == null || !animator.isActiveAndEnabled ||
+            (paralysis != null && paralysis.IsParalyzed) ||
+            (knockable != null && knockable.IsStunned))
         {
             AbortAbsorption();
             return;
@@ -584,22 +611,33 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         if (state.fullPathHash == activeState)
         {
             stateEntered = true;
+            if (!absorptionSpeedAdjusted)
+            {
+                // The editor tool binds this multiplier only to the two absorption states.
+                // Global Animator.speed remains available to paralysis and other systems.
+                float duration = Mathf.Max(0.2f, absorptionDuration);
+                if (ownsAnimatorSpeed && state.length > 0f && !float.IsInfinity(state.length))
+                    animator.SetFloat(AbsorptionSpeedParameter, state.length / duration);
+                absorptionSpeedAdjusted = true;
+            }
 
             if (state.normalizedTime >= 1f)
             {
-                Debug.LogWarning(
-                    "PlayerSoulAbsorption: falta FinishAbsorption antes del final del clip.",
-                    this
-                );
-
-                AbortAbsorption();
+                // A FinishAbsorption event exactly at clip end can be skipped by a transition.
+                FinishAbsorption();
             }
 
             return;
         }
 
-        if (stateEntered || Time.time - startedAt > 0.5f)
+        if (stateEntered)
+        {
             AbortAbsorption();
+        }
+        else if (Time.time - startedAt > 0.5f)
+        {
+            AbortAbsorption();
+        }
     }
 
     // Animation Event del clip, colocado antes de su final.
@@ -633,6 +671,7 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
 
         pending = null;
         absorbing = false;
+        EndAbsorptionAnimation();
 
         // Alma roja: cura sin modificar la habilidad ni sus usos.
         if (healingSoul)
@@ -664,8 +703,18 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         bool gainedAbility =
             !string.IsNullOrWhiteSpace(rolledAbilityName);
 
-        EquippedAbility = rolledAbilityName;
-        RemainingUses = gainedAbility ? rolledAbilityUses : 0;
+        if (gainedAbility)
+        {
+            // One shared charge pool; the newly compatible soul equips its ability.
+            EquippedAbility = rolledAbilityName;
+            RemainingUses = (int)System.Math.Min(int.MaxValue,
+                (long)RemainingUses + Mathf.Max(0, rolledAbilityUses));
+        }
+        else
+        {
+            RemainingUses = Mathf.Max(0, RemainingUses - Mathf.Max(0, failedAbsorptionUseLoss));
+        }
+        if (RemainingUses == 0) EquippedAbility = string.Empty;
 
         if (rolledHeal)
             playerHealth.Heal(soul.HealAmount);
@@ -702,8 +751,28 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         return true;
     }
 
+    private void RestoreAbsorptionSpeed()
+    {
+        if (!ownsAnimatorSpeed) return;
+        ownsAnimatorSpeed = false;
+        if (animator != null) animator.SetFloat(AbsorptionSpeedParameter, savedAnimatorSpeed);
+    }
+
+    private void EndAbsorptionAnimation()
+    {
+        RestoreAbsorptionSpeed();
+        if (animator == null || !animator.isActiveAndEnabled) return;
+        if (animator.GetCurrentAnimatorStateInfo(0).fullPathHash != activeState) return;
+        if (!string.IsNullOrWhiteSpace(cancelReturnState))
+        {
+            int idle = Animator.StringToHash(cancelReturnState);
+            if (animator.HasState(0, idle)) animator.Play(idle, 0, 0f);
+        }
+    }
+
     private void AbortAbsorption()
     {
+        EndAbsorptionAnimation();
         if (pending != null)
             pending.Release();
 

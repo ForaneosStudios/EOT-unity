@@ -1,0 +1,114 @@
+using UnityEngine;
+
+// Stable class/meta: upgrades the previous line/spike trap in existing scenes.
+public sealed class TemporaryEscapePlatform2D : MonoBehaviour
+{
+    public PrisonColiseum2D arena;
+    public float standSeconds = 2.5f, returnSeconds = 3f;
+    public float warningSeconds = 1f;
+    public int damage = 1;
+    public AudioClip warningSound, strikeSound, impactSound;
+    public Sprite[] gunFrames, fireFrames, impactFrames;
+    public LayerMask projectileCollisionMask;
+    private Collider2D surface;
+    private SpriteRenderer gun;
+    private AudioSource sound;
+    private float exposure, clock;
+    private Vector3 gunHome;
+    private enum Phase { Idle, Emerging, Charge, Recoil, Retract, Cooldown }
+    private Phase phase;
+    private void Awake()
+    {
+        surface = GetComponent<Collider2D>();
+        if (arena == null) arena = GetComponentInParent<PrisonColiseum2D>();
+        var drawing = GetComponentInChildren<SpriteRenderer>();
+        var g = new GameObject("InfernalCeilingLauncher"); g.transform.SetParent(transform, false);
+        gun = g.AddComponent<SpriteRenderer>(); gun.sortingOrder = 42;
+        if (drawing != null) gun.sortingLayerID = drawing.sortingLayerID;
+        gun.enabled = false;
+        sound = gameObject.AddComponent<AudioSource>(); sound.playOnAwake = false; sound.spatialBlend = 0f;
+    }
+    private void Update()
+    {
+        if (arena == null || !arena.IsFighting || arena.playerHealth == null || arena.playerHealth.IsDead)
+        { Cancel(); return; }
+        if (Time.timeScale <= 0f) return;
+        if (gunFrames == null || gunFrames.Length < 4 || fireFrames == null || fireFrames.Length == 0 || impactFrames == null || impactFrames.Length == 0) return;
+        float dt = Time.deltaTime;
+        if (phase == Phase.Idle)
+        {
+            bool onTop = false;
+            if (surface != null && surface.enabled && arena.playerCollider != null)
+            {
+                Bounds player = arena.playerCollider.bounds, top = surface.bounds;
+                onTop = player.max.x > top.min.x && player.min.x < top.max.x
+                    && player.min.y >= top.max.y - .2f && player.min.y <= top.max.y + .25f;
+            }
+            exposure = onTop ? exposure + dt : Mathf.Max(0f, exposure - dt * .5f);
+            if (exposure >= Mathf.Max(.5f, standSeconds))
+            {
+                // Lock position once. There is no crosshair or line on the floor.
+                gunHome = new Vector3(arena.player.position.x, arena.playerCollider.bounds.max.y + 3.5f, 0f);
+                phase = Phase.Emerging; clock = .35f; exposure = 0f;
+                gun.color = Color.white; gun.enabled = true; SetGunFrame(0);
+                if (arena.visibility != null && arena.visibility.unlitMaterial != null)
+                    ColiseumSpriteMaterial2D.Bind(gun, arena.visibility.unlitMaterial);
+                gun.transform.position = gunHome + Vector3.up * 1.2f;
+            }
+            return;
+        }
+        clock -= dt;
+        if (phase == Phase.Emerging)
+        {
+            gun.transform.position = Vector3.Lerp(gunHome + Vector3.up * 1.2f, gunHome, Mathf.Clamp01(1f - clock / .35f));
+            if (clock <= 0f)
+            {
+                phase = Phase.Charge; clock = Mathf.Max(.5f, warningSeconds);
+                if (warningSound != null) sound.PlayOneShot(warningSound, .4f);
+            }
+        }
+        else if (phase == Phase.Charge)
+        {
+            SetGunFrame(Mathf.Min(2, Mathf.FloorToInt((1f - clock / Mathf.Max(.5f, warningSeconds)) * 3f)));
+            if (clock <= 0f)
+            {
+                SetGunFrame(3); Fire(); phase = Phase.Recoil; clock = .25f;
+            }
+        }
+        else if (phase == Phase.Recoil)
+        {
+            gun.transform.position = gunHome + Vector3.up * (.15f * Mathf.Sin(Mathf.Clamp01(1f - clock / .25f) * Mathf.PI));
+            if (clock <= 0f) { phase = Phase.Retract; clock = .35f; }
+        }
+        else if (phase == Phase.Retract)
+        {
+            float t = Mathf.Clamp01(1f - clock / .35f);
+            gun.transform.position = gunHome + Vector3.up * (1.2f * t); gun.color = new Color(1f, 1f, 1f, 1f - t);
+            if (clock <= 0f) { gun.enabled = false; phase = Phase.Cooldown; clock = Mathf.Max(.5f, returnSeconds); }
+        }
+        else if (clock <= 0f) { phase = Phase.Idle; exposure = 0f; }
+    }
+    private void SetGunFrame(int index)
+    {
+        Sprite frame = gunFrames[Mathf.Clamp(index, 0, gunFrames.Length - 1)];
+        if (frame == null) return;
+        gun.sprite = frame; gun.transform.localScale = Vector3.one * (4.5f / frame.bounds.size.x);
+    }
+    private void Fire()
+    {
+        var g = new GameObject("InfernalTrapFireball");
+        if (arena.projectileContainer != null) g.transform.SetParent(arena.projectileContainer, true);
+        g.transform.position = gunHome + Vector3.down * 1.15f;
+        var shot = g.AddComponent<CeilingFireball2D>();
+        shot.Initialize(arena, fireFrames, impactFrames, gun.sharedMaterial, gun.sortingLayerID, damage, projectileCollisionMask, impactSound);
+        if (strikeSound != null) sound.PlayOneShot(strikeSound, .5f);
+    }
+    private void Cancel()
+    {
+        exposure = clock = 0f; phase = Phase.Idle;
+        if (gun != null) gun.enabled = false;
+        if (sound != null) sound.Stop();
+    }
+    private void OnDisable() { Cancel(); }
+    private void OnDestroy() { if (gun != null) Destroy(gun.gameObject); if (sound != null) Destroy(sound); }
+}

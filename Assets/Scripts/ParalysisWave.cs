@@ -4,6 +4,9 @@ using UnityEngine;
 [RequireComponent(typeof(SpriteRenderer))]
 public sealed class ParalysisWave : MonoBehaviour
 {
+    [Header("Effect Visibility")]
+    [SerializeField] private Material effectMaterial;
+
     [SerializeField] private Sprite[] frames;
     [SerializeField, Min(0.1f)] private float speed = 6f;
     [SerializeField, Min(0.05f)] private float lifetime = 0.65f;
@@ -17,6 +20,9 @@ public sealed class ParalysisWave : MonoBehaviour
     private Vector2 direction;
     private float bornAt;
     private bool flying;
+    private bool dissipating;
+    private float endedAt;
+    private const float DissolveSeconds = 0.18f;
 
     private void Awake()
     {
@@ -25,16 +31,31 @@ public sealed class ParalysisWave : MonoBehaviour
 
     public void Initialize(int facingDirection, Health source)
     {
+        if (frames == null || frames.Length == 0)
+        {
+            Destroy(gameObject);
+            return;
+        }
         owner = source;
         direction = facingDirection < 0 ? Vector2.left : Vector2.right;
         spriteRenderer.flipX = direction.x < 0f;
         bornAt = Time.time;
         flying = true;
         ShowFrame(0f);
+        PlayerAbilityVisual2D.Prepare(spriteRenderer, source, effectMaterial);
     }
 
     private void Update()
     {
+        if (dissipating)
+        {
+            float fade = Mathf.Clamp01((Time.time - endedAt) / DissolveSeconds);
+            Color color = spriteRenderer.color;
+            color.a = 1f - fade;
+            spriteRenderer.color = color;
+            if (fade >= 1f) Destroy(gameObject);
+            return;
+        }
         if (!flying) return;
         float age = Time.time - bornAt;
         if (age >= lifetime)
@@ -92,7 +113,12 @@ public sealed class ParalysisWave : MonoBehaviour
 
     private void EndFlight()
     {
+        if (!flying || dissipating) return;
         flying = false;
-        Destroy(gameObject);
+        dissipating = true;
+        endedAt = Time.time;
+        // Stop the hit checks immediately, but keep a readable visual on contact.
+        int impactFrame = Mathf.Min(3, frames.Length - 1);
+        spriteRenderer.sprite = frames[impactFrame];
     }
 }

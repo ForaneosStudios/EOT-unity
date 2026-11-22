@@ -236,10 +236,10 @@ AnimationClip:
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
   m_Events:
-  - time: 0.8
+  - time: 0
     functionName: PlayClip
     data: 
-    objectReferenceParameter: {fileID: 8300000, guid: abcd3baeabf30604c9ffbb039ebfa9a0, type: 3}
+    objectReferenceParameter: {fileID: 8300000, guid: 0ff3a9862e5a4f1ca4e353aedb26daf5, type: 3}
     floatParameter: 0
     intParameter: 0
     messageOptions: 0

@@ -30,6 +30,13 @@ public class LloronaPatrol : MonoBehaviour
     [SerializeField, Min(0f)] private float attackCooldown = 2.5f;
     [SerializeField, Range(0f, 0.95f)] private float waveReleaseTime = 0.35f;
 
+    [Header("Aimed Shot")]
+    [SerializeField] private bool aimAtPlayer = true;
+    [SerializeField] private bool showAimIndicator = true;
+    [SerializeField, Min(.2f)] private float aimWarningSeconds = .6f;
+    private Vector2 lockedAim;
+    private LloronaAimIndicator2D aimIndicator;
+
     [Header("Hit Alert")]
     [SerializeField, Min(0f)] private float hitAlertDuration = 3f;
 
@@ -49,6 +56,7 @@ public class LloronaPatrol : MonoBehaviour
 
     private Rigidbody2D rb;
     private Collider2D bodyCollider;
+    private Vector2 bodyOffsetRight;
     private Health health;
     private float pauseTimer;
     private float turnTimer;
@@ -80,6 +88,7 @@ public class LloronaPatrol : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         bodyCollider = GetComponent<CapsuleCollider2D>();
+        bodyOffsetRight = ((CapsuleCollider2D)bodyCollider).offset;
         health = GetComponent<Health>();
         if (knockable == null) knockable = GetComponent<Knockable>();
         FacingDirection = startDirection >= 0 ? 1 : -1;
@@ -142,6 +151,7 @@ public class LloronaPatrol : MonoBehaviour
         if (health != null && health.IsDead)
         {
             attackCancelled = true;
+            HideAim();
             SetSpeed(0f);
             return;
         }
@@ -149,7 +159,7 @@ public class LloronaPatrol : MonoBehaviour
         // No sobrescribir la velocidad aplicada por Knockable.
         if (knockable != null && knockable.IsStunned)
         {
-            if (mode == Mode.Attack) attackCancelled = true;
+            if (mode == Mode.Attack) { attackCancelled = true; HideAim(); }
             SetWalking(false);
             return;
         }
@@ -286,6 +296,7 @@ public class LloronaPatrol : MonoBehaviour
         float distance = Mathf.Abs(player.position.x - rb.position.x);
         if (canAttack && wavePrefab != null && Time.time >= nextAttackTime
             && distance <= attackRange
+            && (!aimAtPlayer || Vector2.Distance(WaveOrigin(), PlayerTarget()) <= Mathf.Min(attackRange, wavePrefab.TravelRange))
             && patrolAnimator.GetCurrentAnimatorStateInfo(0).fullPathHash == ChaseState
             && !patrolAnimator.IsInTransition(0))
         {
@@ -294,6 +305,9 @@ public class LloronaPatrol : MonoBehaviour
             waveReleased = false;
             attackCancelled = false;
             attackRequestedAt = Time.time;
+            Vector2 delta = aimAtPlayer ? PlayerTarget() - WaveOrigin() : Vector2.right * FacingDirection;
+            lockedAim = delta.sqrMagnitude > .001f ? delta.normalized : Vector2.right * FacingDirection;
+            UpdateAim();
             SetSpeed(0f);
             patrolAnimator.SetTrigger(SonicTrigger);
             return;
@@ -312,19 +326,19 @@ public class LloronaPatrol : MonoBehaviour
     private void UpdateSonicAttack()
     {
         AnimatorStateInfo state = patrolAnimator.GetCurrentAnimatorStateInfo(0);
+        if (!waveReleased && !attackCancelled) UpdateAim();
         if (state.fullPathHash == AttackState)
         {
             attackEntered = true;
-            if (!waveReleased && state.normalizedTime >= waveReleaseTime)
+            if (!waveReleased && state.normalizedTime >= waveReleaseTime
+                && Time.time - attackRequestedAt >= aimWarningSeconds)
             {
-                waveReleased = true;
+                waveReleased = true; HideAim();
                 if (!attackCancelled && IsGrounded)
                 {
-                    Vector3 origin = waveSpawn != null
-                        ? waveSpawn.position
-                        : bodyCollider.bounds.center + Vector3.right * FacingDirection * (bodyCollider.bounds.extents.x + 0.15f);
+                    Vector3 origin = WaveOrigin();
                     SonicWave wave = Instantiate(wavePrefab, origin, Quaternion.identity);
-                    wave.Initialize(FacingDirection, health);
+                    wave.Initialize(lockedAim, health);
                 }
             }
             return;
@@ -343,10 +357,28 @@ public class LloronaPatrol : MonoBehaviour
 
     private void FinishSonicAttack()
     {
+        HideAim();
         patrolAnimator.ResetTrigger(SonicTrigger);
         nextAttackTime = Time.time + attackCooldown;
         mode = Mode.Chase;
     }
+
+    private Vector2 WaveOrigin() => waveSpawn != null ? (Vector2)waveSpawn.position
+        : (Vector2)bodyCollider.bounds.center + Vector2.right * FacingDirection * (bodyCollider.bounds.extents.x + .15f);
+    private Vector2 PlayerTarget()
+    {
+        if (player == null) return WaveOrigin() + Vector2.right * FacingDirection;
+        var target = player.GetComponent<Collider2D>();
+        return target != null ? (Vector2)target.bounds.center : (Vector2)player.position;
+    }
+    private void UpdateAim()
+    {
+        if (!showAimIndicator || wavePrefab == null) return;
+        if (aimIndicator == null) aimIndicator = gameObject.AddComponent<LloronaAimIndicator2D>();
+        var bodySprite = patrolAnimator != null ? patrolAnimator.GetComponent<SpriteRenderer>() : null;
+        aimIndicator.Show(WaveOrigin(), lockedAim, Mathf.Min(attackRange, wavePrefab.TravelRange), groundLayer, transform, bodySprite);
+    }
+    private void HideAim() { if (aimIndicator != null) aimIndicator.Hide(); }
 
     private void SetChasing(bool chasing)
     {
@@ -398,6 +430,10 @@ public class LloronaPatrol : MonoBehaviour
 
     private void ApplyFacing()
     {
+        // The body collider belongs to the root, while only Visual is flipped.
+        // Mirror its horizontal offset so it stays on the same visible body.
+        if (bodyCollider is CapsuleCollider2D capsule)
+            capsule.offset = new Vector2(bodyOffsetRight.x * FacingDirection * (spriteFacesRight ? 1f : -1f), bodyOffsetRight.y);
         if (visual == null || visual == transform) return;
         Vector3 scale = visual.localScale;
         scale.x = Mathf.Abs(scale.x) * FacingDirection * (spriteFacesRight ? 1 : -1);
@@ -406,6 +442,7 @@ public class LloronaPatrol : MonoBehaviour
 
     private void OnDisable()
     {
+        HideAim();
         if (health != null) health.OnHealthChanged -= HandleHealthChanged;
         if (patrolAnimator != null && canAttack) patrolAnimator.ResetTrigger(SonicTrigger);
         if (rb != null) SetSpeed(0f);

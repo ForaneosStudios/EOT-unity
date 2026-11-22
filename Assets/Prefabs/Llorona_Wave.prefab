@@ -123,8 +123,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 06262cfad6b8fc64fa568ced41bb4a62, type: 3}
   - {fileID: 21300000, guid: beab72c3776459c439338ccf939337cc, type: 3}
   framesPerSecond: 20
+  waveMaterial: {fileID: 2100000, guid: d144183da105a0240aad9cd097ff4cbf, type: 2}
   speed: 5
-  lifetime: 1.12
+  lifetime: 1.8
   hitRadius: 0.4
   playerLayers:
     serializedVersion: 2

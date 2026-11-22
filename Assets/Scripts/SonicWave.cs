@@ -7,6 +7,8 @@ public class SonicWave : MonoBehaviour
     [SerializeField] private Sprite[] frames;
     [SerializeField, Min(1f)] private float framesPerSecond = 20f;
 
+    [SerializeField] private Material waveMaterial;
+
     [Header("Movement")]
     [SerializeField, Min(0f)] private float speed = 7f;
     [SerializeField, Min(0.05f)] private float lifetime = 0.8f;
@@ -24,7 +26,8 @@ public class SonicWave : MonoBehaviour
 
     private SpriteRenderer spriteRenderer;
     private Health owner;
-    private int direction = 1;
+    private Vector2 travelDirection = Vector2.right;
+    public float TravelRange => speed * lifetime;
     private float bornAt;
     private bool initialized;
     private bool consumed;
@@ -36,14 +39,30 @@ public class SonicWave : MonoBehaviour
     }
 
     public void Initialize(int facingDirection, Health source)
+    { Initialize(Vector2.right * (facingDirection >= 0 ? 1 : -1), source); }
+
+    public void Initialize(Vector2 aimedDirection, Health source)
     {
-        direction = facingDirection >= 0 ? 1 : -1;
+        travelDirection = aimedDirection.sqrMagnitude > .001f ? aimedDirection.normalized : Vector2.right;
         owner = source;
         bornAt = Time.time;
         initialized = true;
+        spriteRenderer.drawMode = SpriteDrawMode.Simple;
+        spriteRenderer.enabled = true;
+        spriteRenderer.forceRenderingOff = false;
+        spriteRenderer.color = Color.white;
+        var animator = source != null ? source.GetComponentInChildren<Animator>(true) : null;
+        var ownerSprite = animator != null ? animator.GetComponent<SpriteRenderer>() : null;
+        if (ownerSprite != null)
+        {
+            spriteRenderer.sortingLayerID = ownerSprite.sortingLayerID;
+            spriteRenderer.sortingOrder = ownerSprite.sortingOrder + 3;
+        }
+        if (waveMaterial != null) ColiseumSpriteMaterial2D.Bind(spriteRenderer, waveMaterial);
         Vector3 scale = transform.localScale;
-        scale.x = Mathf.Abs(scale.x) * direction;
+        scale.x = Mathf.Abs(scale.x);
         transform.localScale = scale;
+        transform.rotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(travelDirection.y, travelDirection.x) * Mathf.Rad2Deg);
     }
 
     private void Update()
@@ -57,7 +76,12 @@ public class SonicWave : MonoBehaviour
         }
         if (frames != null && frames.Length > 0)
         {
-            int index = Mathf.Min(Mathf.FloorToInt(age * framesPerSecond), frames.Length - 1);
+            int step = Mathf.FloorToInt(age * framesPerSecond);
+            // Keep the live projectile visible: do not hold a fading final frame
+            // while the aimed shot still has travel time and can cause damage.
+            int first = frames.Length >= 8 ? frames.Length / 4 : 0;
+            int end = frames.Length >= 8 ? Mathf.Max(first + 1, frames.Length * 3 / 4) : frames.Length;
+            int index = step < end ? step : first + (step - first) % (end - first);
             spriteRenderer.sprite = frames[index];
         }
     }
@@ -72,7 +96,6 @@ public class SonicWave : MonoBehaviour
         }
 
         Vector2 origin = transform.position;
-        Vector2 travelDirection = Vector2.right * direction;
         float distance = speed * Time.fixedDeltaTime;
         int mask = playerLayers.value | obstacleLayers.value;
         // Barrido continuo entre posiciones, sin depender de eventos Trigger.
