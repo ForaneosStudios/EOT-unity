@@ -15,7 +15,7 @@ namespace Echoes.RunStatistics
     {
         public int schemaVersion = 1;
         public string runId, startedAtUtc, finishedAtUtc, status, endReason, startScene;
-        public string timePolicy = "real_elapsed_including_pause_loading_cinematics_and_respawns";
+        public string timePolicy = "gameplay_only_excluding_timescale_zero_pause_death_menu_loading";
         public double elapsedSeconds;
         public int enemiesDefeated, esbirrosDefeated, lloronasDefeated, gluttonyDefeatedCount, otherEnemiesDefeated, otherSpecialEnemiesDefeated;
         public int specialEnemiesDefeated;

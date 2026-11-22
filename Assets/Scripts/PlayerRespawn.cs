@@ -247,6 +247,8 @@ public class PlayerRespawn : MonoBehaviour
         if (load == null)
             return;
 
+        // Quitting from the death menu ends the run as "player_death" (uploaded), unlike quitting from pause.
+        Echoes.RunStatistics.DemoRunTracker.AbandonCurrentRun("player_death");
         loadingMenu = true;
         CloseDeathMenu();
     }
