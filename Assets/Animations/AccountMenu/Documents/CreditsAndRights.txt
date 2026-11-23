@@ -1,0 +1,27 @@
+CRÉDITOS Y DERECHOS — Echoes of the Throne
+
+Presentado como Foráneos Studios.
+
+DESARROLLO
+Foráneos Studios, equipo de cinco estudiantes de Ingeniería en Desarrollo y Gestión de Software de la Universidad Tecnológica de Chihuahua. Dirección del proyecto: Ernesto Fierro. Integrantes y roles por confirmar con cada persona antes de publicar sus nombres.
+
+ARTE Y ANIMACIÓN
+Bocetos y conceptos del Heredero, criaturas e interfaz: Judith Hernández (arte), Rochín (diseño de personaje y dirección final), Aceves (criaturas y combate), Iván (experiencia).
+
+MÚSICA Y EFECTOS
+La banda sonora y los efectos de sonido combinan recursos originales de Foráneos Studios con música de terceros seleccionada para su uso en el juego conforme a las licencias correspondientes. Los derechos de los recursos de terceros pertenecen a sus respectivos autores.
+
+FUENTES
+El juego utiliza Cinzel e Inter, publicadas por Google Fonts bajo la licencia SIL Open Font License 1.1. Autores: Natanael Gama (Cinzel) y Rasmus Andersson (Inter).
+
+SOFTWARE Y SERVICIOS
+Proyecto desarrollado en Unity; interfaz con uGUI/TextMesh Pro. Autenticación con Supabase Auth; perfil, logros y tiempos mediante EOT-backend. Los nombres y marcas de terceros pertenecen a sus respectivos titulares. Incluye con la distribución los avisos y licencias que correspondan a las versiones y recursos utilizados.
+
+DERECHOS DEL JUEGO
+Titular de los derechos: Foráneos Studios.
+Año de primera publicación: 2026 (versión demo).
+Condiciones de uso: las indicadas en las Condiciones de la demo.
+Esta versión no declara que el estudio sea propietario de recursos de terceros, ni la existencia de registros de marca, que no se han verificado.
+
+CONTACTO
+fierroernesto5@gmail.com

@@ -18,6 +18,31 @@ namespace Echoes.RunStatistics
     public sealed class RunStatisticsUploader : MonoBehaviour
     {
         static RunStatisticsUploader instance;
+        static bool offlineMode;
+        UnityWebRequest activeRequest;
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        static void ResetUploadSession() { instance = null; offlineMode = false; }
+
+        public static void SetOfflineMode(bool offline)
+        {
+            offlineMode = offline;
+            if (instance == null) return;
+            if (offline)
+            {
+                if (instance.activeRequest != null)
+                {
+                    UnityWebRequest request = instance.activeRequest;
+                    instance.activeRequest = null;
+                    try { request.Abort(); }
+                    catch (ObjectDisposedException) { }
+                    catch (NullReferenceException) { } // Unity native request already released.
+                }
+                instance.StopAllCoroutines();
+                instance.flushing = instance.flushAgain = instance.uploadOk = false;
+            }
+            else FlushPending();
+        }
         DemoRunSettings settings;
         bool flushing, flushAgain, uploadOk;
 
@@ -95,7 +120,7 @@ namespace Echoes.RunStatistics
 
         void OnRunEnded(DemoRunSnapshot run)
         {
-            if (run == null || string.IsNullOrEmpty(run.runId) || string.IsNullOrEmpty(PlayerSession.AccessToken)) return; // guest: nothing is recorded
+            if (offlineMode || run == null || string.IsNullOrEmpty(run.runId) || string.IsNullOrEmpty(PlayerSession.AccessToken)) return; // guest: nothing is recorded
             if (run.status != "completed" && run.endReason != "player_death") return;
             try
             {
@@ -110,6 +135,7 @@ namespace Echoes.RunStatistics
 
         IEnumerator Flush()
         {
+            if (offlineMode) yield break;
             if (flushing) { flushAgain = true; yield break; }
             flushing = true;
             try
@@ -133,7 +159,7 @@ namespace Echoes.RunStatistics
         {
             uploadOk = false;
             string token = PlayerSession.AccessToken, api = (settings.apiBaseUrl ?? "").Trim().TrimEnd('/');
-            if (string.IsNullOrEmpty(token) || string.IsNullOrEmpty(api)) yield break;
+            if (offlineMode || string.IsNullOrEmpty(token) || string.IsNullOrEmpty(api)) yield break;
             if (!Uri.TryCreate(api, UriKind.Absolute, out _)) { Debug.LogWarning("Run upload: apiBaseUrl is not a valid URL."); yield break; }
 
             Pending p;
@@ -148,7 +174,7 @@ namespace Echoes.RunStatistics
             RemoteAchievement[] remote;
             using (var req = Request("GET", api + "/user-achievements/me", null, token, null))
             {
-                yield return req.SendWebRequest();
+                yield return SendTracked(req);
                 if (req.result != UnityWebRequest.Result.Success) { Log(req); yield break; }
                 try { remote = JsonUtility.FromJson<RemoteList>("{\"items\":" + NullNumbers.Replace(req.downloadHandler.text, "\"$1\":0") + "}").items ?? new RemoteAchievement[0]; }
                 catch (Exception e) { Debug.LogWarning("Run upload: unexpected achievements response: " + e.Message); yield break; }
@@ -176,7 +202,7 @@ namespace Echoes.RunStatistics
                 }
                 using (var req = Request(step.method, api + step.path, step.body, token, IdempotencyKey(p.run.runId, step.id)))
                 {
-                    yield return req.SendWebRequest();
+                    yield return SendTracked(req);
                     if (!Settled(req)) yield break;
                 }
                 p.done.Add(step.id); Save(file, p);
@@ -220,6 +246,17 @@ namespace Echoes.RunStatistics
             return Array.Find(remote, a => string.Equals((a.achName ?? "").Trim(), link.achName.Trim(), StringComparison.OrdinalIgnoreCase));
         }
 
+        // Clear the handle before the caller disposes the native request.
+        IEnumerator SendTracked(UnityWebRequest request)
+        {
+            activeRequest = request;
+            try { yield return request.SendWebRequest(); }
+            finally
+            {
+                if (ReferenceEquals(activeRequest, request)) activeRequest = null;
+            }
+        }
+
         static UnityWebRequest Request(string method, string url, string json, string token, string idempotencyKey)
         {
             // ponytail: 60 s timeout covers a Render free-tier cold start.
@@ -231,7 +268,7 @@ namespace Echoes.RunStatistics
             }
             req.SetRequestHeader("Authorization", "Bearer " + token);
             if (idempotencyKey != null) req.SetRequestHeader("Idempotency-Key", idempotencyKey);
-            return req;
+                return req;
         }
 
         // true = step finished (sent, or rejected for good so retrying can't help); false = retry later.

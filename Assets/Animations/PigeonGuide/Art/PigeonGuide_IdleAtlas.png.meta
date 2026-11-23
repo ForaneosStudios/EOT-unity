@@ -1,0 +1,613 @@
+fileFormatVersion: 2
+guid: ec28bdc0fac439f479dc252066ee81ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4711007192075425465
+    second: PigeonGuide_IdleAtlas_0
+  - first:
+      213: 8131555546421595494
+    second: PigeonGuide_IdleAtlas_1
+  - first:
+      213: 7386688887035276670
+    second: PigeonGuide_IdleAtlas_2
+  - first:
+      213: 7924174250140476764
+    second: PigeonGuide_IdleAtlas_3
+  - first:
+      213: -8984415600220297249
+    second: PigeonGuide_IdleAtlas_4
+  - first:
+      213: -3912295629234978973
+    second: PigeonGuide_IdleAtlas_5
+  - first:
+      213: 8714679652103093391
+    second: PigeonGuide_IdleAtlas_6
+  - first:
+      213: 851514977010008388
+    second: PigeonGuide_IdleAtlas_7
+  - first:
+      213: -6071439571367876338
+    second: PigeonGuide_IdleAtlas_8
+  - first:
+      213: 8977651143161346726
+    second: PigeonGuide_IdleAtlas_9
+  - first:
+      213: -4692491199676680695
+    second: PigeonGuide_IdleAtlas_10
+  - first:
+      213: -3159649191195253228
+    second: PigeonGuide_IdleAtlas_11
+  - first:
+      213: -3353667213942351640
+    second: PigeonGuide_IdleAtlas_12
+  - first:
+      213: -856237811161554591
+    second: PigeonGuide_IdleAtlas_13
+  - first:
+      213: 2099528349976933371
+    second: PigeonGuide_IdleAtlas_14
+  - first:
+      213: -9138493826462162694
+    second: PigeonGuide_IdleAtlas_15
+  - first:
+      213: 382267900183362543
+    second: PigeonGuide_IdleAtlas_16
+  - first:
+      213: -8494244376779497732
+    second: PigeonGuide_IdleAtlas_17
+  - first:
+      213: 7228467064425379158
+    second: PigeonGuide_IdleAtlas_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 456
+        width: 674
+        height: 791
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749a8063be32f9eb0800000000000000
+      internalID: -4711007192075425465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_1
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 817
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d01d7cfa619d070800000000000000
+      internalID: 8131555546421595494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_2
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 550
+        width: 476
+        height: 586
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d201a086ac28660800000000000000
+      internalID: 7386688887035276670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 778
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55abe51f7258fd60800000000000000
+      internalID: 7924174250140476764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_4
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 794
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd72462fc91f05380800000000000000
+      internalID: -8984415600220297249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_5
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 792
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fb22b7adbb4b9c0800000000000000
+      internalID: -3912295629234978973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_6
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 784
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cfde2a8f2c0f870800000000000000
+      internalID: 8714679652103093391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_7
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 598
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4414b9d2c5031db00800000000000000
+      internalID: 851514977010008388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_8
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 584
+        width: 86
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e092e51b0e9edbba0800000000000000
+      internalID: -6071439571367876338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_9
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 562
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaf2892626079c70800000000000000
+      internalID: 8977651143161346726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_10
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 539
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906ff93ad1ce0eeb0800000000000000
+      internalID: -4692491199676680695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_11
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 501
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416e4f71dcba624d0800000000000000
+      internalID: -3159649191195253228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_12
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 501
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8971aff616571d0800000000000000
+      internalID: -3353667213942351640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_13
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 56
+        width: 506
+        height: 454
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161257e4f380e14f0800000000000000
+      internalID: -856237811161554591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_14
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 23
+        width: 490
+        height: 461
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3bc3819e5032d10800000000000000
+      internalID: 2099528349976933371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_15
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 363
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af06f9b584c8d2180800000000000000
+      internalID: -9138493826462162694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_16
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 79
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febb67f31a61e4500800000000000000
+      internalID: 382267900183362543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_17
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 78
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfed2b66eb16e1a80800000000000000
+      internalID: -8494244376779497732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PigeonGuide_IdleAtlas_18
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 86
+        width: 28
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6557fad3f7ca05460800000000000000
+      internalID: 7228467064425379158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PigeonGuide_IdleAtlas_0: -4711007192075425465
+      PigeonGuide_IdleAtlas_1: 8131555546421595494
+      PigeonGuide_IdleAtlas_10: -4692491199676680695
+      PigeonGuide_IdleAtlas_11: -3159649191195253228
+      PigeonGuide_IdleAtlas_12: -3353667213942351640
+      PigeonGuide_IdleAtlas_13: -856237811161554591
+      PigeonGuide_IdleAtlas_14: 2099528349976933371
+      PigeonGuide_IdleAtlas_15: -9138493826462162694
+      PigeonGuide_IdleAtlas_16: 382267900183362543
+      PigeonGuide_IdleAtlas_17: -8494244376779497732
+      PigeonGuide_IdleAtlas_18: 7228467064425379158
+      PigeonGuide_IdleAtlas_2: 7386688887035276670
+      PigeonGuide_IdleAtlas_3: 7924174250140476764
+      PigeonGuide_IdleAtlas_4: -8984415600220297249
+      PigeonGuide_IdleAtlas_5: -3912295629234978973
+      PigeonGuide_IdleAtlas_6: 8714679652103093391
+      PigeonGuide_IdleAtlas_7: 851514977010008388
+      PigeonGuide_IdleAtlas_8: -6071439571367876338
+      PigeonGuide_IdleAtlas_9: 8977651143161346726
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

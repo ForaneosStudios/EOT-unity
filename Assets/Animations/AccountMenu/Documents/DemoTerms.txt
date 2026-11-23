@@ -1,0 +1,32 @@
+CONDICIONES DE LA DEMO — Echoes of the Throne
+Versión de trabajo para revisión del responsable.
+
+1. La experiencia
+Esta demo permite probar una versión en desarrollo de Echoes of the Throne, presentada bajo el nombre Foráneos Studios. El contenido y sus funciones pueden cambiar entre versiones. Puede contener errores o interrupciones. La demo no incluye sistemas antitrampas.
+
+2. Dos formas de jugar
+Con cuenta: se utiliza la misma cuenta del portal del juego. La conexión permite asociar logros y mejores tiempos a esa cuenta. La creación de cuenta y la recuperación de contraseña se realizan en el portal externo.
+Sin cuenta: puedes jugar sin conexión. Las partidas iniciadas como invitado no se incorporan a tus récords ni logros online, ni se convierten después en partidas de una cuenta. Esto no elimina los guardados locales que gestione el juego.
+
+3. Tu cuenta
+Utiliza una cuenta que tengas autorización para usar y evita compartir contraseñas. No introduzcas contraseñas de otros servicios. Puedes cambiar de cuenta desde esta pantalla. Al elegir jugar offline se cierra la sesión guardada de este dispositivo.
+
+4. Récords y conexión
+Iniciar sesión y enviar logros y tiempos requieren conexión a internet. Los resultados online dependen de la disponibilidad de los servicios y de la validez de tu sesión. Los resultados de una cuenta que queden pendientes por falta de conexión pueden enviarse al volver a iniciar sesión con esa misma cuenta. El modo offline no borra esa cola anterior.
+
+5. Contenido de la experiencia
+El juego incluye fantasía oscura, violencia ficticia y escenas de tensión. Consulta la información de contenido publicada con la versión que utilices. Esta pantalla no asigna una clasificación oficial por edades. El servicio está dirigido a personas de 15 años o más.
+
+6. Precio
+La demo se distribuye en Steam con un precio de USD 15.00. Su compra, reembolsos y condiciones de pago se rigen por Steam.
+
+7. Uso y derechos
+Estas condiciones no transfieren derechos de propiedad sobre el juego, ni sustituyen las licencias aplicables a herramientas, fuentes, música o recursos de terceros. Consulta el documento de créditos para conocer las atribuciones verificadas de esta versión.
+
+8. Información y ayuda
+Responsable: Foráneos Studios
+Contacto: fierroernesto5@gmail.com
+Consulta el aviso de privacidad antes de usar una cuenta.
+
+9. Cambios
+Revisa los documentos incluidos con cada versión. Si cambian, se actualizará la versión del aviso en la configuración del menú y se solicitará nuevamente la confirmación correspondiente.

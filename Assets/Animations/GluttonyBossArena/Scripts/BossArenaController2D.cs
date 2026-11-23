@@ -472,8 +472,10 @@ namespace Echoes.GluttonyArena
 
             SetGates(false);
 
-            if (arenaCamera != null)
-                arenaCamera.Release();
+            // Keep the arena view while PlayerRespawn plays the death animation
+            // and shows its menu. ResetFight releases it after the player is alive;
+            // BeginFight reactivates/snaps it before that frame can render.
+            // Releasing here exposes the previous camera, which can be off-room.
 
             onPlayerDefeated.Invoke();
         }

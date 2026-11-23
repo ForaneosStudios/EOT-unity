@@ -40,6 +40,7 @@ public sealed class GameAuth : MonoBehaviour
 
     DemoRunSettings settings;
     Coroutine refreshLoop;
+    UnityWebRequest activeRequest;
 
     [Serializable] sealed class Metadata { public string username; }
     [Serializable] sealed class Credentials { public string email, password; }
@@ -105,6 +106,35 @@ public sealed class GameAuth : MonoBehaviour
             instance.StartCoroutine(Send(instance.AuthRequest(auth + "/logout?scope=local", "{}", token)));
     }
 
+    // Local guest mode: cancel refresh/sign-in before clearing the session.
+    // No logout request is required to play without an account on this device.
+    public static void EnterOfflineMode()
+    {
+        if (instance != null)
+        {
+            if (instance.activeRequest != null)
+            {
+                UnityWebRequest request = instance.activeRequest;
+                instance.activeRequest = null;
+                try { request.Abort(); }
+                catch (ObjectDisposedException) { }
+                catch (NullReferenceException) { } // Unity native request already released.
+            }
+            instance.StopAllCoroutines();
+            instance.refreshLoop = null;
+            instance.Clear();
+        }
+        else
+        {
+            PlayerSession.AccessToken = null;
+            foreach (string key in new[] { AccessKey, RefreshKey, UserKey, EmailKey }) PlayerPrefs.DeleteKey(key);
+            PlayerPrefs.Save();
+            Username = Email = null;
+        }
+        Busy = false;
+        Changed?.Invoke();
+    }
+
     public static void OpenRegisterPage() => OpenPortal("/register");
     public static void OpenForgotPasswordPage() => OpenPortal("/auth/forgot-password");
 
@@ -125,7 +155,7 @@ public sealed class GameAuth : MonoBehaviour
         {
             using (var req = AuthRequest(auth + "/token?grant_type=password", JsonUtility.ToJson(new Credentials {email = email, password = password}), null))
             {
-                yield return req.SendWebRequest();
+                yield return SendTracked(req);
                 if (req.result != UnityWebRequest.Result.Success) { Answer(done, SignInFailure(req)); yield break; }
                 yield return Apply(req.downloadHandler.text, done);
             }
@@ -156,7 +186,7 @@ public sealed class GameAuth : MonoBehaviour
         {
             using (var me = BackendRequest("GET", api + "/users/me", null, t.access_token))
             {
-                yield return me.SendWebRequest();
+                yield return SendTracked(me);
                 if (me.result == UnityWebRequest.Result.Success) Username = Parse<Profile>(me.downloadHandler.text)?.username ?? Username;
                 else if (me.responseCode == 403)
                 {
@@ -169,7 +199,7 @@ public sealed class GameAuth : MonoBehaviour
                     }
                     using (var create = BackendRequest("POST", api + "/users/me/profile", JsonUtility.ToJson(new ProfileBody {username = wanted}), t.access_token))
                     {
-                        yield return create.SendWebRequest();
+                        yield return SendTracked(create);
                         if (create.result == UnityWebRequest.Result.Success) Username = Parse<Profile>(create.downloadHandler.text)?.username ?? wanted;
                         else if (create.responseCode == 409)
                         {
@@ -197,7 +227,7 @@ public sealed class GameAuth : MonoBehaviour
             string body = JsonUtility.ToJson(new RefreshBody {refresh_token = PlayerPrefs.GetString(RefreshKey, "")});
             using (var req = AuthRequest(auth + "/token?grant_type=refresh_token", body, null))
             {
-                yield return req.SendWebRequest();
+                yield return SendTracked(req);
                 if (req.result == UnityWebRequest.Result.Success)
                 {
                     refreshLoop = null; // Apply starts the next one
@@ -282,6 +312,18 @@ public sealed class GameAuth : MonoBehaviour
         }
         if (bearer != null) req.SetRequestHeader("Authorization", "Bearer " + bearer);
         return req;
+    }
+
+    // The request remains owned by its caller's using block. Clear the handle
+    // before that block can dispose the native request, including cancellation.
+    IEnumerator SendTracked(UnityWebRequest request)
+    {
+        activeRequest = request;
+        try { yield return request.SendWebRequest(); }
+        finally
+        {
+            if (ReferenceEquals(activeRequest, request)) activeRequest = null;
+        }
     }
 
     static IEnumerator Send(UnityWebRequest req) { using (req) yield return req.SendWebRequest(); }

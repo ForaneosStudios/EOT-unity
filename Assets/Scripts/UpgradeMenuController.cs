@@ -108,11 +108,11 @@ public class UpgradeMenuController : MonoBehaviour
 #if ENABLE_INPUT_SYSTEM
         if (Keyboard.current != null)
         {
-            toggle = Keyboard.current.uKey.wasPressedThisFrame;
+            toggle = Keyboard.current.uKey.wasPressedThisFrame || Keyboard.current.iKey.wasPressedThisFrame;
             escape = Keyboard.current.escapeKey.wasPressedThisFrame;
         }
 #elif ENABLE_LEGACY_INPUT_MANAGER
-        toggle = Input.GetKeyDown(KeyCode.U);
+        toggle = Input.GetKeyDown(KeyCode.U) || Input.GetKeyDown(KeyCode.I);
         escape = Input.GetKeyDown(KeyCode.Escape);
 #endif
         if (open && (toggle || escape)) CloseMenu();

@@ -1,0 +1,39 @@
+AVISO DE PRIVACIDAD — Echoes of the Throne
+BORRADOR: revisar con un abogado antes de publicar.
+
+RESPONSABLE
+Nombre o razón social: Foráneos Studios
+Domicilio: Universidad Tecnológica de Chihuahua, Chihuahua, Chihuahua, México
+Contacto para privacidad: fierroernesto5@gmail.com
+Aviso integral y actualizaciones: https://eot-pwa.vercel.app/
+
+DATOS Y FINALIDADES
+El correo y la contraseña que escribes se transmiten al servicio de autenticación configurado para iniciar sesión en tu cuenta del portal. La interfaz no guarda tu contraseña ni la incluye en el registro de partidas.
+Se manejan el identificador de cuenta, correo, nombre de usuario y tokens de sesión para identificarte y mantener tu acceso. El juego conserva datos de sesión en el almacenamiento local del juego para recordar tu cuenta entre aperturas.
+El juego calcula localmente tiempos, enemigos derrotados, almas absorbidas, muertes, intentos y avances de la demo. El módulo online envía el progreso de logros y el tiempo de finalización asociados a la cuenta; no envía la contraseña junto con esos récords.
+El fin de estas funciones es permitir el acceso, asociar logros y conservar mejores tiempos de juego. Este menú no incorpora anuncios ni una opción de suscripción a publicidad.
+
+SERVICIOS CONFIGURADOS
+- Supabase: autenticación de cuentas y base de datos (región us-east-1, Estados Unidos).
+- Render: alojamiento de la API EOT-backend (región Oregón, Estados Unidos).
+- Vercel: alojamiento de la PWA (red global).
+- Better Stack: monitoreo de disponibilidad y registros técnicos del servicio. [PENDIENTE: confirmar la región donde se almacenan sus registros.]
+- Brevo: envío de correos de recuperación de contraseña de la PWA (Unión Europea o Estados Unidos).
+Cada proveedor se rige por sus propios contratos de procesamiento de datos y por los mecanismos de transferencia internacional que publica.
+
+MODO OFFLINE Y ALMACENAMIENTO LOCAL
+Al elegir Jugar offline se elimina la sesión recordada en este dispositivo y se pausan los envíos de récords. Las nuevas partidas de invitado no se agregan a la cola online. Los registros de cuenta que ya estuvieran pendientes permanecen para esa cuenta; pueden enviarse cuando su propietario vuelva a iniciar sesión.
+Pueden seguir existiendo archivos locales de estadísticas y partidas guardadas por otros componentes del juego. Jugar offline no significa borrar esos archivos.
+
+OPCIONES Y DERECHOS
+Puedes evitar el nuevo inicio de sesión jugando como invitado y puedes cerrar la sesión guardada desde este menú.
+Para solicitar acceso, rectificación, cancelación, oposición, revocar consentimiento o limitar uso o divulgación, escribe a fierroernesto5@gmail.com indicando tu nombre de usuario, el correo registrado, el derecho que quieres ejercer y una identificación oficial. Responderemos en un plazo máximo de 20 días hábiles.
+
+CONSERVACIÓN Y ELIMINACIÓN
+- Cuenta, logros y mejor tiempo: mientras la cuenta esté activa.
+- Tras eliminar la cuenta, los datos se marcan como eliminados de inmediato y se borran definitivamente en 15 días, salvo obligación legal.
+- Registros técnicos de servidor: 7 días.
+- Archivos locales de estadísticas y envíos pendientes: en tu equipo, hasta que los borres o se envíen.
+
+ACTUALIZACIONES
+Cualquier cambio se publicará con su fecha de entrada en vigor en la URL del aviso integral. Si el cambio es sustancial, se mostrará un aviso dentro del juego antes de que entre en vigor.
