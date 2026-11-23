@@ -65481,11 +65481,11 @@ MonoBehaviour:
   cameraShake: 0.045
   letterShake: 1.2
   panelBottom: 40
-  suspenseLoop: {fileID: 8300000, guid: fdd6bb17f2cf4fa78d28b4137427bd80, type: 3}
+  suspenseLoop: {fileID: 8300000, guid: 922a4cddecf3e374ca3dbe570c34ffe6, type: 3}
   keySound: {fileID: 8300000, guid: 24db3dd1e583418099a87075226ac6f8, type: 3}
   mistakeSound: {fileID: 8300000, guid: 431498fc94f946db84de679cfb471c33, type: 3}
   successSound: {fileID: 8300000, guid: ae18e53a19eb4f5f8f7c198bd04e7149, type: 3}
-  soundVolume: 0.45
+  soundVolume: 0.601
 --- !u!114 &1296276727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106244,7 +106244,7 @@ Transform:
   m_GameObject: {fileID: 2121084906}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.7, y: 0.8000002, z: -10}
+  m_LocalPosition: {x: 768.1, y: 9.6, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -109478,11 +109478,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1952078128046756910, guid: 6d75ddd410b419241b472dfc8cc3e714, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.7
+      value: 768.1
       objectReference: {fileID: 0}
     - target: {fileID: 1952078128046756910, guid: 6d75ddd410b419241b472dfc8cc3e714, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.8
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 1952078128046756910, guid: 6d75ddd410b419241b472dfc8cc3e714, type: 3}
       propertyPath: m_LocalPosition.z
