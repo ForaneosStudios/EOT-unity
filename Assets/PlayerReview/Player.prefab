@@ -154,8 +154,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSoulAbsorption
   playerHealth: {fileID: 0}
   interactionRadius: 2.5
-  absorbState: Base Layer.Player_AbsorbSoul
-  failedAbsorbState: Base Layer.Player_AbsorbSoul_Failed
+  absorbState: Special.Player_AbsorbSoul
+  failedAbsorbState: Special.Player_AbsorbSoul_Failed
+  absorptionDuration: 2
+  redSoulAbsorptionSound: {fileID: 8300000, guid: b3db7ea7fa07ffd49b6d20f499bc0f78, type: 3}
+  redSoulSoundVolume: 0.55
+  failedAbsorptionUseLoss: 3
   promptPanel: {fileID: 0}
   promptText: {fileID: 0}
   confirmButton: {fileID: 0}
@@ -748,6 +752,7 @@ MonoBehaviour:
   attack2Radius: 1
   matchFirstAttackReach: 1
   attack2ActiveWindow: 0.14
+  extraAttackReach: 0.2
   horizontalForce: 6
   verticalForce: 4
   attackVisual: {fileID: 0}

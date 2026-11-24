@@ -286,6 +286,7 @@ MonoBehaviour:
   attack2Radius: 0.6
   matchFirstAttackReach: 1
   attack2ActiveWindow: 0.14
+  extraAttackReach: 0.2
   horizontalForce: 6
   verticalForce: 4
   attackVisual: {fileID: 5307453515110728920}

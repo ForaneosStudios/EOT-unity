@@ -29,10 +29,18 @@ public sealed class PrisonColiseum2D : MonoBehaviour
     [Min(0)] public int maximumLivingLloronas = 3;
     private int lloronaPopulation = 0;
     [Min(.1f)] public float spawnWarningSeconds = .65f;
-    [Min(1f)] public float spawnSafetyDistance = 4f;
+    // Legacy serialized value; proximity now uses projected body bounds.
+    [HideInInspector] public float spawnSafetyDistance = 4f;
     [Tooltip("0 keeps continuous spawning. A positive value inserts a short rest after each group.")]
     [Min(0)] public int spawnGroupSize;
     [Min(0f)] public float spawnGroupRest = 5f;
+    [Header("Spawn Mark Visibility")]
+    [HideInInspector] public bool showIdleSpawnMarks = false;
+    [Range(0f, 1f)] public float idleSpawnMarkAlpha = .35f;
+    public int spawnMarkSortingOrder = 50;
+    public Color spawnMarkColor = new Color(1f, .6f, .18f, 1f);
+    [Min(.05f)] public float spawnBodyMargin = .3f;
+    [Min(0f)] public float spawnInwardSearchDistance = 5f;
     public SpawnLane[] lanes;
     public Transform enemyContainer, projectileContainer, soulContainer;
     [Header("Gates and jailer")]
@@ -63,8 +71,10 @@ public sealed class PrisonColiseum2D : MonoBehaviour
     private Vector3 jailerHome, jailerScale;
     private bool jailerFlip;
     private readonly List<ColiseumEnemyLink2D> actors = new List<ColiseumEnemyLink2D>();
-    private sealed class Pending { public SpawnLane lane; public bool left, llorona; public float time; }
+    private sealed class Pending { public SpawnLane lane; public bool left, llorona; public float time; public Vector3 floor; }
     private readonly List<Pending> pending = new List<Pending>();
+    // Keeps the arena visible until Health is restored at the respawn point.
+    public bool IsDeathPresentationHeld { get; private set; }
     public bool IsFighting => stage == Stage.Combat;
     public bool IsEscaping => stage == Stage.Escaping;
     public bool IsTalking => stage == Stage.Intro || stage == Stage.Outro;
@@ -87,7 +97,7 @@ public sealed class PrisonColiseum2D : MonoBehaviour
     {
         if (jailer != null) { jailerHome = jailer.localPosition; jailerScale = jailer.localScale; }
         if (jailerSprite != null) jailerFlip = jailerSprite.flipX;
-        SetGates(false); HideWarnings();
+        SetGates(false); PrepareSpawnMarks(); HideWarnings();
     }
     private void OnEnable()
     {
@@ -99,21 +109,46 @@ public sealed class PrisonColiseum2D : MonoBehaviour
         if (current <= 0) { if (playerLock != null) playerLock.Release(); return; }
         if (!wasDead) return;
         wasDead = false;
-        if (!completed) ResetAttempt(); else stage = Stage.Cleared;
+        ResetAttempt();
     }
     private void Died()
     {
+        if (wasDead) return;
         wasDead = true;
+        Vector3 local = player != null ? transform.InverseTransformPoint(player.position) : Vector3.zero;
+        IsDeathPresentationHeld = player != null && local.x >= 0f && local.x <= roomLength
+            && local.y > -8f && local.y < 30f;
         if (sounds != null) sounds.StopAll();
         StopJailerWalk();
         if (intro != null) StopCoroutine(intro); intro = null;
-        if (roomView != null) roomView.ClearShot();
         if (escape != null) StopCoroutine(escape); escape = null;
         if (ui != null) ui.CancelDialogue();
         if (playerLock != null) playerLock.Release();
-        ClearActors(); ClearChildren(soulContainer); SetGates(false);
+        // Do not open gates, remove actors, or reset the camera during death.
+        // These private runtime objects are removed by ResetAttempt at respawn.
+        if (IsDeathPresentationHeld)
+        {
+            HoldRuntimeObjects(enemyContainer);
+            HoldRuntimeObjects(projectileContainer);
+            HoldRuntimeObjects(soulContainer);
+        }
         StopBattleMusic();
         stage = Stage.Dead;
+    }
+    private void HoldRuntimeObjects(Transform scope)
+    {
+        if (scope == null || (player != null && (scope == player.transform || player.transform.IsChildOf(scope)))) return;
+        foreach (var script in scope.GetComponentsInChildren<MonoBehaviour>(true))
+        {
+            // Keep sprite texture bindings installed: disabling them changes materials.
+            if (script == null || script == this || script is ColiseumSpriteMaterial2D) continue;
+            script.StopAllCoroutines(); script.CancelInvoke(); script.enabled = false;
+        }
+        foreach (var body in scope.GetComponentsInChildren<Rigidbody2D>(true))
+        { body.linearVelocity = Vector2.zero; body.angularVelocity = 0f; body.simulated = false; }
+        foreach (var hit in scope.GetComponentsInChildren<Collider2D>(true)) hit.enabled = false;
+        foreach (var animation in scope.GetComponentsInChildren<Animator>(true)) animation.speed = 0f;
+        foreach (var source in scope.GetComponentsInChildren<AudioSource>(true)) source.Stop();
     }
     private void Update()
     {
@@ -137,6 +172,7 @@ public sealed class PrisonColiseum2D : MonoBehaviour
         if (Remaining <= 0f) { EndCombat(); return; }
         actors.RemoveAll(a => a == null);
         TickSpawns();
+        RefreshSpawnMarks();
         nextSpawn -= Time.deltaTime;
         if (nextSpawn <= 0f && LivingEnemies + pending.Count < maximumLivingEnemies)
         { ScheduleSpawn(); nextSpawn = Mathf.Max(.5f, spawnInterval); }
@@ -248,10 +284,12 @@ public sealed class PrisonColiseum2D : MonoBehaviour
         int first = Random.Range(0, lanes.Length);
         for (int attempt = 0; attempt < lanes.Length * 2; attempt++)
         {
-            var lane = lanes[(first + attempt / 2) % lanes.Length];
-            bool left = (attempt % 2 == 0) ? side == 0 : side != 0;
+            // Search every lane on the preferred side before falling back.
+            var lane = lanes[(first + attempt % lanes.Length) % lanes.Length];
+            if (lane == null) continue;
+            bool left = attempt < lanes.Length ? side == 0 : side != 0;
             Transform point = left ? lane.left : lane.right;
-            if (point == null || Vector2.Distance(point.position, player.position) < spawnSafetyDistance) continue;
+            if (point == null) continue;
             bool occupied = false;
             foreach (var p in pending) if (p.lane == lane && p.left == left) occupied = true;
             if (occupied) continue;
@@ -259,9 +297,10 @@ public sealed class PrisonColiseum2D : MonoBehaviour
             bool replacement = reserved < Mathf.Min(lloronaPopulation, maximumLivingLloronas);
             bool chooseLlorona = reserved < maximumLivingLloronas
                 && (replacement || spawned == 1 || (spawned > 1 && Random.value < lloronaChance));
-            pending.Add(new Pending { lane = lane, left = left, llorona = chooseLlorona, time = 0f });
-            var glow = left ? lane.leftWarning : lane.rightWarning;
-            if (glow != null) glow.enabled = true;
+            var candidate = new Pending { lane = lane, left = left, llorona = chooseLlorona, time = 0f };
+            if (!TryPlanOnLane(candidate, out candidate.floor)) continue;
+            pending.Add(candidate);
+            RefreshSpawnMarks();
             if (sounds != null) sounds.Spawn();
             return;
         }
@@ -273,14 +312,23 @@ public sealed class PrisonColiseum2D : MonoBehaviour
             var p = pending[i]; p.time += Time.deltaTime;
             if (p.time < spawnWarningSeconds) continue;
             var point = p.left ? p.lane.left : p.lane.right;
-            var glow = p.left ? p.lane.leftWarning : p.lane.rightWarning;
-            if (glow != null) glow.enabled = false;
-            pending.RemoveAt(i);
-            if (point == null || Vector2.Distance(point.position, player.position) < spawnSafetyDistance) continue;
-            GameObject template = p.llorona ? (p.left ? p.lane.leftLlorona : p.lane.rightLlorona) : (p.left ? p.lane.leftEsbirro : p.lane.rightEsbirro);
-            if (template == null || LivingEnemies >= maximumLivingEnemies) continue;
+            if (point == null) { pending.RemoveAt(i); continue; }
+            Vector3 checkedFloor;
+            if (!SpawnFloorIsClear(p, p.floor, out checkedFloor)
+                || Vector2.Distance(checkedFloor, p.floor) > .05f)
+            {
+                // Move inward along THIS platform, never silently switch sides.
+                // Every move restarts the complete visible warning.
+                Vector3 nextFloor;
+                if (TryPlanOnLane(p, out nextFloor)) { p.floor = nextFloor; p.time = 0f; }
+                continue;
+            }
+            GameObject template = SpawnTemplate(p);
+            if (template == null) { pending.RemoveAt(i); continue; }
+            if (LivingEnemies >= maximumLivingEnemies) continue;
             if (p.llorona && LivingLloronas >= maximumLivingLloronas) continue;
-            Vector3 position = point.position;
+            pending.RemoveAt(i);
+            Vector3 position = p.floor;
             var capsule = template.GetComponent<CapsuleCollider2D>();
             if (capsule != null) position.y += (capsule.size.y * .5f - capsule.offset.y) * Mathf.Abs(template.transform.lossyScale.y) + .08f;
             var enemy = Instantiate(template, position, Quaternion.identity, enemyContainer);
@@ -295,7 +343,7 @@ public sealed class PrisonColiseum2D : MonoBehaviour
             if (physical != null && physical.enabled)
             {
                 Vector3 aligned = enemy.transform.position;
-                aligned.y += point.position.y + .03f - physical.bounds.min.y;
+                aligned.y += p.floor.y + .03f - physical.bounds.min.y;
                 enemy.transform.position = aligned;
                 if (body != null) { body.position = aligned; body.linearVelocity = Vector2.zero; }
             }
@@ -326,11 +374,130 @@ public sealed class PrisonColiseum2D : MonoBehaviour
         if (body != null) { body.position = position; body.linearVelocity = Vector2.zero; }
         Physics2D.SyncTransforms();
     }
+    private static GameObject SpawnTemplate(Pending spawn)
+    {
+        if (spawn.lane == null) return null;
+        return spawn.llorona ? (spawn.left ? spawn.lane.leftLlorona : spawn.lane.rightLlorona)
+            : (spawn.left ? spawn.lane.leftEsbirro : spawn.lane.rightEsbirro);
+    }
+    private bool TryPlanOnLane(Pending spawn, out Vector3 floor)
+    {
+        floor = Vector3.zero;
+        if (spawn.lane == null || SpawnTemplate(spawn) == null) return false;
+        Transform origin = spawn.left ? spawn.lane.left : spawn.lane.right;
+        Transform opposite = spawn.left ? spawn.lane.right : spawn.lane.left;
+        if (origin == null || opposite == null) return false;
+        // The lane endpoints are on the same platform. Search only between them,
+        // so an occupied endpoint cannot suppress its entire side of the arena.
+        float length = Mathf.Abs(opposite.position.x - origin.position.x);
+        float maxOffset = Mathf.Min(Mathf.Max(0f, spawnInwardSearchDistance), length * .45f);
+        int steps = Mathf.CeilToInt(maxOffset / .5f);
+        float direction = Mathf.Sign(opposite.position.x - origin.position.x);
+        for (int index = 0; index <= steps; index++)
+        {
+            Vector3 candidate = origin.position;
+            candidate.x += direction * Mathf.Min(index * .5f, maxOffset);
+            Vector3 adjusted;
+            if (!SpawnFloorIsClear(spawn, candidate, out adjusted)) continue;
+            bool reserved = false;
+            foreach (var other in pending)
+                if (other != spawn && Vector2.Distance(other.floor, adjusted) < 1.5f)
+                { reserved = true; break; }
+            if (reserved) continue;
+            floor = adjusted; return true;
+        }
+        return false;
+    }
+    private bool SpawnFloorIsClear(Pending spawn, Vector3 floor, out Vector3 adjusted)
+    {
+        adjusted = floor;
+        GameObject template = SpawnTemplate(spawn);
+        if (template == null || player == null) return false;
+        var capsule = template.GetComponent<CapsuleCollider2D>();
+        Vector3 scale = template.transform.lossyScale;
+        Vector2 size = capsule != null ? Vector2.Scale(capsule.size, new Vector2(Mathf.Abs(scale.x), Mathf.Abs(scale.y))) : new Vector2(1.3f, 2f);
+        Vector2 offset = capsule != null ? Vector2.Scale(capsule.offset, new Vector2(scale.x, scale.y)) : Vector2.zero;
+        // Predict the final foot alignment and the same gate clamp used at spawn.
+        float rootY = floor.y + .03f + size.y * .5f - offset.y;
+        Bounds body = new Bounds(new Vector3(floor.x + offset.x, floor.y + .03f + size.y * .5f, floor.z), new Vector3(size.x, size.y, .1f));
+        Bounds occupied = body;
+        var link = template.GetComponent<ColiseumEnemyLink2D>();
+        if (link != null && link.mainSprite != null && link.mainSprite.sprite != null)
+        {
+            var drawing = link.mainSprite;
+            Vector3 delta = new Vector3(floor.x, rootY, floor.z) - template.transform.position;
+            Vector3 center = drawing.transform.TransformPoint(drawing.sprite.bounds.center) + delta;
+            Vector3 spriteScale = drawing.transform.lossyScale;
+            Vector3 spriteSize = drawing.sprite.bounds.size;
+            occupied.Encapsulate(new Bounds(center, new Vector3(Mathf.Abs(spriteSize.x * spriteScale.x), Mathf.Abs(spriteSize.y * spriteScale.y), .1f)));
+        }
+        float shift = 0f;
+        if (leftGate != null && leftGate.enabled) shift = Mathf.Max(shift, leftGate.bounds.max.x + .4f - occupied.min.x);
+        if (rightGate != null && rightGate.enabled) shift = Mathf.Min(shift, rightGate.bounds.min.x - .4f - occupied.max.x);
+        adjusted.x += shift;
+        body.center += Vector3.right * shift;
+        Bounds playerBody = playerCollider != null && playerCollider.enabled
+            ? playerCollider.bounds : new Bounds(player.position, new Vector3(.9f, 2f, 1f));
+        // Check bodies, not the former 4-unit circle which excluded a whole side.
+        body.Expand(new Vector3(Mathf.Max(.05f, spawnBodyMargin) * 2f, .1f, 2f));
+        playerBody.Expand(new Vector3(0f, 0f, 2f));
+        return !body.Intersects(playerBody);
+    }
+    private void PrepareSpawnMarks()
+    {
+        if (lanes == null) return;
+        foreach (var lane in lanes)
+        {
+            if (lane == null) continue;
+            PrepareSpawnMark(lane.leftWarning); PrepareSpawnMark(lane.rightWarning);
+        }
+    }
+    private void PrepareSpawnMark(SpriteRenderer mark)
+    {
+        if (mark == null) return;
+        mark.sortingOrder = spawnMarkSortingOrder;
+        if (visibility != null)
+        {
+            mark.sortingLayerID = visibility.sortingLayerID;
+            if (visibility.unlitMaterial != null) ColiseumSpriteMaterial2D.Bind(mark, visibility.unlitMaterial);
+        }
+    }
+    private void RefreshSpawnMarks()
+    {
+        if (lanes == null) return;
+        foreach (var lane in lanes)
+        {
+            if (lane == null) continue;
+            UpdateSpawnMark(lane, true); UpdateSpawnMark(lane, false);
+        }
+    }
+    private void UpdateSpawnMark(SpawnLane lane, bool left)
+    {
+        var mark = left ? lane.leftWarning : lane.rightWarning;
+        if (mark == null) return;
+        bool reserved = false;
+        foreach (var spawn in pending) if (spawn.lane == lane && spawn.left == left) { reserved = true; break; }
+        mark.enabled = reserved;
+        if (reserved)
+        {
+            foreach (var spawn in pending)
+                if (spawn.lane == lane && spawn.left == left)
+                { mark.transform.position = spawn.floor + transform.up * .08f; break; }
+        }
+        Color color = spawnMarkColor;
+        color.a = reserved ? Mathf.Lerp(.7f, 1f, (Mathf.Sin(Time.time * 9f) + 1f) * .5f) : idleSpawnMarkAlpha;
+        mark.color = color;
+        mark.sortingOrder = spawnMarkSortingOrder;
+    }
     private void HideWarnings()
     {
         if (lanes == null) return;
         foreach (var lane in lanes)
-        { if (lane.leftWarning != null) lane.leftWarning.enabled = false; if (lane.rightWarning != null) lane.rightWarning.enabled = false; }
+        {
+            if (lane == null) continue;
+            if (lane.leftWarning != null) lane.leftWarning.enabled = false;
+            if (lane.rightWarning != null) lane.rightWarning.enabled = false;
+        }
     }
     private static void ClearChildren(Transform scope)
     {
@@ -344,6 +511,7 @@ public sealed class PrisonColiseum2D : MonoBehaviour
     { if (jailer != null) { var walk = jailer.GetComponent<ColiseumJailerWalk2D>(); if (walk != null) walk.StopWalk(); } }
     private void ResetAttempt()
     {
+        IsDeathPresentationHeld = false;
         if (sounds != null) sounds.StopAll();
         StopJailerWalk();
         if (intro != null) StopCoroutine(intro); intro = null;
@@ -375,6 +543,8 @@ public sealed class PrisonColiseum2D : MonoBehaviour
     private void OnDisable()
     {
         if (playerHealth != null) { playerHealth.OnDeath -= Died; playerHealth.OnHealthChanged -= HealthChanged; }
-        ResetAttempt();
+        // Unloading a scene needs no visible reset. A temporarily disabled arena
+        // must not open its gates behind the player's death menu either.
+        if (!IsDeathPresentationHeld) ResetAttempt();
     }
 }

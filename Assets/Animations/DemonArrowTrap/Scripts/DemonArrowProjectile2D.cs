@@ -13,6 +13,7 @@ public sealed class DemonArrowProjectile2D : MonoBehaviour
     private bool damageEnabled;
     private bool initialized;
     private bool resolved;
+    private Material ownedVisualMaterial;
     private readonly RaycastHit2D[] hits = new RaycastHit2D[16];
 
     private void Awake() { body = GetComponent<Rigidbody2D>(); }
@@ -36,6 +37,26 @@ public sealed class DemonArrowProjectile2D : MonoBehaviour
         body.interpolation = RigidbodyInterpolation2D.Interpolate;
         gameObject.SetActive(true);
     }
+
+    public void SetPresentation(float height, Color tint, Material unlitTemplate)
+    {
+        var visual = GetComponentInChildren<SpriteRenderer>(true);
+        if (visual == null || visual.sprite == null) return;
+        float currentHeight = Mathf.Abs(visual.transform.lossyScale.y) * visual.sprite.bounds.size.y;
+        if (currentHeight > .001f) visual.transform.localScale *= Mathf.Max(.2f, height) / currentHeight;
+        // Keep the tail anchored to the emission point as the image becomes larger.
+        float topY = visual.transform.TransformPoint(new Vector3(visual.sprite.bounds.center.x, visual.sprite.bounds.max.y, 0f)).y;
+        visual.transform.position += Vector3.up * (transform.position.y - topY);
+        visual.color = tint;
+        if (unlitTemplate != null)
+        {
+            ownedVisualMaterial = new Material(unlitTemplate) { enableInstancing = false };
+            ownedVisualMaterial.mainTexture = visual.sprite.texture;
+            visual.sharedMaterial = ownedVisualMaterial;
+        }
+        visual.sortingOrder = Mathf.Max(visual.sortingOrder, 30);
+    }
+    private void OnDestroy() { if (ownedVisualMaterial != null) Destroy(ownedVisualMaterial); }
 
     private void FixedUpdate()
     {

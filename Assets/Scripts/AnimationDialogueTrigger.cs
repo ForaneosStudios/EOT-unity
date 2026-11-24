@@ -26,11 +26,16 @@ public class AnimationDialogueTrigger : MonoBehaviour
     private Coroutine dialogueRoutine;
     private float savedAnimatorSpeed;
     private bool animatorPaused;
+    private PauseMenuController pauseMenu;
+    private float presentationAlpha;
+    private bool IsSuspended => !isActiveAndEnabled || Time.timeScale <= 0f ||
+        (pauseMenu != null && pauseMenu.IsPaused);
 
     private void Awake()
     {
         if (animator == null)
             animator = GetComponent<Animator>();
+        pauseMenu = FindFirstObjectByType<PauseMenuController>();
 
         if (dialoguePanel != null)
         {
@@ -81,16 +86,13 @@ public class AnimationDialogueTrigger : MonoBehaviour
 
         for (int i = 1; i <= totalCharacters; i++)
         {
+            while (IsSuspended) { ApplyVisibility(); yield return null; }
             dialogueText.maxVisibleCharacters = i;
 
-            yield return new WaitForSecondsRealtime(
-                Mathf.Max(0.001f, letterDelay)
-            );
+            yield return WaitWhilePlaying(Mathf.Max(0.001f, letterDelay));
         }
 
-        yield return new WaitForSecondsRealtime(
-            Mathf.Max(0f, holdDuration)
-        );
+        yield return WaitWhilePlaying(Mathf.Max(0f, holdDuration));
 
         yield return FadePanel(1f, 0f);
 
@@ -108,18 +110,22 @@ public class AnimationDialogueTrigger : MonoBehaviour
 
         while (elapsed < duration)
         {
+            if (IsSuspended) { ApplyVisibility(); yield return null; continue; }
             elapsed += Time.unscaledDeltaTime;
 
-            dialoguePanel.alpha = Mathf.Lerp(
+            presentationAlpha = Mathf.Lerp(
                 from,
                 to,
                 Mathf.Clamp01(elapsed / duration)
             );
 
+            ApplyVisibility();
             yield return null;
         }
 
-        dialoguePanel.alpha = to;
+        while (IsSuspended) { ApplyVisibility(); yield return null; }
+        presentationAlpha = to;
+        ApplyVisibility();
     }
 
     private void ResumeAnimation()
@@ -133,11 +139,37 @@ public class AnimationDialogueTrigger : MonoBehaviour
         animatorPaused = false;
     }
 
+    // Every phase, including letter delay and hold, suspends with the pause menu.
+    private IEnumerator WaitWhilePlaying(float seconds)
+    {
+        float elapsed = 0f;
+        while (elapsed < seconds || IsSuspended)
+        {
+            if (!IsSuspended) elapsed += Time.unscaledDeltaTime;
+            yield return null;
+        }
+    }
+
+    private void LateUpdate() { ApplyVisibility(); }
+    private void ApplyVisibility()
+    {
+        if (dialoguePanel != null)
+            dialoguePanel.alpha = IsSuspended ? 0f : presentationAlpha;
+    }
+    private void CancelPlayback()
+    {
+        if (dialogueRoutine != null) StopCoroutine(dialogueRoutine);
+        dialogueRoutine = null; presentationAlpha = 0f;
+        ResumeAnimation();
+        if (dialoguePanel != null) dialoguePanel.alpha = 0f;
+    }
     private void OnDisable()
     {
-        ResumeAnimation();
-
-        if (dialoguePanel != null)
-            dialoguePanel.alpha = 0f;
+        if (dialoguePanel != null) dialoguePanel.alpha = 0f;
+        // If a pause setup disables this component, retain the coroutine position.
+        // Disabling a Behaviour does not stop its coroutines; IsSuspended guards them.
+        if (Application.isPlaying && gameObject.activeInHierarchy && dialogueRoutine != null) return;
+        CancelPlayback();
     }
+    private void OnDestroy() { CancelPlayback(); }
 }

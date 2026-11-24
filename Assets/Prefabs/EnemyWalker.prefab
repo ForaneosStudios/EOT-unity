@@ -118,6 +118,35 @@ MonoBehaviour:
   moveSpeed: 2.5
   startDirection: -1
   turnCooldown: 0.25
+  patrolLeft: {fileID: 0}
+  patrolRight: {fileID: 0}
+  patrolPauseDuration: 1
+  player: {fileID: 0}
+  chaseSpeed: 4.5
+  detectionRange: 5
+  loseRange: 7
+  sightHeight: 0.6
+  verticalTolerance: 1
+  stopDistance: 0.8
+  clawAttackEnabled: 0
+  clawRange: 1.15
+  clawCooldown: 0.65
+  clawDamage: 1
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  clawHitboxOffset: {x: 0.8, y: 0.65}
+  clawHitboxSize: {x: 1.6, y: 1.2}
+  clawSlamEnabled: 0
+  clawSlamDamage: 1
+  clawSlamHitboxOffset: {x: 1.05, y: 0.35}
+  clawSlamHitboxSize: {x: 1.5, y: 0.9}
+  biteEnabled: 0
+  biteLungeSpeed: 3.5
+  biteLungeDuration: 0.3
+  biteDamage: 1
+  biteHitboxOffset: {x: 0.9, y: 0.9}
+  biteHitboxSize: {x: 1.25, y: 0.85}
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
@@ -128,6 +157,7 @@ MonoBehaviour:
   groundCheckSize: {x: 0.6, y: 0.1}
   visual: {fileID: 3680997760722646934}
   knockable: {fileID: 2162291577720924083}
+  patrolAnimator: {fileID: 0}
 --- !u!114 &3322956483925902429
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -144,6 +174,8 @@ MonoBehaviour:
   invulnerabilityDuration: 0.15
   blinkInterval: 0.05
   blinkRenderers: []
+  damageAudioSource: {fileID: 0}
+  damageSound: {fileID: 0}
 --- !u!114 &2162291577720924083
 MonoBehaviour:
   m_ObjectHideFlags: 0

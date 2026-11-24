@@ -68,6 +68,7 @@ public class EnemyPatrol : MonoBehaviour
     private static readonly int ClawAttackTrigger = Animator.StringToHash("ClawAttack");
     private static readonly int ClawSlamAttackTrigger = Animator.StringToHash("ClawSlamAttack");
 
+    private Health sourceHealth;
     private Rigidbody2D rb;
     private CapsuleCollider2D bodyCollider;
     private float turnTimer;
@@ -90,6 +91,7 @@ public class EnemyPatrol : MonoBehaviour
 
     private void Awake()
     {
+        sourceHealth = GetComponent<Health>();
         rb = GetComponent<Rigidbody2D>();
         bodyCollider = GetComponent<CapsuleCollider2D>();
 
@@ -99,6 +101,7 @@ public class EnemyPatrol : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (sourceHealth != null && sourceHealth.IsDead) return;
         turnTimer = Mathf.Max(0f, turnTimer - Time.fixedDeltaTime);
 
         Vector2 feet = GetFootPosition(bodyCollider, rb.position);
@@ -314,7 +317,7 @@ public class EnemyPatrol : MonoBehaviour
 
     public void ApplyClawHit()
     {
-        if (!clawAttackEnabled || clawHitUsed || patrolAnimator == null
+        if ((sourceHealth != null && sourceHealth.IsDead) || !clawAttackEnabled || clawHitUsed || patrolAnimator == null
             || (knockable != null && knockable.IsStunned))
             return;
 
@@ -355,7 +358,7 @@ public class EnemyPatrol : MonoBehaviour
 
     private bool CanUseBiteEvent()
     {
-        return clawAttackEnabled && clawSlamEnabled && biteEnabled && biteReady
+        return (sourceHealth == null || !sourceHealth.IsDead) && clawAttackEnabled && clawSlamEnabled && biteEnabled && biteReady
             && patrolAnimator != null && IsInState(BiteState)
             && (knockable == null || !knockable.IsStunned);
     }

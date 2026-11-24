@@ -9,8 +9,11 @@ public class ContactDamage : MonoBehaviour
     [SerializeField] private float horizontalForce = 8f;
     [SerializeField] private float verticalForce = 8f;
 
+    private Health sourceHealth;
+
     private void Awake()
     {
+        sourceHealth = GetComponentInParent<Health>();
         if (targetLayers.value == 0)
         {
             Debug.LogError($"{name}: ContactDamage has no Target Layers assigned.", this);
@@ -19,6 +22,7 @@ public class ContactDamage : MonoBehaviour
 
     private void OnCollisionStay2D(Collision2D collision)
     {
+        if (sourceHealth != null && sourceHealth.IsDead) return;
         // Only react to the layers we care about (e.g. Player)
         if ((targetLayers.value & (1 << collision.gameObject.layer)) == 0)
         {

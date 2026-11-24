@@ -63,6 +63,7 @@ public sealed class InfernalStealthUI2D : MonoBehaviour
     public void OpenDialogue(string[] content, Action closed)
     {
         if (IsDialogueOpen || content == null || content.Length == 0) return;
+        DialogueEscapeGate.Block(this);
         IsDialogueOpen = true; lines = content; line = 0; letters = 0f; openedFrame = Time.frameCount; onClosed = closed;
         dialogueFade.alpha = 0f; dialogue.SetActive(true); hint.SetActive(false); ShowLine();
     }
@@ -74,6 +75,7 @@ public sealed class InfernalStealthUI2D : MonoBehaviour
     public void CloseDialogue()
     {
         if (!IsDialogueOpen) return;
+        DialogueEscapeGate.Unblock(this);
         IsDialogueOpen = false; if (dialogue != null) dialogue.SetActive(false);
         Action callback = onClosed; onClosed = null; callback?.Invoke();
     }

@@ -15,6 +15,11 @@ public sealed class SaveAltar : MonoBehaviour
     [SerializeField, Min(0f)] private float promptGap = 0.15f;
     [SerializeField, Min(0.1f)] private float interactionRadius = 2f;
 
+    [Header("Successful Save Sound")]
+    [SerializeField] private AudioClip saveSound;
+    [SerializeField, Range(0f, 1f)] private float saveSoundVolume = .6f;
+    private AudioSource saveVoice;
+
     private static readonly List<SaveAltar> activeAltars = new List<SaveAltar>();
 
     private PlayerRespawn player;
@@ -33,6 +38,7 @@ public sealed class SaveAltar : MonoBehaviour
     private void OnDisable()
     {
         activeAltars.Remove(this);
+        if (saveVoice != null) saveVoice.Stop();
         SetPrompt(null);
     }
 
@@ -72,13 +78,29 @@ public sealed class SaveAltar : MonoBehaviour
             bool saved = AltarSave.TryWrite(
                 gameObject.scene.path, position, movement != null && movement.DoubleJumpUnlocked);
             if (saved)
+            {
                 player.SetCheckpoint(position);
+                PlaySaveSound();
+            }
 
             feedback = saved ? "Partida guardada" : "No se pudo guardar";
             feedbackUntil = Time.unscaledTime + 2f;
         }
 
         SetPrompt(Time.unscaledTime < feedbackUntil ? feedback : "[E] Guardar");
+    }
+
+    private void PlaySaveSound()
+    {
+        AudioClip clip = saveSound != null ? saveSound : Resources.Load<AudioClip>("CombatPolish/AltarSave");
+        if (clip == null) return;
+        if (saveVoice == null)
+        {
+            var voice = new GameObject("AltarSaveVoice"); voice.transform.SetParent(transform, false);
+            saveVoice = voice.AddComponent<AudioSource>();
+            saveVoice.playOnAwake = false; saveVoice.spatialBlend = 0f; saveVoice.loop = false;
+        }
+        saveVoice.Stop(); saveVoice.clip = clip; saveVoice.volume = saveSoundVolume; saveVoice.Play();
     }
 
     private bool IsNearestAltar()

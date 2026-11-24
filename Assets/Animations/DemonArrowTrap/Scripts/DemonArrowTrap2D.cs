@@ -26,6 +26,11 @@ public sealed class DemonArrowTrap2D : MonoBehaviour
     [SerializeField] private LayerMask collisionLayers = ~0;
     [SerializeField, Range(1, 64)] private int maxActiveArrows = 24;
 
+    [Header("Arrow Visibility")]
+    [SerializeField, Min(.2f)] private float arrowVisualHeight = 1.5f;
+    [SerializeField] private Material arrowUnlitMaterial;
+    [SerializeField] private Color arrowTint = new Color(1f, .85f, .66f, 1f);
+
     [Header("Optional warning light")]
     [SerializeField] private SpriteRenderer launcherRenderer;
     [SerializeField] private Color idleColor = Color.white;
@@ -96,6 +101,7 @@ public sealed class DemonArrowTrap2D : MonoBehaviour
         DemonArrowProjectile2D arrow = Instantiate(projectileTemplate, spawnPoint.position, Quaternion.identity);
         arrow.name = "DemonArrow_Runtime";
         arrows.Add(arrow);
+        arrow.SetPresentation(arrowVisualHeight, arrowTint, arrowUnlitMaterial);
         arrow.Launch(player, playerHealth, damage, arrowSpeed, arrowLifetime, collisionLayers, damageEnabled);
     }
 

@@ -22,6 +22,7 @@ public sealed class CeilingFireball2D : MonoBehaviour
     }
     private void Update()
     {
+        if (arena != null && arena.IsDeathPresentationHeld) return;
         if (arena == null || !arena.IsFighting) { Destroy(gameObject); return; }
         if (Time.timeScale <= 0f) return;
         float dt = Time.deltaTime;

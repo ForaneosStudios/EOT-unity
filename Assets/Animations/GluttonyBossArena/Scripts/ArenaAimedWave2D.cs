@@ -8,6 +8,7 @@ namespace Echoes.GluttonyArena
         BossArenaController2D arena;
         Rigidbody2D target;
         Transform owner;
+        readonly ArenaHealthReader ownerHealth = new ArenaHealthReader();
         SpriteRenderer visual;
         Sprite[] frames;
         Vector2 direction;
@@ -18,6 +19,7 @@ namespace Echoes.GluttonyArena
         public void Configure(Component template, BossArenaController2D stage, Transform source, Vector2 aim)
         {
             arena = stage; target = stage.player; owner = source;
+            ownerHealth.Bind(source != null ? ArenaHealthReader.Find(source.gameObject) : null);
             visual = GetComponentInChildren<SpriteRenderer>();
             frames = ArenaReflection.Read<Sprite[]>(template, "frames", null);
             speed = Mathf.Max(0.1f, ArenaReflection.Read(template, "speed", 7f));
@@ -38,6 +40,8 @@ namespace Echoes.GluttonyArena
         void Update()
         {
             if (!configured || consumed) return;
+            if (owner == null || (ownerHealth.Read(out _, out _, out bool ownerDead) && ownerDead))
+            { consumed = true; Destroy(gameObject); return; }
             if (arena == null || arena.Phase != BossArenaController2D.ArenaPhase.Wave || Time.time - born >= lifetime)
             { consumed = true; Destroy(gameObject); return; }
             // Repeats the existing wave sprites instead of leaving an invisible final frame during a long aimed flight.
@@ -47,6 +51,8 @@ namespace Echoes.GluttonyArena
         void FixedUpdate()
         {
             if (!configured || consumed) return;
+            if (owner == null || (ownerHealth.Read(out _, out _, out bool ownerDead) && ownerDead))
+            { consumed = true; Destroy(gameObject); return; }
             if (arena == null || arena.Phase != BossArenaController2D.ArenaPhase.Wave || target == null || Time.time - born >= lifetime ||
                 (arena.finishWaveOnKillGoal && arena.WaveKills >= arena.killsToReturnBoss))
             { consumed = true; Destroy(gameObject); return; }

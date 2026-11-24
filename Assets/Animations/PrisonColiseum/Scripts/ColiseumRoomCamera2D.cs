@@ -15,6 +15,7 @@ public sealed class ColiseumRoomCamera2D : MonoBehaviour
     private void LateUpdate()
     {
         if (arena == null || arena.player == null || roomCamera == null) return;
+        if (arena.IsDeathPresentationHeld && roomCamera.enabled) return;
         Vector3 p = arena.transform.InverseTransformPoint(arena.player.position);
         bool inside = p.x >= 0f && p.x <= arena.roomLength && p.y >= -8f && p.y < 30f;
         roomCamera.enabled = inside;

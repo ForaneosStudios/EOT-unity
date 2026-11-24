@@ -224,6 +224,8 @@ MonoBehaviour:
   enemyRoot: {fileID: 4014587805925357519}
   disableOnDeath:
   - {fileID: 3996606153060704898}
+  deathState: Base Layer.Esbirro_Death
+  maximumDeathSeconds: 1.2666667
   specialSoulPrefab: {fileID: 0}
   soulSpawn: {fileID: 0}
 --- !u!114 &4144277708066382773

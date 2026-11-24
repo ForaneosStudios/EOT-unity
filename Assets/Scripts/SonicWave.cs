@@ -68,6 +68,7 @@ public class SonicWave : MonoBehaviour
     private void Update()
     {
         if (!initialized || consumed) return;
+        if (owner == null || owner.IsDead) { consumed = true; Destroy(gameObject); return; }
         float age = Time.time - bornAt;
         if (age >= lifetime)
         {
@@ -89,6 +90,7 @@ public class SonicWave : MonoBehaviour
     private void FixedUpdate()
     {
         if (!initialized || consumed) return;
+        if (owner == null || owner.IsDead) { consumed = true; Destroy(gameObject); return; }
         if (Time.time - bornAt >= lifetime)
         {
             Destroy(gameObject);

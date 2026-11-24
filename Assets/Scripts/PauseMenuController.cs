@@ -71,7 +71,7 @@ public class PauseMenuController : MonoBehaviour
 
     private void Update()
     {
-        if (loading) return;
+        if (loading || DialogueEscapeGate.PauseBlocked) return;
 
         bool escapePressed = false;
 
@@ -90,7 +90,7 @@ public class PauseMenuController : MonoBehaviour
 
     public void PauseGame()
     {
-        if (IsPaused || loading || pausePanel == null) return;
+        if (IsPaused || loading || pausePanel == null || DialogueEscapeGate.PauseBlocked) return;
 
         // The soul interaction manages the player controls until it ends.
         if (soulAbsorption != null && soulAbsorption.IsInteractionActive)

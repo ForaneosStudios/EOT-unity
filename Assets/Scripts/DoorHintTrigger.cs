@@ -48,6 +48,7 @@ public class DoorAttackHintTrigger : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale <= 0f) { hintPanel.alpha = 0f; return; }
         // BreakableDoor disables its blocking collider on the fourth hit.
         if (!doorBlockingCollider.enabled)
         {
@@ -61,6 +62,12 @@ public class DoorAttackHintTrigger : MonoBehaviour
             targetAlpha,
             Time.unscaledDeltaTime / fadeDuration
         );
+    }
+
+    // Pause may open after this script's Update; hide before the frame renders.
+    private void LateUpdate()
+    {
+        if (hintPanel != null && Time.timeScale <= 0f) hintPanel.alpha = 0f;
     }
 
     private void OnTriggerEnter2D(Collider2D other)

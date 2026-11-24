@@ -137,6 +137,7 @@ public sealed class PigeonGuide2D : MonoBehaviour
     {
         if (!CanTalk()) return;
         activeGuide = this;
+        DialogueEscapeGate.Block(this);
         talking = true; line = 0; openedFrame = Time.frameCount;
         lockedControls.Clear();
         // Dash can restore movement when disabled: only enter dialogue when no dash is active.
@@ -212,6 +213,7 @@ public sealed class PigeonGuide2D : MonoBehaviour
     {
         if (!talking) return;
         talking = false;
+        DialogueEscapeGate.Unblock(this);
         if (activeGuide == this) activeGuide = null;
         if (Time.timeScale == 0f) Time.timeScale = previousScale;
         bool alive = health != null && !health.IsDead && health.CurrentHealth > 0;

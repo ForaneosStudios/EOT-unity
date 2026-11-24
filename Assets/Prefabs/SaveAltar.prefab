@@ -459,3 +459,5 @@ MonoBehaviour:
   promptFrame: {fileID: 820346545934628689}
   promptGap: 0.15
   interactionRadius: 2
+  saveSound: {fileID: 8300000, guid: 0c14ad32a34f3f949aac8112b8c62227, type: 3}
+  saveSoundVolume: 0.6

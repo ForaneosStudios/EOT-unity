@@ -52,7 +52,7 @@ public sealed class ColiseumPresentation2D : MonoBehaviour
         var sub = Label(dialog.transform, "Subtitle", new Vector2(95f, 62f), new Vector2(950f, 28f), 18f, Gold); sub.alignment = TextAlignmentOptions.Left; sub.text = "Desde el balcón, una voz rompe el silencio...";
         body = Label(dialog.transform, "Text", new Vector2(95f, -13f), new Vector2(950f, 112f), 29f, Ivory); body.alignment = TextAlignmentOptions.TopLeft;
         continueLabel = Label(dialog.transform, "Continue", new Vector2(95f, -105f), new Vector2(950f, 26f), 18f, Gold); continueLabel.alignment = TextAlignmentOptions.Right;
-        continueLabel.text = "[E / ENTER] Continuar";
+        continueLabel.text = "[E / ENTER] Continuar     ·     [ESC] Omitir";
         noticePanel = Panel(canvasObject.transform, "VictoryNotice", new Vector2(.5f, 1f), new Vector2(0f, -110f), new Vector2(840f, 150f), Dark);
         Border(noticePanel.transform, new Vector2(840f, 150f));
         noticeTitle = Label(noticePanel.transform, "Title", new Vector2(0f, 25f), new Vector2(800f, 46f), 34f, Gold);
@@ -70,10 +70,10 @@ public sealed class ColiseumPresentation2D : MonoBehaviour
         CancelDialogue();
         lines = content == null || content.Length == 0 ? new[] { "..." } : content;
         speaker.text = title; index = 0; letters = 0f; closed = done; openedFrame = Time.frameCount;
-        dialogueAge = 0f; talking = true; dialogFade.alpha = 0f; dialog.SetActive(true); ShowLine();
+        dialogueAge = 0f; talking = true; DialogueEscapeGate.Block(this); dialogFade.alpha = 0f; dialog.SetActive(true); ShowLine();
     }
     private void ShowLine() { letters = 0f; body.text = lines[index]; body.maxVisibleCharacters = 0; }
-    public void CancelDialogue() { talking = false; closed = null; if (dialog != null) dialog.SetActive(false); }
+    public void CancelDialogue() { if (talking) DialogueEscapeGate.Unblock(this); talking = false; closed = null; if (dialog != null) dialog.SetActive(false); }
     public void ShowNotice(string title, string text, float seconds)
     { noticeTitle.text = title; noticeBody.text = text; noticeRemaining = seconds; noticePanel.SetActive(true); }
     private void Update()
@@ -93,6 +93,8 @@ public sealed class ColiseumPresentation2D : MonoBehaviour
         if (Time.timeScale <= 0f) return;
         noticeRemaining -= Time.deltaTime; if (noticeRemaining <= 0f) noticePanel.SetActive(false);
         if (!talking) return;
+        if (Time.frameCount > openedFrame && PressedEscape())
+        { Action skipCallback = closed; CancelDialogue(); skipCallback?.Invoke(); return; }
         dialogueAge += Time.deltaTime;
         dialogFade.alpha = Mathf.MoveTowards(dialogFade.alpha, 1f, Time.deltaTime * 8f);
         letters += Time.deltaTime * lettersPerSecond; body.maxVisibleCharacters = Mathf.FloorToInt(letters);
@@ -101,6 +103,16 @@ public sealed class ColiseumPresentation2D : MonoBehaviour
         index++;
         if (index < lines.Length) { ShowLine(); return; }
         Action done = closed; CancelDialogue(); done?.Invoke();
+    }
+    private static bool PressedEscape()
+    {
+#if ENABLE_INPUT_SYSTEM
+        return Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame;
+#elif ENABLE_LEGACY_INPUT_MANAGER
+        return Input.GetKeyDown(KeyCode.Escape);
+#else
+        return false;
+#endif
     }
     public static bool PressedE()
     {

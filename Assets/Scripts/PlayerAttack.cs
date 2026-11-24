@@ -27,6 +27,9 @@ public class PlayerAttack : MonoBehaviour
     [SerializeField] private bool matchFirstAttackReach = true;
     [SerializeField, Range(0f, .3f)] private float attack2ActiveWindow = .14f;
 
+    [Header("Extra Attack Reach")]
+    [SerializeField, Min(0f)] private float extraAttackReach = .18f;
+
     [Header("Knockback")]
     [SerializeField] private float horizontalForce = 6f;
     [SerializeField] private float verticalForce = 4f;
@@ -486,6 +489,7 @@ public class PlayerAttack : MonoBehaviour
 
     private void ApplyDamage(Vector2 offset, float radius, bool keepSwingTargets = false)
     {
+        radius += Mathf.Max(0f, extraAttackReach) * .5f;
         int direction = movement.FacingDirection;
 
         Vector2 center = GetAttackCenter(direction, offset);
@@ -515,6 +519,8 @@ public class PlayerAttack : MonoBehaviour
             if (!targetHealth.TakeDamage(hitDamage))
                 continue;
             hitTargets.Add(targetHealth);
+
+            if (targetHealth.IsDead) continue;
 
             hit.GetComponentInParent<EnemyPatrol>()?.AlertFromHit(transform);
             hit.GetComponentInParent<LloronaPatrol>()?.AlertFromHit(transform);
@@ -614,7 +620,7 @@ public class PlayerAttack : MonoBehaviour
         Vector2 position = transform.position;
 
         return position + new Vector2(
-            offset.x * direction,
+            (offset.x + Mathf.Max(0f, extraAttackReach) * .5f) * direction,
             offset.y
         );
     }
@@ -630,13 +636,13 @@ public class PlayerAttack : MonoBehaviour
         Gizmos.color = Color.cyan;
         Gizmos.DrawWireSphere(
             GetAttackCenter(direction, attackOffset),
-            attackRadius
+            attackRadius + Mathf.Max(0f, extraAttackReach) * .5f
         );
 
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(
             GetAttackCenter(direction, matchFirstAttackReach ? new Vector2(Mathf.Max(Mathf.Abs(attackOffset.x), Mathf.Abs(attack2Offset.x)), attackOffset.y) : attack2Offset),
-            matchFirstAttackReach ? Mathf.Max(attackRadius, attack2Radius) : attack2Radius
+            (matchFirstAttackReach ? Mathf.Max(attackRadius, attack2Radius) : attack2Radius) + Mathf.Max(0f, extraAttackReach) * .5f
         );
     }
 }

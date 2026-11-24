@@ -21,7 +21,11 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
 
     [Header("Absorption Timing")]
     [Tooltip("Target duration in seconds for the absorption animation only.")]
-    [SerializeField, Min(0.2f)] private float absorptionDuration = 1.2f;
+    [SerializeField, Min(0.2f)] private float absorptionDuration = .9f;
+
+    [Header("Red Soul Sound")]
+    [SerializeField] private AudioClip redSoulAbsorptionSound;
+    [SerializeField, Range(0f, 1f)] private float redSoulSoundVolume = .55f;
 
     [Header("Ability Uses")]
     [SerializeField, Min(0)] private int failedAbsorptionUseLoss = 3;
@@ -519,7 +523,18 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
             );
         }
 
-        // Las almas rojas y azules usan la animación de éxito.
+        if (healingSoul)
+        {
+            if (!promptSoul.TryReserve()) { CancelPrompt(); return; }
+            pending = promptSoul; promptSoul = null;
+            absorbing = true; stateEntered = false;
+            SetPromptVisible(false);
+            PlayRedSoulSound();
+            FinishAbsorption();
+            return;
+        }
+
+        // Non-healing souls keep their success/failure animation.
         bool failed =
             !healingSoul &&
             !unlocksDoubleJump &&
@@ -572,6 +587,19 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
         animator.Play(activeState, 0, 0f);
     }
 
+    private void PlayRedSoulSound()
+    {
+        AudioClip clip = redSoulAbsorptionSound != null ? redSoulAbsorptionSound :
+            Resources.Load<AudioClip>("CombatPolish/RedSoulAbsorb");
+        if (clip == null) return;
+        var voice = new GameObject("RedSoulAbsorptionSound");
+        UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(voice, gameObject.scene);
+        var audio = voice.AddComponent<AudioSource>();
+        audio.playOnAwake = false; audio.spatialBlend = 0f;
+        audio.volume = redSoulSoundVolume; audio.clip = clip; audio.Play();
+        Destroy(voice, clip.length + .1f);
+    }
+
     private bool HasSoulPointsReceiver()
     {
         for (int i = 0;
@@ -607,6 +635,11 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
 
         AnimatorStateInfo state =
             animator.GetCurrentAnimatorStateInfo(0);
+
+        // A state/transition must never hold the player past the chosen duration.
+        if ((stateEntered || state.fullPathHash == activeState) &&
+            Time.time - startedAt >= Mathf.Max(.2f, absorptionDuration) + .08f)
+        { FinishAbsorption(); return; }
 
         if (state.fullPathHash == activeState)
         {
@@ -762,7 +795,9 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
     {
         RestoreAbsorptionSpeed();
         if (animator == null || !animator.isActiveAndEnabled) return;
-        if (animator.GetCurrentAnimatorStateInfo(0).fullPathHash != activeState) return;
+        bool ownedState = animator.GetCurrentAnimatorStateInfo(0).fullPathHash == activeState ||
+            (animator.IsInTransition(0) && animator.GetNextAnimatorStateInfo(0).fullPathHash == activeState);
+        if (!ownedState) return;
         if (!string.IsNullOrWhiteSpace(cancelReturnState))
         {
             int idle = Animator.StringToHash(cancelReturnState);

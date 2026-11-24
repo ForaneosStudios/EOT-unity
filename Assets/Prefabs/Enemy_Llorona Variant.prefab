@@ -312,6 +312,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDeathAnimation
   enemyRoot: {fileID: 2398038645727820139}
   disableOnDeath: []
+  deathState: Base Layer.Llorona_Death
+  maximumDeathSeconds: 1.95
   specialSoulPrefab: {fileID: 2766949271930381688, guid: e3ca5c47c71bc7e4796b174e0bb85032, type: 3}
   soulSpawn: {fileID: 2360232300785177624}
 --- !u!114 &2867909258256423037

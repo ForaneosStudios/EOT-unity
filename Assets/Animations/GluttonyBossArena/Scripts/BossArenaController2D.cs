@@ -739,7 +739,10 @@ namespace Echoes.GluttonyArena
                     if (member != null)
                         member.ReportDefeat();
 
-                    Destroy(enemy);
+                    // Stop counting a dead enemy immediately, but let its corpse finish.
+                    var death = enemy.GetComponentInChildren<EnemyDeathAnimation>(true);
+                    if (death != null) death.PlayDeath();
+                    else Destroy(enemy);
                     list.RemoveAt(i);
                 }
             }
@@ -770,6 +773,14 @@ namespace Echoes.GluttonyArena
         {
             if (enemy == null)
                 return;
+
+            var reader = new ArenaHealthReader();
+            reader.Bind(ArenaHealthReader.Find(enemy));
+            if (reader.Read(out _, out _, out bool dead) && dead)
+            {
+                var death = enemy.GetComponentInChildren<EnemyDeathAnimation>(true);
+                if (death != null) { death.PlayDeath(); return; }
+            }
 
             ArenaWaveMember member =
                 enemy.GetComponent<ArenaWaveMember>();
