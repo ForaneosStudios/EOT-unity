@@ -52,6 +52,15 @@ public sealed class LiftControlLock2D : MonoBehaviour
             foreach (var control in controlsToDisable) if (!(control is PlayerMovement)) Remember(control);
             foreach (var control in controlsToDisable) if (control is PlayerMovement) Remember(control);
         }
+        // Discover primary controls too, even if the old Inspector list was incomplete.
+        var movement = player.GetComponent<PlayerMovement>();
+        foreach (var component in player.GetComponentsInChildren<MonoBehaviour>(true))
+        {
+            if (component == null || component == movement) continue;
+            string name = component.GetType().Name;
+            if (name == "PlayerDash" || name == "PlayerAttack" || name == "PlayerDownStrike2D") Remember(component);
+        }
+        Remember(movement);
         // These helpers also write animation parameters/states independently.
         foreach (var helper in player.GetComponentsInChildren<PlayerJumpAnimator>(true)) Remember(helper);
         foreach (var helper in player.GetComponentsInChildren<PlayerLocomotionContinuity>(true)) Remember(helper);

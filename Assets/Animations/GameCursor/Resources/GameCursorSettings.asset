@@ -13,6 +13,10 @@ MonoBehaviour:
   m_Name: GameCursorSettings
   m_EditorClassIdentifier: Assembly-CSharp::GameCursorSettings
   policyEnabled: 1
+  normalCursor: {fileID: 2800000, guid: 1cf5766c9af01c246b9478f1ce63f969, type: 3}
+  pressedCursor: {fileID: 2800000, guid: 38a69105163b18746a1dc4dd1fff4501, type: 3}
+  cursorHotspot: {x: 5, y: 3}
+  cursorMode: 0
   confineDuringGameplay: 0
   menuSceneNames:
   - Menu

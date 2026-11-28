@@ -26,6 +26,8 @@ public sealed class MechanismLift2D : MonoBehaviour
     private bool arriving;
     private bool goalIsTop;
     private bool ready;
+    private Vector2 waitingPosition;
+    private readonly RaycastHit2D[] obstructionHits = new RaycastHit2D[32];
     public bool IsMoving { get; private set; }
     public bool IsUnlocked { get; private set; }
     public bool AtTop { get; private set; }
@@ -91,6 +93,8 @@ public sealed class MechanismLift2D : MonoBehaviour
     {
         if (!ready || !IsUnlocked || IsMoving || AtTop == toTop ||
             controlLock.IsHeld || IsPlayerOnDeck()) return false;
+        if (!controlLock.TryAcquire(this)) return false;
+        waitingPosition = player.position;
         BeginMove(toTop, false);
         return true;
     }
@@ -107,7 +111,7 @@ public sealed class MechanismLift2D : MonoBehaviour
     private void FixedUpdate()
     {
         if (!IsMoving) return;
-        if (withPassenger && (player == null || controlLock == null || !controlLock.IsHeld))
+        if (player == null || controlLock == null || !controlLock.IsHeld)
         {
             StopTravel();
             return;
@@ -120,14 +124,32 @@ public sealed class MechanismLift2D : MonoBehaviour
             return;
         }
         Vector2 next = Vector2.MoveTowards(body.position, goal, moveSpeed * Time.fixedDeltaTime);
+        // Stop an empty descending platform before it crosses the waiting player.
+        Vector2 delta = next - body.position;
+        if (!withPassenger && delta.y < 0f)
+        {
+            ContactFilter2D filter = new ContactFilter2D();
+            filter.useTriggers = false;
+            int hits = deckCollider.Cast(Vector2.down, filter, obstructionHits, -delta.y + .05f);
+            for (int i = 0; i < hits; i++)
+            {
+                var hit = obstructionHits[i].collider;
+                if (hit != null && hit.attachedRigidbody == player)
+                { StopTravel(); return; }
+            }
+            if (playerCollider.bounds.Intersects(deckCollider.bounds) &&
+                playerCollider.bounds.center.y < deckCollider.bounds.center.y)
+            { StopTravel(); return; }
+        }
         body.MovePosition(next);
         if (withPassenger) player.MovePosition(next + passengerOffset);
+        else player.MovePosition(waitingPosition);
         arriving = (next - goal).sqrMagnitude < 0.000001f;
     }
 
     private void StopTravel()
     {
-        if (withPassenger && controlLock != null) controlLock.Release(this);
+        if (controlLock != null) controlLock.Release(this);
         withPassenger = false;
         arriving = false;
         IsMoving = false;

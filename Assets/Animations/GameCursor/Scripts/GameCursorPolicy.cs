@@ -3,6 +3,9 @@ using System.Reflection;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
 
 // Applies after existing menu scripts, including PlayerRespawn's cursor writes.
 [DefaultExecutionOrder(32000)]
@@ -12,6 +15,10 @@ public sealed class GameCursorPolicy : MonoBehaviour
     static GameCursorPolicy instance;
     GameCursorSettings settings;
     bool playerPresent, focused = true, wasEnabled;
+    Texture2D appliedTexture;
+    Vector2 appliedHotspot;
+    CursorMode appliedMode;
+    bool cursorApplied;
     struct PanelBinding { public MonoBehaviour owner; public FieldInfo field; }
     struct StateBinding { public MonoBehaviour owner; public PropertyInfo property; }
     readonly List<PanelBinding> bindings = new List<PanelBinding>();
@@ -93,8 +100,7 @@ public sealed class GameCursorPolicy : MonoBehaviour
 
     bool WantsVisibleCursor()
     {
-        foreach (var state in menuStates)
-            if (state.owner != null && state.owner.isActiveAndEnabled && (bool)state.property.GetValue(state.owner)) return true;
+
         foreach (var marker in GameCursorMenuPanel.ActivePanels)
             if (marker != null && marker.isActiveAndEnabled && IsShown(marker.gameObject)) return true;
         foreach (var binding in bindings)
@@ -136,11 +142,38 @@ public sealed class GameCursorPolicy : MonoBehaviour
         }
         wasEnabled = true;
         bool show = !focused || WantsVisibleCursor();
+        Texture2D wanted = focused && show
+            ? (MousePressed() && settings.pressedCursor != null ? settings.pressedCursor : settings.normalCursor)
+            : null;
+        Vector2 hotspot = wanted != null ? settings.cursorHotspot : Vector2.zero;
+        if (wanted != null)
+            hotspot = new Vector2(Mathf.Clamp(hotspot.x, 0, wanted.width - 1), Mathf.Clamp(hotspot.y, 0, wanted.height - 1));
+        if (!cursorApplied || appliedTexture != wanted || appliedHotspot != hotspot || appliedMode != settings.cursorMode)
+        {
+            Cursor.SetCursor(wanted, hotspot, settings.cursorMode);
+            appliedTexture = wanted; appliedHotspot = hotspot; appliedMode = settings.cursorMode; cursorApplied = true;
+        }
         CursorLockMode state = !show && settings.confineDuringGameplay ? CursorLockMode.Confined : CursorLockMode.None;
         if (Cursor.lockState != state) Cursor.lockState = state;
         if (Cursor.visible != show) Cursor.visible = show;
     }
-    static void ReleaseCursor() { Cursor.lockState = CursorLockMode.None; Cursor.visible = true; }
+    static bool MousePressed()
+    {
+#if ENABLE_INPUT_SYSTEM
+        if (Mouse.current != null) return Mouse.current.leftButton.isPressed;
+#endif
+#if ENABLE_LEGACY_INPUT_MANAGER
+        return Input.GetMouseButton(0);
+#else
+        return false;
+#endif
+    }
+    void ReleaseCursor()
+    {
+        Cursor.SetCursor(null, Vector2.zero, CursorMode.Auto);
+        cursorApplied = false;
+        Cursor.lockState = CursorLockMode.None; Cursor.visible = true;
+    }
     void OnDisable() { if (instance == this) ReleaseCursor(); }
     void OnApplicationQuit() { if (instance == this) ReleaseCursor(); }
     void OnDestroy()

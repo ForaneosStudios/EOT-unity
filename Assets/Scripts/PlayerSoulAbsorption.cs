@@ -100,6 +100,23 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
     [Header("Damage Cancellation")]
     [SerializeField] private string cancelReturnState = "Base Layer.MVP_Idle";
 
+    // Unity controllers can retain a root machine name after a layer rename.
+    // Keep a full-path hash because the existing timing code compares fullPathHash.
+    private bool ResolveAbsorptionState(string requested, out int hash)
+    {
+        hash = 0;
+        if (animator == null || animator.runtimeAnimatorController == null || string.IsNullOrWhiteSpace(requested)) return false;
+        int dot = requested.IndexOf('.');
+        string suffix = dot >= 0 ? requested.Substring(dot + 1) : requested;
+        string[] paths = { requested, "Base Layer." + suffix, animator.GetLayerName(0) + "." + suffix };
+        foreach (string path in paths)
+        {
+            int candidate = Animator.StringToHash(path);
+            if (animator.HasState(0, candidate)) { hash = candidate; return true; }
+        }
+        return false;
+    }
+
     private void Awake()
     {
         animator = GetComponent<Animator>();
@@ -545,15 +562,9 @@ public sealed class PlayerSoulAbsorption : MonoBehaviour
             ? failedAbsorbState
             : absorbState;
 
-        activeState = Animator.StringToHash(state);
-
-        if (string.IsNullOrWhiteSpace(state) ||
-            !animator.HasState(0, activeState))
+        if (!ResolveAbsorptionState(state, out activeState))
         {
-            Debug.LogWarning(
-                $"PlayerSoulAbsorption: no se encontró el estado '{state}'.",
-                this
-            );
+            Debug.LogWarning($"PlayerSoulAbsorption: no se encontró el estado '{state}' en la capa 0. Revisa el Animator asignado.", this);
             return;
         }
 

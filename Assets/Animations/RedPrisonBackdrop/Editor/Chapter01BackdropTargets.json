@@ -1,0 +1,161 @@
+{
+  "sourceSceneGuid": "de1e73e9842991c409ac6cd55d0c18f0",
+  "sourceScene": "Assets/Scenes/Chapter01.unity",
+  "targets": [
+    {
+      "relativePath": "Background_05_Upper",
+      "spriteGuid": "74a83ba2423e3b740887fff14ed2996a",
+      "sourceRendererId": "39427081"
+    },
+    {
+      "relativePath": "Background_16",
+      "spriteGuid": "363dc08d501844044b9eb2915ce48da9",
+      "sourceRendererId": "45278676"
+    },
+    {
+      "relativePath": "Background_14",
+      "spriteGuid": "3b605795a39667746bf7640bef9b7483",
+      "sourceRendererId": "81778429"
+    },
+    {
+      "relativePath": "Background_10",
+      "spriteGuid": "4ac1d4e505926754aabdb86e123904e0",
+      "sourceRendererId": "300907917"
+    },
+    {
+      "relativePath": "Background_08_Upper",
+      "spriteGuid": "e44a654f86f01184fa65b451d47051d3",
+      "sourceRendererId": "360211963"
+    },
+    {
+      "relativePath": "Background_03_Upper (2)",
+      "spriteGuid": "f4f0da3d0f0ac59489273f2f631fe925",
+      "sourceRendererId": "542966843"
+    },
+    {
+      "relativePath": "Background_03_Upper (1)",
+      "spriteGuid": "f4f0da3d0f0ac59489273f2f631fe925",
+      "sourceRendererId": "564033270"
+    },
+    {
+      "relativePath": "Background_08 (1)",
+      "spriteGuid": "b3b47ea28790b8e47bcc9c29740c5b17",
+      "sourceRendererId": "600065640"
+    },
+    {
+      "relativePath": "Background_12",
+      "spriteGuid": "bd04da0552d67ac409fe2ba99b546bb1",
+      "sourceRendererId": "622512031"
+    },
+    {
+      "relativePath": "Background_03_Upper (3)",
+      "spriteGuid": "f4f0da3d0f0ac59489273f2f631fe925",
+      "sourceRendererId": "676523150"
+    },
+    {
+      "relativePath": "Background_07_Upper",
+      "spriteGuid": "42f6360522c10ac4481b4e1c16ad5169",
+      "sourceRendererId": "813902449"
+    },
+    {
+      "relativePath": "Background_13",
+      "spriteGuid": "8ffea4c401d69df42a23bc128d60c648",
+      "sourceRendererId": "814952483"
+    },
+    {
+      "relativePath": "Background_08_Ascenso (1)",
+      "spriteGuid": "dd9e35770da73f144b4968c8d813f65d",
+      "sourceRendererId": "852854357"
+    },
+    {
+      "relativePath": "Background_15",
+      "spriteGuid": "6af64b8c598c8c943970826df74c0d00",
+      "sourceRendererId": "881808593"
+    },
+    {
+      "relativePath": "Background_03_Upper",
+      "spriteGuid": "f4f0da3d0f0ac59489273f2f631fe925",
+      "sourceRendererId": "883134235"
+    },
+    {
+      "relativePath": "Background_05_Empalme_0",
+      "spriteGuid": "05fd04b23545f104f8fe0c42360c3bff",
+      "sourceRendererId": "889236760"
+    },
+    {
+      "relativePath": "Background_03",
+      "spriteGuid": "e9c1dcadec1092c458979640f8392e8e",
+      "sourceRendererId": "940293313"
+    },
+    {
+      "relativePath": "Background_04_Upper",
+      "spriteGuid": "30495ccc5026ff243a1c0c4b860cd692",
+      "sourceRendererId": "955245226"
+    },
+    {
+      "relativePath": "Background_02",
+      "spriteGuid": "1e3ca48e42e73d346a0574222206b338",
+      "sourceRendererId": "1118760490"
+    },
+    {
+      "relativePath": "Background_01",
+      "spriteGuid": "41feff0fd91d94947ab6e218a07c59d1",
+      "sourceRendererId": "1138619966"
+    },
+    {
+      "relativePath": "Background_08",
+      "spriteGuid": "b3b47ea28790b8e47bcc9c29740c5b17",
+      "sourceRendererId": "1176854809"
+    },
+    {
+      "relativePath": "Background_08_Ascenso (2)",
+      "spriteGuid": "dd9e35770da73f144b4968c8d813f65d",
+      "sourceRendererId": "1284502560"
+    },
+    {
+      "relativePath": "Background_09 1_0",
+      "spriteGuid": "1ce260a0be1d47a4a8a2736dc18d8cfd",
+      "sourceRendererId": "1370177558"
+    },
+    {
+      "relativePath": "Background_08 (2)",
+      "spriteGuid": "b3b47ea28790b8e47bcc9c29740c5b17",
+      "sourceRendererId": "1640572972"
+    },
+    {
+      "relativePath": "Background_08_Ascenso",
+      "spriteGuid": "dd9e35770da73f144b4968c8d813f65d",
+      "sourceRendererId": "1683709384"
+    },
+    {
+      "relativePath": "Background_07",
+      "spriteGuid": "b61800ef551a5bf4583300a6bd119a3d",
+      "sourceRendererId": "1719852592"
+    },
+    {
+      "relativePath": "Background_04 1",
+      "spriteGuid": "b781754108b446b498938ba360d8181d",
+      "sourceRendererId": "1730132562"
+    },
+    {
+      "relativePath": "Background_06_Upper",
+      "spriteGuid": "9e901ddee41966749a6cde62677730da",
+      "sourceRendererId": "1792095419"
+    },
+    {
+      "relativePath": "Background_11",
+      "spriteGuid": "4c362917926a886488f11be7da8fbe3f",
+      "sourceRendererId": "1811754554"
+    },
+    {
+      "relativePath": "Background_03_Upper (4)",
+      "spriteGuid": "f4f0da3d0f0ac59489273f2f631fe925",
+      "sourceRendererId": "1823605551"
+    },
+    {
+      "relativePath": "Background_06",
+      "spriteGuid": "0991aa5acdbe8334d9a5b05656e1148e",
+      "sourceRendererId": "1861976811"
+    }
+  ]
+}

@@ -19,12 +19,17 @@ public sealed class InfernalGazeZone2D : MonoBehaviour
     [Min(0.1f)] public float safeEntranceLength = 8f;
     public InfernalCover2D[] covers;
     [Header("Eye rhythm - direct tracking")]
+    [Tooltip("Keep the eye cycle independent of noise and pattern completion speed.")]
+    public bool fixedEyeRhythm = true;
     [Min(0.2f)] public float restSeconds = 4f;
     [Min(0.2f)] public float warningSeconds = 3f;
     [Min(0.2f)] public float searchSeconds = 2.5f;
     [Min(0.2f)] public float gazeHalfWidth = 1.1f;
     [Header("Breath challenge - optional upgrade")]
     public InfernalBreathChallenge2D breathChallenge;
+    [Tooltip("Seconds to hold the player after completing the breathing pattern. Zero releases immediately and closes the eye.")]
+    [Min(0f)] public float breathSuccessHoldSeconds = .15f;
+    private float breathSuccessElapsed;
     private bool breathLocked;
     [Header("Noise")]
     public LayerMask noiseGroundLayers;
@@ -236,10 +241,10 @@ public sealed class InfernalGazeZone2D : MonoBehaviour
             UpdateVisuals(); return;
         }
         UpdateNoise();
-        if (detectAtFullNoise && noise >= 1f)
+        if (NoiseCanCatchNow && noise >= 1f)
         { noise = 1f; CatchPlayer(); return; }
-        phaseTime += Time.deltaTime * (phase == Phase.Warning ? 1f + noise * noiseChargeMultiplier : 1f);
-        if (phase == Phase.Rest && (phaseTime >= Mathf.Max(.2f, restSeconds) || noise >= noiseWakeThreshold))
+        phaseTime += Time.deltaTime * (!fixedEyeRhythm && phase == Phase.Warning ? 1f + noise * noiseChargeMultiplier : 1f);
+        if (phase == Phase.Rest && (phaseTime >= Mathf.Max(.2f, restSeconds) || (!fixedEyeRhythm && noise >= noiseWakeThreshold)))
         { phase = Phase.Warning; phaseTime = 0f; Play(warningSound); }
         else if (phase == Phase.Warning && phaseTime >= Mathf.Max(.2f, warningSeconds))
         {
@@ -257,6 +262,16 @@ public sealed class InfernalGazeZone2D : MonoBehaviour
         {
             breathChallenge.TickChallenge(Time.deltaTime);
             if (breathChallenge.Failed) { CatchPlayer(); return; }
+            if (breathChallenge.Succeeded)
+            {
+                breathSuccessElapsed += Time.deltaTime;
+                if (breathSuccessElapsed >= Mathf.Max(0f, breathSuccessHoldSeconds))
+                {
+                    // Release promptly, but keep the next opening on its original schedule.
+                    float remainingSearch = fixedEyeRhythm ? Mathf.Max(0f, SearchDuration - phaseTime) : 0f;
+                    EndBreath(); phase = Phase.Rest; phaseTime = -remainingSearch;
+                }
+            }
         }
         UpdateVisuals();
         // No exposure grace period and no moving scan to outrun.
@@ -268,7 +283,7 @@ public sealed class InfernalGazeZone2D : MonoBehaviour
     private void UpdateNoise()
     {
         if (caught || detectionLatched) return;
-        if (noise >= 1f && detectAtFullNoise && !InSafeEntrance) return;
+        if (noise >= 1f && !fixedEyeRhythm && detectAtFullNoise && !InSafeEntrance) return;
         bool grounded = (movement != null && movement.IsGrounded) ||
             (playerCollider != null && noiseGroundLayers.value != 0 && playerCollider.IsTouchingLayers(noiseGroundLayers));
         bool dashing = dash != null && dash.IsDashing;
@@ -280,7 +295,7 @@ public sealed class InfernalGazeZone2D : MonoBehaviour
         if (!grounded && !wasGrounded && !dashing && player.linearVelocity.y > 1f && player.linearVelocity.y > lastVerticalSpeed + 3f)
             AddNoise(jumpNoise); // Double jump or another upward impulse while airborne.
         if (!wasGrounded && grounded) AddNoise(landingNoise);
-        if (noise >= 1f && detectAtFullNoise && !InSafeEntrance) return;
+        if (noise >= 1f && !fixedEyeRhythm && detectAtFullNoise && !InSafeEntrance) return;
         if (running && grounded && speed > .35f && !dashing)
             noise = Mathf.Clamp01(noise + runningNoisePerSecond * Time.deltaTime);
         else noise = Mathf.Max(0f, noise - noiseDecayPerSecond * Time.deltaTime);
@@ -332,8 +347,11 @@ public sealed class InfernalGazeZone2D : MonoBehaviour
             groundSpot.color = new Color(color.r, color.g, color.b, .45f);
         }
     }
-    private float SearchDuration => breathLocked && breathChallenge != null
-        ? Mathf.Max(searchSeconds, breathChallenge.responseSeconds + breathChallenge.readySeconds + .8f)
+    private bool NoiseCanCatchNow => detectAtFullNoise &&
+        (!fixedEyeRhythm || (phase == Phase.Searching && !breathLocked));
+    private float SearchDuration => breathChallenge != null &&
+        (breathLocked || (fixedEyeRhythm && breathChallenge.isActiveAndEnabled))
+        ? Mathf.Max(.2f, Mathf.Max(searchSeconds, breathChallenge.responseSeconds + breathChallenge.readySeconds + .8f))
         : Mathf.Max(.2f, searchSeconds);
     private void CatchPlayer()
     {
@@ -353,6 +371,7 @@ public sealed class InfernalGazeZone2D : MonoBehaviour
     }
     private void EndBreath()
     {
+        breathSuccessElapsed = 0f;
         if (breathChallenge != null && breathChallenge.IsRunning) breathChallenge.EndChallenge();
         if (breathLocked) { breathLocked = false; ReleasePlayer(); }
     }
